@@ -1,0 +1,107 @@
+# No Idea Pizza - Full Stack Web Application
+
+## Overview
+
+This is a full-stack web application for "No Idea Pizza" (노아이디어피자), a Korean pizza brand. The application serves as a marketing website with consultation request functionality. It features a modern React frontend with a Node.js/Express backend, using PostgreSQL for data persistence.
+
+## System Architecture
+
+### Frontend Architecture
+- **Framework**: React 18 with TypeScript
+- **Build Tool**: Vite for fast development and optimized builds
+- **Routing**: Wouter for lightweight client-side routing
+- **State Management**: TanStack Query for server state management
+- **UI Framework**: Shadcn/ui components built on Radix UI primitives
+- **Styling**: Tailwind CSS with custom design tokens
+- **Form Handling**: React Hook Form with Zod validation
+- **Animations**: Framer Motion for smooth transitions
+
+### Backend Architecture
+- **Runtime**: Node.js with TypeScript
+- **Framework**: Express.js for REST API
+- **Database ORM**: Drizzle ORM with PostgreSQL
+- **Validation**: Zod schemas shared between frontend and backend
+- **Session Management**: Ready for PostgreSQL-based sessions (connect-pg-simple)
+
+### Database Design
+- **Primary Database**: PostgreSQL (configured via Neon serverless)
+- **Tables**:
+  - `users`: User authentication (id, username, password)
+  - `consultations`: Consultation requests (id, name, phone, interest, message, createdAt)
+- **Schema Location**: `shared/schema.ts` for type-safe database operations
+
+## Key Components
+
+### Frontend Components
+- **Navigation**: Sticky navigation with smooth scrolling
+- **Hero Section**: Brand introduction with animated elements
+- **Review Section**: Customer testimonials and social proof
+- **Menu Section**: Pizza and beverage showcase
+- **About Section**: Brand values and features
+- **Franchise Section**: Business opportunity information
+- **Contact Section**: Consultation request form
+- **Footer**: Site-wide navigation and brand information
+
+### Backend API Endpoints
+- `POST /api/consultations`: Create new consultation requests
+- `GET /api/consultations`: Retrieve all consultations (admin functionality)
+
+### Shared Schema
+- Type-safe data models using Drizzle ORM
+- Zod validation schemas for API request/response validation
+- TypeScript types exported for frontend consumption
+
+## Data Flow
+
+1. **User Interaction**: Users interact with the React frontend
+2. **Form Submission**: Consultation forms are validated client-side using Zod
+3. **API Request**: TanStack Query handles API calls to Express backend
+4. **Server Validation**: Backend re-validates data using shared Zod schemas
+5. **Database Operations**: Drizzle ORM handles PostgreSQL interactions
+6. **Response Handling**: Success/error states managed by React Query
+7. **UI Updates**: Toast notifications and form state updates
+
+## External Dependencies
+
+### Database
+- **Neon Serverless PostgreSQL**: Cloud-hosted PostgreSQL database
+- **Connection**: Via `@neondatabase/serverless` driver
+
+### UI Libraries
+- **Radix UI**: Unstyled, accessible UI primitives
+- **Shadcn/ui**: Pre-built component library
+- **Tailwind CSS**: Utility-first CSS framework
+- **Framer Motion**: Animation library
+
+### Development Tools
+- **TypeScript**: Type safety across the stack
+- **Vite**: Fast development server and build tool
+- **Drizzle Kit**: Database migrations and schema management
+- **ESBuild**: Fast JavaScript bundler for production
+
+## Deployment Strategy
+
+### Development Environment
+- **Runtime**: Node.js 20
+- **Database**: PostgreSQL 16
+- **Development Server**: Vite dev server with HMR
+- **Port Configuration**: Frontend serves on port 5000
+
+### Production Build
+1. **Frontend Build**: Vite builds React app to `dist/public`
+2. **Backend Build**: ESBuild bundles server code to `dist/index.js`
+3. **Database**: Drizzle migrations applied via `npm run db:push`
+4. **Deployment**: Configured for Replit autoscale deployment
+
+### Environment Variables
+- `DATABASE_URL`: PostgreSQL connection string (required)
+- `NODE_ENV`: Environment mode (development/production)
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## Changelog
+
+Changelog:
+- June 20, 2025. Initial setup

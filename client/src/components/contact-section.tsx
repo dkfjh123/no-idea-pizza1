@@ -1,0 +1,184 @@
+import { motion } from "framer-motion";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { insertConsultationSchema, type InsertConsultation } from "@shared/schema";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Button } from "@/components/ui/button";
+import { useToast } from "@/hooks/use-toast";
+import { apiRequest } from "@/lib/queryClient";
+
+export default function ContactSection() {
+  const { toast } = useToast();
+  const queryClient = useQueryClient();
+
+  const form = useForm<InsertConsultation>({
+    resolver: zodResolver(insertConsultationSchema),
+    defaultValues: {
+      name: "",
+      phone: "",
+      interest: "",
+      message: ""
+    }
+  });
+
+  const createConsultationMutation = useMutation({
+    mutationFn: async (data: InsertConsultation) => {
+      const response = await apiRequest("POST", "/api/consultations", data);
+      return response.json();
+    },
+    onSuccess: () => {
+      toast({
+        title: "상담 신청 완료",
+        description: "상담 신청이 접수되었습니다. 빠른 시일 내에 연락드리겠습니다.",
+      });
+      form.reset();
+      queryClient.invalidateQueries({ queryKey: ['/api/consultations'] });
+    },
+    onError: (error) => {
+      toast({
+        title: "오류 발생",
+        description: "상담 신청 중 오류가 발생했습니다. 다시 시도해 주세요.",
+        variant: "destructive",
+      });
+      console.error("Failed to create consultation:", error);
+    }
+  });
+
+  const onSubmit = (data: InsertConsultation) => {
+    createConsultationMutation.mutate(data);
+  };
+
+  const interestOptions = [
+    { value: "franchise", label: "가맹점 창업" },
+    { value: "menu", label: "메뉴 문의" },
+    { value: "other", label: "기타 문의" }
+  ];
+
+  return (
+    <section id="contact" className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <motion.div 
+          className="text-center mb-16"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
+          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">
+            상담 신청
+          </h2>
+          <p className="text-xl text-noidea-light-gray">
+            궁금한 점이 있으시면 언제든 연락주세요
+          </p>
+        </motion.div>
+        
+        <motion.div 
+          className="max-w-2xl mx-auto"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          viewport={{ once: true }}
+        >
+          <Form {...form}>
+            <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <FormField
+                  control={form.control}
+                  name="name"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel className="text-sm font-medium text-noidea-gray">이름</FormLabel>
+                      <FormControl>
+                        <Input 
+                          placeholder="성함을 입력해주세요" 
+                          className="px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-noidea-blue focus:border-transparent"
+                          {...field} 
+                        />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                
+                <FormField
+                  control={form.control}
+                  name="phone"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel className="text-sm font-medium text-noidea-gray">연락처</FormLabel>
+                      <FormControl>
+                        <Input 
+                          type="tel"
+                          placeholder="연락처를 입력해주세요" 
+                          className="px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-noidea-blue focus:border-transparent"
+                          {...field} 
+                        />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+              </div>
+              
+              <FormField
+                control={form.control}
+                name="interest"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel className="text-sm font-medium text-noidea-gray">관심 분야</FormLabel>
+                    <Select onValueChange={field.onChange} defaultValue={field.value}>
+                      <FormControl>
+                        <SelectTrigger className="px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-noidea-blue focus:border-transparent">
+                          <SelectValue placeholder="선택해주세요" />
+                        </SelectTrigger>
+                      </FormControl>
+                      <SelectContent>
+                        {interestOptions.map((option) => (
+                          <SelectItem key={option.value} value={option.value}>
+                            {option.label}
+                          </SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+              
+              <FormField
+                control={form.control}
+                name="message"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel className="text-sm font-medium text-noidea-gray">문의 내용</FormLabel>
+                    <FormControl>
+                      <Textarea 
+                        rows={4}
+                        placeholder="문의하실 내용을 자세히 적어주세요" 
+                        className="px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-noidea-blue focus:border-transparent resize-none"
+                        {...field} 
+                      />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+              
+              <Button 
+                type="submit" 
+                disabled={createConsultationMutation.isPending}
+                className="w-full bg-noidea-blue text-white py-4 rounded-lg font-medium text-lg hover:bg-blue-700 transition-colors"
+              >
+                {createConsultationMutation.isPending ? "접수 중..." : "상담 신청하기"}
+              </Button>
+            </form>
+          </Form>
+        </motion.div>
+      </div>
+    </section>
+  );
+}

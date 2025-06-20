@@ -1,0 +1,58 @@
+import { motion } from "framer-motion";
+
+export default function ReviewSection() {
+  return (
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <motion.div 
+          className="text-center mb-16"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
+          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-6">
+            "72번 시켜 먹은 피자, <br className="md:hidden" />말 다 했죠?"
+          </h2>
+          
+          <div className="max-w-4xl mx-auto bg-noidea-cream rounded-2xl p-8 shadow-lg">
+            <div className="flex flex-col md:flex-row items-center gap-8">
+              <div className="flex-shrink-0">
+                <div className="w-20 h-20 bg-noidea-blue rounded-full flex items-center justify-center text-white font-bold text-2xl">
+                  72
+                </div>
+              </div>
+              
+              <div className="flex-1 text-left">
+                <div className="mb-4">
+                  <span className="bg-noidea-yellow px-4 py-2 rounded-full text-sm font-medium text-noidea-dark">
+                    고객 1UFLSL – 총 주문 횟수 72회
+                  </span>
+                </div>
+                
+                <blockquote className="text-xl md:text-2xl text-noidea-gray font-medium leading-relaxed">
+                  "수저포크 필요 없어요. 피자만 주세요."
+                </blockquote>
+                
+                <div className="flex items-center mt-4">
+                  <div className="flex text-noidea-yellow text-2xl">
+                    ★★★★★
+                  </div>
+                  <span className="ml-3 text-noidea-light-gray">5.0/5.0</span>
+                </div>
+              </div>
+              
+              <div className="flex-shrink-0">
+                <div className="bg-white rounded-lg p-4 shadow-md border">
+                  <div className="text-xs text-noidea-light-gray mb-2">배달앱 주문내역</div>
+                  <div className="text-sm font-medium text-noidea-dark">노아이디어피자 × 72</div>
+                  <div className="text-xs text-noidea-blue mt-1">2023.03 ~ 현재</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}

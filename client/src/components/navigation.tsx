@@ -18,7 +18,7 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <img src={logoPath} className="h-10 w-10" alt="No Idea Pizza Logo" />
+            <img src={logoPath} className="h-12 w-12 bg-white rounded-full p-1" alt="No Idea Pizza Logo" />
             <span className="ml-3 text-xl font-bold text-noidea-blue">노아이디어피자</span>
           </div>
           

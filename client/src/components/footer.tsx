@@ -32,7 +32,7 @@ export default function Footer() {
           {/* Brand Section */}
           <div>
             <div className="flex items-center mb-4">
-              <img src={logoPath} className="h-8 w-8 mr-3" alt="No Idea Pizza Logo" />
+              <img src={logoPath} className="h-10 w-10 bg-white rounded-full p-1 mr-3" alt="No Idea Pizza Logo" />
               <span className="text-xl font-bold">노아이디어피자</span>
             </div>
             <p className="text-gray-400 mb-4">No Idea. Just real pizza.</p>

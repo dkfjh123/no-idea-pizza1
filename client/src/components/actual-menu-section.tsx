@@ -150,7 +150,7 @@ export default function ActualMenuSection() {
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105 border-2 border-noidea-blue/30 hover:border-noidea-blue/50">
                 <img 
                   src={store111Image} 
                   alt="이수본점 매장 사진"
@@ -170,7 +170,7 @@ export default function ActualMenuSection() {
                 </div>
               </div>
               
-              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105 border-2 border-noidea-yellow/30 hover:border-noidea-yellow/50">
                 <img 
                   src={store222Image} 
                   alt="안녕인사동점 매장 사진"
@@ -190,7 +190,7 @@ export default function ActualMenuSection() {
                 </div>
               </div>
               
-              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105 border-2 border-noidea-blue/30 hover:border-noidea-blue/50">
                 <img 
                   src={store333Image} 
                   alt="목동직영점 매장 사진"
@@ -210,7 +210,7 @@ export default function ActualMenuSection() {
                 </div>
               </div>
               
-              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105 border-2 border-noidea-yellow/30 hover:border-noidea-yellow/50">
                 <img 
                   src={store444Image} 
                   alt="노원점 매장 사진"

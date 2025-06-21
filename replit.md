@@ -149,6 +149,7 @@ Preferred communication style: Simple, everyday language.
 ✓ Changed all Naver Map buttons to authentic Naver brand green color for better brand recognition
 ✓ Added authentic "I have No Idea" logo to brand intro section with proper sizing and animation
 ✓ Enlarged logo to 2x size for better brand prominence and visual impact
+✓ Added colorful borders to all 4 store location cards with brand colors and hover effects
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
 
 ## Changelog

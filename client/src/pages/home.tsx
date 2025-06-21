@@ -1,6 +1,7 @@
 import Navigation from "@/components/navigation";
 import HeroSection from "@/components/hero-section";
 import BrandIntroSection from "@/components/brand-intro-section";
+import VideoSection from "@/components/video-section";
 import ReviewSection from "@/components/review-section";
 import PolishDoughSection from "@/components/polish-dough-section";
 import MenuSection from "@/components/menu-section";
@@ -16,6 +17,7 @@ export default function Home() {
       <Navigation />
       <HeroSection />
       <BrandIntroSection />
+      <VideoSection />
       <div className="section-bg">
         <ReviewSection />
         <PolishDoughSection />

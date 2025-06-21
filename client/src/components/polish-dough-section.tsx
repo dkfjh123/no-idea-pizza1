@@ -13,9 +13,8 @@ export default function PolishDoughSection() {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">따라올 수 없는 폴리쉬 도우 사용</h2>
-          <p className="text-xl text-noidea-light-gray max-w-3xl mx-auto">
-            전통적인 폴리쉬 방식으로 만든 도우를 사용해 쫄깃하고 바삭한 식감을 제공합니다
-          </p>
+          <p className="text-xl text-noidea-light-gray max-w-3xl mx-auto">쉽게 따라 올 수 전통적인 폴리쉬 방식으로 만든 도우로 
+          도우자체에서 앞서갑니다.</p>
           <div className="w-32 h-1 bg-noidea-yellow mx-auto rounded-full mt-6"></div>
         </motion.div>
 

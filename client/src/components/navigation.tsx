@@ -31,6 +31,12 @@ export default function Navigation() {
                 브랜드 소개
               </button>
               <button 
+                onClick={() => scrollToSection('polish-dough')}
+                className="text-noidea-gray hover:text-noidea-blue px-3 py-2 text-sm font-medium transition-colors"
+              >
+                폴리쉬도우
+              </button>
+              <button 
                 onClick={() => scrollToSection('menu')}
                 className="text-noidea-gray hover:text-noidea-blue px-3 py-2 text-sm font-medium transition-colors"
               >
@@ -79,7 +85,19 @@ export default function Navigation() {
                 브랜드 소개
               </button>
               <button 
+                onClick={() => scrollToSection('polish-dough')}
+                className="text-noidea-gray hover:text-noidea-blue block px-3 py-2 text-base font-medium w-full text-left"
+              >
+                폴리쉬도우
+              </button>
+              <button 
                 onClick={() => scrollToSection('menu')}
+                className="text-noidea-gray hover:text-noidea-blue block px-3 py-2 text-base font-medium w-full text-left"
+              >
+                브랜드 스토리
+              </button>
+              <button 
+                onClick={() => scrollToSection('actual-menu')}
                 className="text-noidea-gray hover:text-noidea-blue block px-3 py-2 text-base font-medium w-full text-left"
               >
                 메뉴

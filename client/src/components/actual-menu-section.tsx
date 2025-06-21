@@ -8,6 +8,20 @@ export default function ActualMenuSection() {
     <section id="actual-menu" className="py-20 bg-gradient-to-br from-blue-50 via-white to-yellow-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
+        {/* 섹션 타이틀 */}
+        <motion.div 
+          className="text-center mb-12"
+          initial={{ opacity: 0, y: -30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+        >
+          <h2 className="text-5xl md:text-7xl font-pixel text-noidea-blue mb-4 tracking-wider">
+            노아이디어피자
+          </h2>
+          <div className="w-32 h-1 bg-noidea-yellow mx-auto rounded-full"></div>
+        </motion.div>
+        
         {/* 상단 헤더 이미지 */}
         <motion.div 
           className="mb-16"

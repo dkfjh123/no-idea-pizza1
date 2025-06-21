@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import logoPath from "@assets/Logo_noidea_1750470298243.png";
+
 import pizzaImage from "@assets/menu_noidea_1750470796335.png";
 import drinkImage from "@assets/ex_1750426908584.jpg";
 
@@ -22,16 +22,6 @@ export default function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <div className="mb-6">
-            <motion.img 
-              src={logoPath} 
-              className="h-32 w-32 mx-auto lg:mx-0"
-              alt="No Idea Pizza Character"
-              animate={{ y: [-10, 10, -10] }}
-              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-            />
-          </div>
-          
           <h1 className="text-4xl md:text-6xl font-bold text-noidea-dark mb-4">
             <span className="block">아무 생각 없을 때,</span>
             <span className="block text-noidea-blue">진짜가 보인다.</span>

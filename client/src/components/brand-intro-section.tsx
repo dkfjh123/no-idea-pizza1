@@ -3,7 +3,7 @@ import logoImage from "@assets/전통적인 폴리쉬 방식으로 만든 도우
 
 export default function BrandIntroSection() {
   return (
-    <section className="py-20 bg-gradient-to-br from-slate-50 via-gray-100 to-blue-50 relative overflow-hidden">
+    <section className="py-12 bg-gradient-to-br from-slate-50 via-gray-100 to-blue-50 relative overflow-hidden">
       {/* 고급스러운 배경 오버레이 */}
       <div className="absolute inset-0 bg-gradient-to-r from-indigo-50/30 via-white/60 to-amber-50/30"></div>
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/10 to-gray-50/50"></div>
@@ -28,13 +28,13 @@ export default function BrandIntroSection() {
             />
           </motion.div>
           
-          <h1 className="text-5xl md:text-7xl font-bold text-noidea-dark mb-6">
+          <h1 className="text-5xl md:text-7xl font-bold text-noidea-dark mb-4">
             <span className="block">아무 생각 없을 때,</span>
             <span className="block text-noidea-blue">진짜가 보인다.</span>
           </h1>
           
           <motion.p 
-            className="text-3xl md:text-4xl font-bebas text-noidea-gray mb-8"
+            className="text-3xl md:text-4xl font-bebas text-noidea-gray mb-6"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.3 }}
@@ -44,7 +44,7 @@ export default function BrandIntroSection() {
           </motion.p>
           
           <motion.p 
-            className="text-xl md:text-2xl text-noidea-light-gray mb-12 leading-relaxed max-w-3xl mx-auto"
+            className="text-xl md:text-2xl text-noidea-light-gray mb-8 leading-relaxed max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.6 }}

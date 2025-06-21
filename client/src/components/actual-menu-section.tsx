@@ -136,40 +136,81 @@ export default function ActualMenuSection() {
           transition={{ duration: 0.8, delay: 0.6 }}
           viewport={{ once: true }}
         >
-          <div className="glass-effect rounded-3xl p-12 max-w-4xl mx-auto bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 border border-noidea-blue/20">
-            <h3 className="text-3xl md:text-4xl font-bold text-noidea-dark mb-6 font-bebas">
-              Let's eat pizzzzza! 🍕
+          <div className="glass-effect rounded-3xl p-12 max-w-6xl mx-auto bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 border border-noidea-blue/20">
+            <h3 className="text-3xl md:text-4xl font-bold text-noidea-dark mb-6 font-bebas text-center">
+              매장 안내 🏪
             </h3>
-            <p className="text-xl text-noidea-light-gray mb-8 leading-relaxed">
-              Hey guys! 진짜 맛있는 피자가 기다리고 있어요.<br />
-              배달, 포장, 매장에서 모두 주문 가능합니다.
+            <p className="text-xl text-noidea-light-gray mb-8 leading-relaxed text-center">
+              노아이디어 피자 매장에서 갓 구운 피자를 만나보세요!<br />
+              가장 가까운 매장을 찾아 방문해주세요.
             </p>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-              <div className="text-center p-4 rounded-2xl bg-white/50">
-                <div className="text-3xl mb-2">📞</div>
-                <h4 className="font-bold text-noidea-dark mb-1">전화 주문</h4>
-                <p className="text-sm text-noidea-light-gray">빠르고 간편하게</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+              <div className="glass-effect rounded-2xl p-6 bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+                <h4 className="text-2xl font-bold text-noidea-dark mb-2">이수본점</h4>
+                <p className="text-noidea-light-gray mb-4">메인 본점으로 모든 메뉴 이용 가능</p>
+                <a 
+                  href="https://naver.me/5D8t7hEG" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
+                >
+                  📍 네이버 지도로 보기
+                </a>
               </div>
-              <div className="text-center p-4 rounded-2xl bg-white/50">
-                <div className="text-3xl mb-2">🏪</div>
-                <h4 className="font-bold text-noidea-dark mb-1">매장 방문</h4>
-                <p className="text-sm text-noidea-light-gray">갓 구운 피자를</p>
+              
+              <div className="glass-effect rounded-2xl p-6 bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+                <h4 className="text-2xl font-bold text-noidea-dark mb-2">안녕인사동점</h4>
+                <p className="text-noidea-light-gray mb-4">인사동 핫플레이스의 노아이디어</p>
+                <a 
+                  href="https://naver.me/xX75Ih73" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
+                >
+                  📍 네이버 지도로 보기
+                </a>
               </div>
-              <div className="text-center p-4 rounded-2xl bg-white/50">
-                <div className="text-3xl mb-2">🚚</div>
-                <h4 className="font-bold text-noidea-dark mb-1">배달 주문</h4>
-                <p className="text-sm text-noidea-light-gray">최소 15,000원</p>
+              
+              <div className="glass-effect rounded-2xl p-6 bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+                <h4 className="text-2xl font-bold text-noidea-dark mb-2">목동직영점</h4>
+                <p className="text-noidea-light-gray mb-4">목동 지역 최고의 피자 맛집</p>
+                <a 
+                  href="https://naver.me/GV2tGHiB" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
+                >
+                  📍 네이버 지도로 보기
+                </a>
+              </div>
+              
+              <div className="glass-effect rounded-2xl p-6 bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+                <h4 className="text-2xl font-bold text-noidea-dark mb-2">노원점</h4>
+                <p className="text-noidea-light-gray mb-4">노원구 대표 피자 브랜드</p>
+                <a 
+                  href="https://naver.me/FTXemVPN" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
+                >
+                  📍 네이버 지도로 보기
+                </a>
               </div>
             </div>
             
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="bg-noidea-blue text-white px-10 py-4 rounded-2xl font-bold text-lg hover:bg-blue-700 transition-all duration-300 hover:scale-105 shadow-lg">
-                지금 주문하기
-              </button>
-              <button className="border-3 border-noidea-yellow bg-noidea-yellow/20 text-noidea-dark px-10 py-4 rounded-2xl font-bold text-lg hover:bg-noidea-yellow transition-all duration-300 hover:scale-105 shadow-lg">
-                매장 찾기
-              </button>
+            <div className="text-center">
+              <p className="text-lg text-noidea-light-gray mb-4">
+                매장별 운영시간 및 연락처는 네이버 지도에서 확인하세요
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <button className="bg-noidea-yellow text-noidea-dark px-10 py-4 rounded-2xl font-bold text-lg hover:bg-yellow-400 transition-all duration-300 hover:scale-105 shadow-lg">
+                  전화 주문하기
+                </button>
+                <button className="border-3 border-noidea-blue bg-noidea-blue/20 text-noidea-dark px-10 py-4 rounded-2xl font-bold text-lg hover:bg-noidea-blue/30 transition-all duration-300 hover:scale-105 shadow-lg">
+                  배달 주문하기
+                </button>
+              </div>
             </div>
           </div>
         </motion.div>

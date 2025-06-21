@@ -15,7 +15,7 @@ export default function BrandIntroSection() {
           viewport={{ once: true }}
         >
           <motion.div
-            className="flex justify-center mb-4"
+            className="flex justify-center mb-1"
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8 }}

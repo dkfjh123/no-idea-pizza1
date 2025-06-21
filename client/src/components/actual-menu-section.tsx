@@ -16,8 +16,8 @@ export default function ActualMenuSection() {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-5xl md:text-7xl font-pixel text-noidea-blue mb-4 tracking-wider">
-            노아이디어피자
+          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">
+            노아이디어피자 메뉴
           </h2>
           <div className="w-32 h-1 bg-noidea-yellow mx-auto rounded-full"></div>
         </motion.div>

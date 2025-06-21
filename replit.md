@@ -127,8 +127,8 @@ Preferred communication style: Simple, everyday language.
 ✓ Optimized hero image slider dimensions for better proportions and layout balance
 ✓ Completely redesigned menu section with authentic menu images for hip, modern look
 ✓ Implemented image-based menu layout with header, main menu, and signature pizza sections
-✓ Added 8-bit style "노아이디어피자" title with Orbitron font for retro gaming aesthetic
-- June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, and retro title styling completed
+✓ Added menu section title with consistent styling matching other sections
+- June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, and consistent title styling completed
 
 ## Changelog
 

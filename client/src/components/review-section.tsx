@@ -1,10 +1,84 @@
 import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import orderHistoryImage from "@assets/image_1750472409345.png";
 import pizzaShowcaseImage from "@assets/menu_1750482132001.png";
 import appMockupImage from "@assets/mockup_nip_1750482132002.png";
 import reviewImage1 from "@assets/다운로드 (1)_1750482260907.jpeg";
 import reviewImage2 from "@assets/다운로드 (2)_1750482260906.jpeg";
 import reviewImage3 from "@assets/다운로드 (3)_1750482260906.jpeg";
+
+// 11개 리뷰 슬라이더 이미지들
+import reviewSlide1 from "@assets/스크린샷 2025-06-21 201351_1750505470944.png";
+import reviewSlide2 from "@assets/스크린샷 2025-06-21 201415_1750505470944.png";
+import reviewSlide3 from "@assets/스크린샷 2025-06-21 201433_1750505470944.png";
+import reviewSlide4 from "@assets/스크린샷 2025-06-21 201448_1750505470943.png";
+import reviewSlide5 from "@assets/스크린샷 2025-06-21 201501_1750505470943.png";
+import reviewSlide6 from "@assets/스크린샷 2025-06-21 201532_1750505470943.png";
+import reviewSlide7 from "@assets/스크린샷 2025-06-21 201549_1750505470943.png";
+import reviewSlide8 from "@assets/스크린샷 2025-06-21 201618_1750505470942.png";
+import reviewSlide9 from "@assets/스크린샷 2025-06-21 201701_1750505470942.png";
+import reviewSlide10 from "@assets/스크린샷 2025-06-21 202758_1750505470942.png";
+import reviewSlide11 from "@assets/스크린샷 2025-06-21 202956_1750505470941.png";
+
+// 리뷰 슬라이더 데이터
+const reviewSlides = [
+  {
+    image: reviewSlide1,
+    alt: "노아이디어 피자 고객 후기 - 할라피노 마요 주문",
+    title: "할라피노 마요 왕 주문했어요!"
+  },
+  {
+    image: reviewSlide2,
+    alt: "노아이디어 피자 고객 후기 - 파리불고기 노아이디어 컴비네이션",
+    title: "R 사이즈 반반 (파리불고기, 노아이디어컴비네이션)"
+  },
+  {
+    image: reviewSlide3,
+    alt: "노아이디어 피자 고객 후기 - 아이랑 저희 가족이 제일 좋아하는 피자",
+    title: "아이랑 저희 가족이 제일 좋아하는 피자에요"
+  },
+  {
+    image: reviewSlide4,
+    alt: "노아이디어 피자 고객 후기 - 명변팬인지 몰라요",
+    title: "명변팬인지 몰라요 진짜맛있어요"
+  },
+  {
+    image: reviewSlide5,
+    alt: "노아이디어 피자 고객 후기 - 핑크색 피자가 있다",
+    title: "핑크색 피자가 있다?!? 한강에 들고가면 주목 받는 피자"
+  },
+  {
+    image: reviewSlide6,
+    alt: "노아이디어 피자 고객 후기 - 인사동 구경하다가 들렸는데",
+    title: "인사동 구경하다가 들렸는데 진짜 세상 이게 무슨일이야!!!!"
+  },
+  {
+    image: reviewSlide7,
+    alt: "노아이디어 피자 고객 후기 - 평범한 피자만 기대하고 갔는데",
+    title: "평범한 피자만 기대하고 갔는데 기대 이상으로 너무너무 맛있었어요"
+  },
+  {
+    image: reviewSlide8,
+    alt: "노아이디어 피자 고객 후기 - 솔직히 2시간 웨이팅해서 기다린 이*모피자보다",
+    title: "솔직히 2시간 웨이팅해서 기다린 이*모피자보다 훨씬 맛있어요"
+  },
+  {
+    image: reviewSlide9,
+    alt: "노아이디어 피자 고객 후기 - 달로만 들던 노아이디어 피자를 드디어 먹어보네요",
+    title: "달로만 들던 노아이디어 피자를 드디어 먹어보네요"
+  },
+  {
+    image: reviewSlide10,
+    alt: "노아이디어 피자 고객 후기 - 오목교 근처에 이렇게 힙한 피자집 매우 반갑네요",
+    title: "오목교 근처에 이렇게 힙한 피자집 매우 반갑네요"
+  },
+  {
+    image: reviewSlide11,
+    alt: "노아이디어 피자 고객 후기 - 저녁에 방문 예약 없이 이용",
+    title: "저녁에 방문 예약 없이 이용 | 대기 시간 바로 입장"
+  }
+];
 
 export default function ReviewSection() {
   return (
@@ -215,7 +289,112 @@ export default function ReviewSection() {
             </div>
           </div>
         </motion.div>
+
+        {/* 리뷰 슬라이더 섹션 */}
+        <ReviewSlider />
       </div>
     </section>
+  );
+}
+
+// 리뷰 슬라이더 컴포넌트
+function ReviewSlider() {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  const nextSlide = () => {
+    setCurrentIndex((prevIndex) => 
+      prevIndex === reviewSlides.length - 1 ? 0 : prevIndex + 1
+    );
+  };
+
+  const prevSlide = () => {
+    setCurrentIndex((prevIndex) => 
+      prevIndex === 0 ? reviewSlides.length - 1 : prevIndex - 1
+    );
+  };
+
+  return (
+    <motion.div 
+      className="mt-20"
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6, delay: 0.4 }}
+      viewport={{ once: true }}
+    >
+      <div className="text-center mb-12">
+        <h3 className="text-3xl md:text-4xl font-bold text-noidea-dark mb-4">
+          실제 고객들의 생생한 후기
+        </h3>
+        <p className="text-xl text-noidea-light-gray">
+          직접 경험한 고객들의 솔직한 리뷰를 확인해보세요
+        </p>
+      </div>
+
+      <div className="relative max-w-4xl mx-auto">
+        {/* 슬라이더 컨테이너 */}
+        <div className="relative overflow-hidden rounded-2xl shadow-2xl">
+          <div 
+            className="flex transition-transform duration-500 ease-in-out"
+            style={{ transform: `translateX(-${currentIndex * 100}%)` }}
+          >
+            {reviewSlides.map((slide, index) => (
+              <div key={index} className="w-full flex-shrink-0">
+                <div className="relative">
+                  <img
+                    src={slide.image}
+                    alt={slide.alt}
+                    className="w-full h-[500px] md:h-[600px] object-contain bg-white"
+                  />
+                  
+                  {/* 하단 제목 오버레이 */}
+                  <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
+                    <h4 className="text-white text-lg md:text-xl font-bold text-center">
+                      {slide.title}
+                    </h4>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* 네비게이션 버튼 */}
+        <button
+          onClick={prevSlide}
+          className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white text-noidea-dark rounded-full p-3 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110"
+        >
+          <ChevronLeft size={24} />
+        </button>
+        
+        <button
+          onClick={nextSlide}
+          className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white text-noidea-dark rounded-full p-3 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110"
+        >
+          <ChevronRight size={24} />
+        </button>
+
+        {/* 인디케이터 */}
+        <div className="flex justify-center mt-6 space-x-2">
+          {reviewSlides.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrentIndex(index)}
+              className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                index === currentIndex 
+                  ? 'bg-noidea-blue scale-125' 
+                  : 'bg-noidea-light-gray hover:bg-noidea-blue/60'
+              }`}
+            />
+          ))}
+        </div>
+
+        {/* 슬라이더 정보 */}
+        <div className="text-center mt-6">
+          <p className="text-noidea-light-gray">
+            {currentIndex + 1} / {reviewSlides.length}
+          </p>
+        </div>
+      </div>
+    </motion.div>
   );
 }

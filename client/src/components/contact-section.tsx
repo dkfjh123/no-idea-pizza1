@@ -77,7 +77,7 @@ export default function ContactSection() {
         </motion.div>
         
         <motion.div 
-          className="max-w-2xl mx-auto"
+          className="max-w-2xl mx-auto glass-effect rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}

@@ -48,7 +48,7 @@ export default function FranchiseSection() {
           {franchiseSteps.map((step, index) => (
             <motion.div 
               key={step.number}
-              className="bg-white rounded-2xl p-8 text-center shadow-lg"
+              className="glass-effect rounded-2xl p-8 text-center shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
@@ -70,7 +70,7 @@ export default function FranchiseSection() {
           transition={{ duration: 0.6, delay: 0.3 }}
           viewport={{ once: true }}
         >
-          <div className="bg-white rounded-2xl p-8 shadow-lg max-w-2xl mx-auto">
+          <div className="glass-effect rounded-2xl p-8 shadow-lg max-w-2xl mx-auto hover:shadow-xl transition-all duration-300">
             <h3 className="text-2xl font-bold text-noidea-dark mb-4">지금 시작하세요</h3>
             <p className="text-noidea-light-gray mb-6">
               상세한 가맹 정보를 확인하고 무료 상담을 받아보세요

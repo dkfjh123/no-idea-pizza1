@@ -13,7 +13,7 @@ export default function HeroSection() {
 
   return (
     <section className="hero-bg min-h-screen flex items-center justify-center relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mt-[30px] mb-[30px]">
         
         {/* Left Content */}
         <motion.div 

@@ -9,7 +9,7 @@ import Footer from "@/components/footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen premium-bg font-korean">
+    <div className="min-h-screen premium-gradient font-korean">
       <Navigation />
       <HeroSection />
       <div className="section-bg">

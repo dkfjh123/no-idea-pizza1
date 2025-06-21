@@ -2,16 +2,16 @@ import { motion } from "framer-motion";
 
 export default function VideoSection() {
   return (
-    <section className="py-20 bg-noidea-dark">
+    <section className="py-12 bg-noidea-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
-          className="text-center mb-12"
+          className="text-center mb-8"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
             노아이디어피자 스토리
           </h2>
           <p className="text-xl text-gray-300">
@@ -39,14 +39,14 @@ export default function VideoSection() {
         </motion.div>
         
         <motion.div 
-          className="text-center mt-12"
+          className="text-center mt-8"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
           viewport={{ once: true }}
         >
-          <div className="glass-effect rounded-2xl p-8 max-w-2xl mx-auto">
-            <h3 className="text-2xl font-bold text-noidea-dark mb-4">
+          <div className="glass-effect rounded-2xl p-6 max-w-2xl mx-auto">
+            <h3 className="text-2xl font-bold text-noidea-dark mb-3">
               "광고보다 맛을 연구했습니다"
             </h3>
             <p className="text-noidea-light-gray leading-relaxed">
@@ -58,14 +58,14 @@ export default function VideoSection() {
         
         {/* YouTube Shorts Section */}
         <motion.div 
-          className="mt-20"
+          className="mt-12"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.6 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-3xl font-bold text-white text-center mb-8">맛과 힙한 감성</h3>
-          <p className="text-xl text-gray-300 text-center mb-12">노아이디어피자를 만나보세요.</p>
+          <h3 className="text-3xl font-bold text-white text-center mb-6">맛과 힙한 감성</h3>
+          <p className="text-xl text-gray-300 text-center mb-8">노아이디어피자를 만나보세요.</p>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* First Short */}

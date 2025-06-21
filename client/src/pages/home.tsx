@@ -1,5 +1,6 @@
 import Navigation from "@/components/navigation";
 import HeroSection from "@/components/hero-section";
+import VideoSection from "@/components/video-section";
 import ReviewSection from "@/components/review-section";
 import MenuSection from "@/components/menu-section";
 import AboutSection from "@/components/about-section";
@@ -12,6 +13,7 @@ export default function Home() {
     <div className="min-h-screen premium-gradient font-korean">
       <Navigation />
       <HeroSection />
+      <VideoSection />
       <div className="section-bg">
         <ReviewSection />
         <MenuSection />

@@ -109,7 +109,9 @@ Preferred communication style: Simple, everyday language.
 ✓ Cleaned up hero section by removing buttons and drink image
 ✓ Added interactive image slider with 5 images in hero section
 ✓ Implemented auto-slide, manual navigation, and smooth animations
-- June 21, 2025: Background redesign and image slider completed
+✓ Created dedicated video section with YouTube embed after hero
+✓ Applied responsive design and smooth animations to video section
+- June 21, 2025: Background redesign, image slider, and video section completed
 
 ## Changelog
 

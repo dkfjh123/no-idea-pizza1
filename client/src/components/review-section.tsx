@@ -18,12 +18,6 @@ export default function ReviewSection() {
           
           <div className="max-w-4xl mx-auto glass-effect rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
             <div className="flex flex-col md:flex-row items-center gap-8">
-              <div className="flex-shrink-0">
-                <div className="w-20 h-20 bg-noidea-blue rounded-full flex items-center justify-center text-white font-bold text-2xl">
-                  72
-                </div>
-              </div>
-              
               <div className="flex-1 text-left">
                 <div className="mb-4">
                   <span className="bg-noidea-yellow px-4 py-2 rounded-full text-sm font-medium text-noidea-dark">
@@ -48,10 +42,14 @@ export default function ReviewSection() {
               </div>
               
               <div className="flex-shrink-0">
-                <div className="glass-effect rounded-lg p-4 shadow-md">
+                <div className="glass-effect rounded-lg p-6 shadow-md text-center">
                   <div className="text-xs text-noidea-light-gray mb-2">배달앱 주문내역</div>
-                  <div className="text-sm font-medium text-noidea-dark">노아이디어피자 × 72</div>
-                  <div className="text-xs text-noidea-blue mt-1">2023.03 ~ 현재</div>
+                  <div className="text-5xl font-bold text-noidea-blue mb-2">72</div>
+                  <div className="text-lg font-semibold text-noidea-dark mb-1">회 주문</div>
+                  <div className="text-xs text-noidea-light-gray">2023.03 ~ 현재</div>
+                  <div className="mt-3 px-3 py-1 bg-noidea-yellow rounded-full text-xs font-medium text-noidea-dark">
+                    진짜 고객
+                  </div>
                 </div>
               </div>
             </div>

@@ -25,7 +25,7 @@ export default function HeroSection() {
           <div className="mb-6">
             <motion.img 
               src={logoPath} 
-              className="h-16 w-16 mx-auto lg:mx-0"
+              className="h-24 w-24 mx-auto lg:mx-0"
               alt="No Idea Pizza Character"
               animate={{ y: [-10, 10, -10] }}
               transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}

@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import logoImage from "@assets/전통적인 폴리쉬 방식으로 만든 도우를 사용해 쫄깃하고 바삭한 식감을 제공합니다._1750501810612.png";
 
 export default function BrandIntroSection() {
   return (
@@ -13,6 +14,20 @@ export default function BrandIntroSection() {
           transition={{ duration: 1 }}
           viewport={{ once: true }}
         >
+          <motion.div
+            className="flex justify-center mb-8"
+            initial={{ opacity: 0, scale: 0.8 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+          >
+            <img 
+              src={logoImage} 
+              alt="노아이디어 피자 로고"
+              className="w-32 h-32 md:w-40 md:h-40 object-contain"
+            />
+          </motion.div>
+          
           <h1 className="text-5xl md:text-7xl font-bold text-noidea-dark mb-6">
             <span className="block">아무 생각 없을 때,</span>
             <span className="block text-noidea-blue">진짜가 보인다.</span>

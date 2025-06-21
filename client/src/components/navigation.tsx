@@ -34,6 +34,12 @@ export default function Navigation() {
                 onClick={() => scrollToSection('menu')}
                 className="text-noidea-gray hover:text-noidea-blue px-3 py-2 text-sm font-medium transition-colors"
               >
+                브랜드 스토리
+              </button>
+              <button 
+                onClick={() => scrollToSection('actual-menu')}
+                className="text-noidea-gray hover:text-noidea-blue px-3 py-2 text-sm font-medium transition-colors"
+              >
                 메뉴
               </button>
               <button 

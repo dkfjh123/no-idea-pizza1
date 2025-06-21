@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import logoPath from "@assets/Logo_noidea_1750470298243.png";
-import pizzaImage from "@assets/pizza1_1750426908586.png";
+import pizzaImage from "@assets/menu_noidea_1750470796335.png";
 import drinkImage from "@assets/ex_1750426908584.jpg";
 
 export default function HeroSection() {
@@ -25,7 +25,7 @@ export default function HeroSection() {
           <div className="mb-6">
             <motion.img 
               src={logoPath} 
-              className="h-24 w-24 mx-auto lg:mx-0"
+              className="h-32 w-32 mx-auto lg:mx-0"
               alt="No Idea Pizza Character"
               animate={{ y: [-10, 10, -10] }}
               transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
@@ -72,7 +72,7 @@ export default function HeroSection() {
           <div className="relative">
             <img 
               src={pizzaImage} 
-              className="rounded-2xl shadow-2xl w-96 h-96 object-cover" 
+              className="rounded-2xl shadow-2xl w-full max-w-lg h-80 object-cover" 
               alt="Signature No Idea Pizza with natural lighting" 
             />
             <div className="absolute -bottom-8 -left-8">

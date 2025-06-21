@@ -1,30 +1,30 @@
 import { motion } from "framer-motion";
-import pizza1Image from "@assets/pizza1_1750426908586.png";
-import pizza2Image from "@assets/pizza2_1750426908587.png";
-import pizza3Image from "@assets/pizza3_1750426908586.png";
+import pizza1Image from "@assets/youtue_nip_1750470653764.png";
+import pizza2Image from "@assets/menu_noidea_1750470796335.png";
+import pizza3Image from "@assets/pizza_1750470796335.png";
 import drinkImage from "@assets/ex_1750426908584.jpg";
 
 export default function MenuSection() {
   const pizzaItems = [
     {
       id: 1,
-      name: "아루굴라 피자",
-      description: "신선한 아루굴라와 발사믹 글레이즈",
-      price: "₩18,900",
+      name: "시그니처 피자",
+      description: "노아이디어피자만의 특별한 레시피",
+      price: "₩19,900",
       image: pizza1Image
     },
     {
       id: 2,
-      name: "베지테리안 피자",
-      description: "신선한 야채와 허브의 조화",
-      price: "₩16,900",
+      name: "클래식 피자",
+      description: "정통 이탈리안 스타일의 맛",
+      price: "₩17,900",
       image: pizza2Image
     },
     {
       id: 3,
-      name: "갈릭 브레드",
-      description: "바삭한 식감과 진한 마늘향",
-      price: "₩8,900",
+      name: "프리미엄 피자",
+      description: "최고급 재료로 만든 특선 피자",
+      price: "₩22,900",
       image: pizza3Image
     }
   ];
@@ -80,7 +80,7 @@ export default function MenuSection() {
             >
               <img 
                 src={item.image} 
-                className="w-full h-64 object-cover" 
+                className="w-full h-72 object-cover" 
                 alt={item.name}
               />
               <div className="p-6">

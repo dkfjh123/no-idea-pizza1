@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import mascotImage from "@assets/image 1_1750426908585.png";
+import mascotImage from "@assets/image 1_1750470796337.png";
 
 export default function AboutSection() {
   const features = [
@@ -58,7 +58,7 @@ export default function AboutSection() {
             <div className="relative">
               <motion.img 
                 src={mascotImage} 
-                className="w-80 h-80 object-contain"
+                className="w-96 h-96 object-contain"
                 alt="No Idea Pizza mascot character with pizza"
                 animate={{ y: [-10, 10, -10] }}
                 transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}

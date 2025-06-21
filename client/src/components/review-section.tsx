@@ -2,6 +2,9 @@ import { motion } from "framer-motion";
 import orderHistoryImage from "@assets/image_1750472409345.png";
 import pizzaShowcaseImage from "@assets/menu_1750482132001.png";
 import appMockupImage from "@assets/mockup_nip_1750482132002.png";
+import reviewImage1 from "@assets/다운로드 (1)_1750482260907.jpeg";
+import reviewImage2 from "@assets/다운로드 (2)_1750482260906.jpeg";
+import reviewImage3 from "@assets/다운로드 (3)_1750482260906.jpeg";
 
 export default function ReviewSection() {
   return (
@@ -121,12 +124,87 @@ export default function ReviewSection() {
           </div>
         </motion.div>
 
+        {/* 후기가 넘쳐나는 브랜드 */}
+        <motion.div 
+          className="mt-16"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          viewport={{ once: true }}
+        >
+          <h3 className="text-3xl font-bold text-noidea-dark text-center mb-4">
+            후기가 넘쳐나는 그 브랜드
+          </h3>
+          <p className="text-xl text-noidea-light-gray text-center mb-10">
+            진짜 맛있다는 증거는 계속해서 쌓여갑니다
+          </p>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            <motion.div 
+              className="glass-effect rounded-2xl p-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.5 }}
+              viewport={{ once: true }}
+            >
+              <img 
+                src={reviewImage1}
+                alt="노아이디어 피자 고객 후기 1"
+                className="w-full h-48 object-cover rounded-xl shadow-md mb-3"
+              />
+              <div className="text-center">
+                <span className="inline-block bg-noidea-yellow px-3 py-1 rounded-full text-xs font-medium text-noidea-dark">
+                  💬 실제 후기
+                </span>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              className="glass-effect rounded-2xl p-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.7 }}
+              viewport={{ once: true }}
+            >
+              <img 
+                src={reviewImage2}
+                alt="노아이디어 피자 고객 후기 2"
+                className="w-full h-48 object-cover rounded-xl shadow-md mb-3"
+              />
+              <div className="text-center">
+                <span className="inline-block bg-noidea-blue text-white px-3 py-1 rounded-full text-xs font-medium">
+                  📸 고객 인증
+                </span>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              className="glass-effect rounded-2xl p-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.9 }}
+              viewport={{ once: true }}
+            >
+              <img 
+                src={reviewImage3}
+                alt="노아이디어 피자 고객 후기 3"
+                className="w-full h-48 object-cover rounded-xl shadow-md mb-3"
+              />
+              <div className="text-center">
+                <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow bg-clip-text text-transparent px-3 py-1 rounded-full text-xs font-bold">
+                  ⭐ 만족도 100%
+                </span>
+              </div>
+            </motion.div>
+          </div>
+        </motion.div>
+
         {/* 신뢰성 강조 */}
         <motion.div 
           className="mt-12 text-center"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.8 }}
+          transition={{ duration: 0.6, delay: 1.0 }}
           viewport={{ once: true }}
         >
           <div className="inline-flex items-center gap-4 bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 px-8 py-4 rounded-2xl border border-noidea-blue/20">

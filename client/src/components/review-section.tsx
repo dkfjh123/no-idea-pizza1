@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import orderHistoryImage from "@assets/image_1750472409345.png";
 
 export default function ReviewSection() {
   return (
@@ -30,9 +31,13 @@ export default function ReviewSection() {
                   </span>
                 </div>
                 
-                <blockquote className="text-xl md:text-2xl text-noidea-gray font-medium leading-relaxed">
-                  "수저포크 필요 없어요. 피자만 주세요."
-                </blockquote>
+                <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-noidea-blue">
+                  <img 
+                    src={orderHistoryImage}
+                    alt="실제 고객 주문내역 - 1UFLSL 고객 72회 주문"
+                    className="w-full max-w-sm mx-auto rounded-lg shadow-sm"
+                  />
+                </div>
                 
                 <div className="flex items-center mt-4">
                   <div className="flex text-noidea-yellow text-2xl">

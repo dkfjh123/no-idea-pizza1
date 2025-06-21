@@ -3,10 +3,10 @@ import logoImage from "@assets/전통적인 폴리쉬 방식으로 만든 도우
 
 export default function BrandIntroSection() {
   return (
-    <section className="py-12 bg-gradient-to-br from-slate-50 via-gray-100 to-blue-50 relative overflow-hidden">
+    <section className="py-12 bg-gradient-to-br from-blue-900 via-blue-700 to-yellow-400 relative overflow-hidden">
       {/* 고급스러운 배경 오버레이 */}
-      <div className="absolute inset-0 bg-gradient-to-r from-indigo-50/30 via-white/60 to-amber-50/30"></div>
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/10 to-gray-50/50"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-blue-800/40 via-indigo-600/30 to-yellow-500/40"></div>
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-900/20 to-yellow-600/20"></div>
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <motion.div 
           initial={{ opacity: 0, y: 50 }}
@@ -28,13 +28,13 @@ export default function BrandIntroSection() {
             />
           </motion.div>
           
-          <h1 className="text-5xl md:text-7xl font-bold text-noidea-dark mb-4">
+          <h1 className="text-3xl sm:text-5xl md:text-7xl font-bold text-white mb-4">
             <span className="block">아무 생각 없을 때,</span>
-            <span className="block text-noidea-blue">진짜가 보인다.</span>
+            <span className="block text-yellow-200">진짜가 보인다.</span>
           </h1>
           
           <motion.p 
-            className="text-3xl md:text-4xl font-bebas text-noidea-gray mb-6"
+            className="text-xl sm:text-3xl md:text-4xl font-bebas text-blue-100 mb-6"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.3 }}
@@ -44,7 +44,7 @@ export default function BrandIntroSection() {
           </motion.p>
           
           <motion.p 
-            className="text-xl md:text-2xl text-noidea-light-gray mb-8 leading-relaxed max-w-3xl mx-auto"
+            className="text-base sm:text-xl md:text-2xl text-blue-50 mb-8 leading-relaxed max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.6 }}
@@ -68,7 +68,7 @@ export default function BrandIntroSection() {
                   element.scrollIntoView({ behavior: 'smooth' });
                 }
               }}
-              className="bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-10 py-4 rounded-full text-lg font-bold hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl"
+              className="bg-gradient-to-r from-yellow-400 to-yellow-500 text-blue-900 px-10 py-4 rounded-full text-lg font-bold hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl hover:from-yellow-300 hover:to-yellow-400"
             >
               진짜 후기 확인하기
             </button>

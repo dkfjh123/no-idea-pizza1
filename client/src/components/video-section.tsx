@@ -65,9 +65,7 @@ export default function VideoSection() {
           viewport={{ once: true }}
         >
           <h3 className="text-3xl font-bold text-white text-center mb-8">맛과 힙한 감성</h3>
-          <p className="text-xl text-gray-300 text-center mb-12">
-            짧고 강렬한 피자 이야기
-          </p>
+          <p className="text-xl text-gray-300 text-center mb-12">노아이디어피자를 만나보세요.</p>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* First Short */}

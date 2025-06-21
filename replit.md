@@ -117,7 +117,9 @@ Preferred communication style: Simple, everyday language.
 ✓ Updated with high-quality pizza images and brand assets
 ✓ Enhanced hero background with subtle brand character overlay
 ✓ Optimized background opacity for better text readability
-- June 21, 2025: Background redesign, image slider, video section, review enhancement, image optimization, and brand background integration completed
+✓ Added YouTube Shorts section with 2 vertical videos
+✓ Implemented responsive design for mobile and desktop viewing
+- June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, and brand background integration completed
 
 ## Changelog
 

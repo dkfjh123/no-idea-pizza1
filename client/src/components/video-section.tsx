@@ -55,6 +55,64 @@ export default function VideoSection() {
             </p>
           </div>
         </motion.div>
+        
+        {/* YouTube Shorts Section */}
+        <motion.div 
+          className="mt-20"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.6 }}
+          viewport={{ once: true }}
+        >
+          <h3 className="text-3xl font-bold text-white text-center mb-8">
+            노아이디어피자 숏츠
+          </h3>
+          <p className="text-xl text-gray-300 text-center mb-12">
+            짧고 강렬한 피자 이야기
+          </p>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            {/* First Short */}
+            <motion.div 
+              className="relative"
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, delay: 0.8 }}
+              viewport={{ once: true }}
+            >
+              <div className="relative w-full" style={{ paddingBottom: '177.78%' }}>
+                <iframe
+                  className="absolute top-0 left-0 w-full h-full rounded-2xl shadow-xl"
+                  src="https://www.youtube.com/embed/XRrv3VKr3_g"
+                  title="노아이디어피자 숏츠 1"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            </motion.div>
+            
+            {/* Second Short */}
+            <motion.div 
+              className="relative"
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, delay: 1.0 }}
+              viewport={{ once: true }}
+            >
+              <div className="relative w-full" style={{ paddingBottom: '177.78%' }}>
+                <iframe
+                  className="absolute top-0 left-0 w-full h-full rounded-2xl shadow-xl"
+                  src="https://www.youtube.com/embed/R0sv5TMAwtA"
+                  title="노아이디어피자 숏츠 2"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            </motion.div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

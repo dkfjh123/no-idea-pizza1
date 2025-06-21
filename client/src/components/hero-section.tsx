@@ -1,21 +1,19 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect } from "react";
 
-import pizzaImage1 from "@assets/menu_noidea_1750470796335.png";
-import pizzaImage2 from "@assets/youtue_nip_1750470653764.png";
-import pizzaImage3 from "@assets/pizza_1750470796335.png";
-import menuImage from "@assets/menu_1750471904740.png";
-import youtubeImage from "@assets/youtue_nip_1750471904741.png";
+import youtubeImage from "@assets/youtue_nip_1750472593136.png";
+import logoImage from "@assets/화면 캡처 2025-06-17 232626_1750472611046.png";
+import pizza1Image from "@assets/pizza1_1750472637464.png";
+import pizza2Image from "@assets/pizza2_1750472632218.png";
 
 export default function HeroSection() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   
   const images = [
-    { src: pizzaImage1, alt: "시그니처 노아이디어 피자" },
-    { src: pizzaImage2, alt: "유튜브 소개 피자" },
-    { src: pizzaImage3, alt: "프리미엄 피자" },
-    { src: menuImage, alt: "다양한 메뉴 컬렉션" },
-    { src: youtubeImage, alt: "노아이디어 피자 유튜브" }
+    { src: pizza1Image, alt: "프리미엄 피자 메뉴" },
+    { src: pizza2Image, alt: "시그니처 피자 메뉴" },
+    { src: youtubeImage, alt: "노아이디어 피자 유튜브" },
+    { src: logoImage, alt: "노아이디어 피자 브랜드 로고" }
   ];
 
   useEffect(() => {
@@ -68,17 +66,17 @@ export default function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.3 }}
         >
-          <div className="relative w-full max-w-lg">
+          <div className="relative w-full">
             <AnimatePresence mode="wait">
               <motion.img 
                 key={currentImageIndex}
                 src={images[currentImageIndex].src}
-                className="rounded-2xl shadow-2xl w-full h-80 object-cover"
+                className="rounded-2xl shadow-2xl w-full h-96 object-contain bg-white"
                 alt={images[currentImageIndex].alt}
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 1.1 }}
-                transition={{ duration: 0.5 }}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.3 }}
               />
             </AnimatePresence>
 

@@ -15,7 +15,7 @@ export default function ReviewSection() {
             "72번 시켜 먹은 피자, <br className="md:hidden" />말 다 했죠?"
           </h2>
           
-          <div className="max-w-4xl mx-auto bg-noidea-cream rounded-2xl p-8 shadow-lg">
+          <div className="max-w-4xl mx-auto glass-effect rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
             <div className="flex flex-col md:flex-row items-center gap-8">
               <div className="flex-shrink-0">
                 <div className="w-20 h-20 bg-noidea-blue rounded-full flex items-center justify-center text-white font-bold text-2xl">
@@ -43,7 +43,7 @@ export default function ReviewSection() {
               </div>
               
               <div className="flex-shrink-0">
-                <div className="bg-white rounded-lg p-4 shadow-md border">
+                <div className="glass-effect rounded-lg p-4 shadow-md">
                   <div className="text-xs text-noidea-light-gray mb-2">배달앱 주문내역</div>
                   <div className="text-sm font-medium text-noidea-dark">노아이디어피자 × 72</div>
                   <div className="text-xs text-noidea-blue mt-1">2023.03 ~ 현재</div>

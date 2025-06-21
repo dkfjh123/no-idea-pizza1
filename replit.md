@@ -137,6 +137,8 @@ Preferred communication style: Simple, everyday language.
 ✓ Optimized Polish Dough section layout with image positioned right and check marks for features
 ✓ Replaced hero section image slider with YouTube Shorts video embed
 ✓ Streamlined hero section design by removing image carousel complexity
+✓ Redesigned hero section with full-screen video background and floating text overlay
+✓ Enhanced cinematic experience with autoplay video and smooth text animations
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
 
 ## Changelog

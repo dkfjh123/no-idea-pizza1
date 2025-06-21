@@ -1,10 +1,51 @@
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
+import { useState } from "react";
+import { X } from "lucide-react";
 import headerMenuImage from "@assets/상단_1750481246584.png";
 import mainMenuImage from "@assets/화면 캡처 2025-06-21 133853_1750481246584.png";
 import signatureMenuImage from "@assets/스크린샷 2025-06-21 133822_1750481246585.png";
+import fullMenuImage from "@assets/whole_1750499720866.png";
 
 export default function ActualMenuSection() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const openModal = () => setIsModalOpen(true);
+  const closeModal = () => setIsModalOpen(false);
+
   return (
+    <>
+      {/* 모달 */}
+      <AnimatePresence>
+        {isModalOpen && (
+          <motion.div
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={closeModal}
+          >
+            <motion.div
+              className="relative max-w-4xl max-h-[90vh] overflow-auto bg-white rounded-2xl p-4"
+              initial={{ scale: 0.8, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.8, opacity: 0 }}
+              onClick={(e) => e.stopPropagation()}
+            >
+              <button
+                onClick={closeModal}
+                className="absolute top-4 right-4 z-10 bg-white/90 hover:bg-white text-gray-800 rounded-full p-2 transition-colors duration-200"
+              >
+                <X size={24} />
+              </button>
+              <img 
+                src={fullMenuImage}
+                alt="노아이디어 피자 전체 메뉴"
+                className="w-full h-auto rounded-xl"
+              />
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     <section id="actual-menu" className="py-20 bg-gradient-to-br from-blue-50 via-white to-yellow-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -45,12 +86,20 @@ export default function ActualMenuSection() {
           transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <div className="glass-effect rounded-3xl p-8 shadow-2xl hover:shadow-3xl transition-all duration-500 hover:scale-105">
+          <div 
+            className="glass-effect rounded-3xl p-8 shadow-2xl hover:shadow-3xl transition-all duration-500 hover:scale-105 cursor-pointer"
+            onClick={openModal}
+          >
             <img 
               src={mainMenuImage} 
               className="w-full h-auto rounded-2xl" 
               alt="노아이디어 피자 메인 메뉴"
             />
+            <div className="text-center mt-4">
+              <span className="inline-block bg-noidea-blue text-white px-4 py-2 rounded-full text-sm font-medium">
+                📋 전체 메뉴 보기
+              </span>
+            </div>
           </div>
         </motion.div>
 
@@ -62,12 +111,20 @@ export default function ActualMenuSection() {
           transition={{ duration: 0.8, delay: 0.4 }}
           viewport={{ once: true }}
         >
-          <div className="glass-effect rounded-3xl p-8 shadow-2xl hover:shadow-3xl transition-all duration-500 hover:scale-105">
+          <div 
+            className="glass-effect rounded-3xl p-8 shadow-2xl hover:shadow-3xl transition-all duration-500 hover:scale-105 cursor-pointer"
+            onClick={openModal}
+          >
             <img 
               src={signatureMenuImage} 
               className="w-full h-auto rounded-2xl" 
               alt="노아이디어 피자 시그니처 메뉴"
             />
+            <div className="text-center mt-4">
+              <span className="inline-block bg-noidea-yellow text-noidea-dark px-4 py-2 rounded-full text-sm font-medium">
+                📋 전체 메뉴 보기
+              </span>
+            </div>
           </div>
         </motion.div>
 
@@ -118,5 +175,6 @@ export default function ActualMenuSection() {
         </motion.div>
       </div>
     </section>
+    </>
   );
 }

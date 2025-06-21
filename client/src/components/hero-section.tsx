@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import logoPath from "@assets/logo_1750426908584.png";
+import logoPath from "@assets/Logo_noidea_1750470298243.png";
 import pizzaImage from "@assets/pizza1_1750426908586.png";
 import drinkImage from "@assets/ex_1750426908584.jpg";
 

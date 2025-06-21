@@ -64,9 +64,7 @@ export default function VideoSection() {
           transition={{ duration: 0.6, delay: 0.6 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-3xl font-bold text-white text-center mb-8">
-            노아이디어피자 숏츠
-          </h3>
+          <h3 className="text-3xl font-bold text-white text-center mb-8">맛과 힙한 감성</h3>
           <p className="text-xl text-gray-300 text-center mb-12">
             짧고 강렬한 피자 이야기
           </p>

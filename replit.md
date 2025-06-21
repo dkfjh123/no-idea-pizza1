@@ -124,7 +124,8 @@ Preferred communication style: Simple, everyday language.
 ✓ Added separate actual menu section with comprehensive pizza menu including prices and descriptions
 ✓ Updated navigation to reflect new section structure (Brand Story + Menu)
 ✓ Removed auto-slide functionality from hero image slider - now manual click only
-- June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, and slider manual control completed
+✓ Optimized hero image slider dimensions for better proportions and layout balance
+- June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, and dimension optimization completed
 
 ## Changelog
 

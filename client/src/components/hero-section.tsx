@@ -57,12 +57,12 @@ export default function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.3 }}
         >
-          <div className="relative w-full">
+          <div className="relative w-full max-w-md mx-auto">
             <AnimatePresence mode="wait">
               <motion.img 
                 key={currentImageIndex}
                 src={images[currentImageIndex].src}
-                className="rounded-2xl shadow-2xl w-full h-96 object-contain bg-white"
+                className="rounded-2xl shadow-2xl w-full h-80 object-cover bg-white"
                 alt={images[currentImageIndex].alt}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}

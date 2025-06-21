@@ -5,7 +5,7 @@ import youtubeImage from "@assets/youtue_nip_1750472593136.png";
 import logoImage from "@assets/화면 캡처 2025-06-17 232626_1750472611046.png";
 import pizza1Image from "@assets/pizza1_1750472637464.png";
 import pizza2Image from "@assets/pizza2_1750472632218.png";
-import chefImage from "@assets/yunjihwan_94747_An_illustration_of_a_young_Korean_pizza_chef__0f54ccdd-924f-429b-ab9e-e423adfe7f17_1_1750472870593.png";
+import brandBackgroundImage from "@assets/자산 1@3x-100_1750472946320.jpg";
 
 export default function HeroSection() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);

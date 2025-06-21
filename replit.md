@@ -101,7 +101,16 @@ This is a full-stack web application for "No Idea Pizza" (노아이디어피자)
 
 Preferred communication style: Simple, everyday language.
 
+## Recent Changes
+
+✓ Enhanced premium background design with sophisticated gradients
+✓ Added glass morphism effects to all components
+✓ Implemented subtle animation and shimmer effects
+✓ Cleaned up hero section by removing buttons and drink image
+- June 21, 2025: Background redesign completed
+
 ## Changelog
 
 Changelog:
 - June 20, 2025. Initial setup
+- June 21, 2025. Premium background upgrade with glass effects

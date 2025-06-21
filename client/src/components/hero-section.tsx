@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from "framer-motion";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 import youtubeImage from "@assets/youtue_nip_1750472593136.png";
 import logoImage from "@assets/화면 캡처 2025-06-17 232626_1750472611046.png";
@@ -16,16 +16,6 @@ export default function HeroSection() {
     { src: youtubeImage, alt: "노아이디어 피자 유튜브" },
     { src: logoImage, alt: "노아이디어 피자 브랜드 로고" }
   ];
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentImageIndex((prevIndex) => 
-        prevIndex === images.length - 1 ? 0 : prevIndex + 1
-      );
-    }, 4000); // 4초마다 슬라이드 변경
-
-    return () => clearInterval(interval);
-  }, [images.length]);
 
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);

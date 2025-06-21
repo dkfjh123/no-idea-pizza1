@@ -5,6 +5,10 @@ import headerMenuImage from "@assets/상단_1750481246584.png";
 import mainMenuImage from "@assets/화면 캡처 2025-06-21 133853_1750481246584.png";
 import signatureMenuImage from "@assets/스크린샷 2025-06-21 133822_1750481246585.png";
 import fullMenuImage from "@assets/whole_1750499720866.png";
+import store111Image from "@assets/111_1750501410312.jpeg";
+import store222Image from "@assets/222_1750501410311.png";
+import store333Image from "@assets/333_1750501410311.jpeg";
+import store444Image from "@assets/444_1750501410310.png";
 
 export default function ActualMenuSection() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -146,56 +150,84 @@ export default function ActualMenuSection() {
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-              <div className="glass-effect rounded-2xl p-6 bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
-                <h4 className="text-2xl font-bold text-noidea-dark mb-2">이수본점</h4>
-                <p className="text-noidea-light-gray mb-4">메인 본점으로 모든 메뉴 이용 가능</p>
-                <a 
-                  href="https://naver.me/5D8t7hEG" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
-                >
-                  📍 네이버 지도로 보기
-                </a>
+              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+                <img 
+                  src={store111Image} 
+                  alt="이수본점 매장 사진"
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-6">
+                  <h4 className="text-2xl font-bold text-noidea-dark mb-2">이수본점</h4>
+                  <p className="text-noidea-light-gray mb-4">메인 본점으로 모든 메뉴 이용 가능</p>
+                  <a 
+                    href="https://naver.me/5D8t7hEG" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
+                  >
+                    📍 네이버 지도로 보기
+                  </a>
+                </div>
               </div>
               
-              <div className="glass-effect rounded-2xl p-6 bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
-                <h4 className="text-2xl font-bold text-noidea-dark mb-2">안녕인사동점</h4>
-                <p className="text-noidea-light-gray mb-4">인사동 핫플레이스의 노아이디어</p>
-                <a 
-                  href="https://naver.me/xX75Ih73" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
-                >
-                  📍 네이버 지도로 보기
-                </a>
+              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+                <img 
+                  src={store222Image} 
+                  alt="안녕인사동점 매장 사진"
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-6">
+                  <h4 className="text-2xl font-bold text-noidea-dark mb-2">안녕인사동점</h4>
+                  <p className="text-noidea-light-gray mb-4">인사동 핫플레이스의 노아이디어</p>
+                  <a 
+                    href="https://naver.me/xX75Ih73" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
+                  >
+                    📍 네이버 지도로 보기
+                  </a>
+                </div>
               </div>
               
-              <div className="glass-effect rounded-2xl p-6 bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
-                <h4 className="text-2xl font-bold text-noidea-dark mb-2">목동직영점</h4>
-                <p className="text-noidea-light-gray mb-4">목동 지역 최고의 피자 맛집</p>
-                <a 
-                  href="https://naver.me/GV2tGHiB" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
-                >
-                  📍 네이버 지도로 보기
-                </a>
+              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+                <img 
+                  src={store333Image} 
+                  alt="목동직영점 매장 사진"
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-6">
+                  <h4 className="text-2xl font-bold text-noidea-dark mb-2">목동직영점</h4>
+                  <p className="text-noidea-light-gray mb-4">목동 지역 최고의 피자 맛집</p>
+                  <a 
+                    href="https://naver.me/GV2tGHiB" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
+                  >
+                    📍 네이버 지도로 보기
+                  </a>
+                </div>
               </div>
               
-              <div className="glass-effect rounded-2xl p-6 bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
-                <h4 className="text-2xl font-bold text-noidea-dark mb-2">노원점</h4>
-                <p className="text-noidea-light-gray mb-4">노원구 대표 피자 브랜드</p>
-                <a 
-                  href="https://naver.me/FTXemVPN" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
-                >
-                  📍 네이버 지도로 보기
-                </a>
+              <div className="glass-effect rounded-2xl overflow-hidden bg-white/50 hover:bg-white/70 transition-all duration-300 hover:scale-105">
+                <img 
+                  src={store444Image} 
+                  alt="노원점 매장 사진"
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-6">
+                  <h4 className="text-2xl font-bold text-noidea-dark mb-2">노원점</h4>
+                  <p className="text-noidea-light-gray mb-4">노원구 대표 피자 브랜드</p>
+                  <a 
+                    href="https://naver.me/FTXemVPN" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="inline-block bg-noidea-blue text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 hover:scale-105"
+                  >
+                    📍 네이버 지도로 보기
+                  </a>
+                </div>
               </div>
             </div>
             

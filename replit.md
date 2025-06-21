@@ -145,6 +145,7 @@ Preferred communication style: Simple, everyday language.
 ✓ Added modal functionality for full menu viewing in actual menu section
 ✓ Implemented interactive menu images with click-to-expand feature
 ✓ Converted order section to store locations guide with 4 store locations and Naver Map integration
+✓ Added authentic store photos for each location (111-이수본점, 222-안녕인사동점, 333-목동직영점, 444-노원점)
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
 
 ## Changelog

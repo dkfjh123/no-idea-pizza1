@@ -151,6 +151,7 @@ Preferred communication style: Simple, everyday language.
 ✓ Enlarged logo to 2x size for better brand prominence and visual impact
 ✓ Added colorful borders to all 4 store location cards with brand colors and hover effects
 ✓ Enhanced hero section video background with autoplay, mute, and seamless looping for natural background effect
+✓ Updated store location cards with distinct colored borders (blue, orange, purple, red) and matching shadow effects for better visual differentiation
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
 
 ## Changelog

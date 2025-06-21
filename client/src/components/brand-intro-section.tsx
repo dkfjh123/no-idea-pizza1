@@ -2,8 +2,11 @@ import { motion } from "framer-motion";
 
 export default function BrandIntroSection() {
   return (
-    <section className="py-20 bg-gradient-to-br from-white via-noidea-yellow/5 to-noidea-blue/5">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <section className="py-20 bg-gradient-to-br from-slate-50 via-gray-100 to-blue-50 relative overflow-hidden">
+      {/* 고급스러운 배경 오버레이 */}
+      <div className="absolute inset-0 bg-gradient-to-r from-indigo-50/30 via-white/60 to-amber-50/30"></div>
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/10 to-gray-50/50"></div>
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <motion.div 
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}

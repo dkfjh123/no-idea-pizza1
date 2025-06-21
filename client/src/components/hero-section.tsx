@@ -1,9 +1,33 @@
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
+import { useState, useEffect } from "react";
 
-import pizzaImage from "@assets/menu_noidea_1750470796335.png";
-import drinkImage from "@assets/ex_1750426908584.jpg";
+import pizzaImage1 from "@assets/menu_noidea_1750470796335.png";
+import pizzaImage2 from "@assets/youtue_nip_1750470653764.png";
+import pizzaImage3 from "@assets/pizza_1750470796335.png";
+import menuImage from "@assets/menu_1750471904740.png";
+import youtubeImage from "@assets/youtue_nip_1750471904741.png";
 
 export default function HeroSection() {
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  
+  const images = [
+    { src: pizzaImage1, alt: "시그니처 노아이디어 피자" },
+    { src: pizzaImage2, alt: "유튜브 소개 피자" },
+    { src: pizzaImage3, alt: "프리미엄 피자" },
+    { src: menuImage, alt: "다양한 메뉴 컬렉션" },
+    { src: youtubeImage, alt: "노아이디어 피자 유튜브" }
+  ];
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentImageIndex((prevIndex) => 
+        prevIndex === images.length - 1 ? 0 : prevIndex + 1
+      );
+    }, 4000); // 4초마다 슬라이드 변경
+
+    return () => clearInterval(interval);
+  }, [images.length]);
+
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
@@ -37,27 +61,71 @@ export default function HeroSection() {
           </p>
         </motion.div>
         
-        {/* Right Content - Pizza Display */}
+        {/* Right Content - Image Slider */}
         <motion.div 
           className="flex justify-center lg:justify-end"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.3 }}
         >
-          <div className="relative">
-            <img 
-              src={pizzaImage} 
-              className="rounded-2xl shadow-2xl w-full max-w-lg h-80 object-cover" 
-              alt="Signature No Idea Pizza with natural lighting" 
-            />
+          <div className="relative w-full max-w-lg">
+            <AnimatePresence mode="wait">
+              <motion.img 
+                key={currentImageIndex}
+                src={images[currentImageIndex].src}
+                className="rounded-2xl shadow-2xl w-full h-80 object-cover"
+                alt={images[currentImageIndex].alt}
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 1.1 }}
+                transition={{ duration: 0.5 }}
+              />
+            </AnimatePresence>
 
-            <motion.div 
-              className="absolute -top-4 -right-4 bg-noidea-yellow text-noidea-dark px-4 py-2 rounded-full font-bold"
-              animate={{ y: [-5, 5, -5] }}
-              transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+            {/* 슬라이드 인디케이터 */}
+            <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+              {images.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => setCurrentImageIndex(index)}
+                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                    index === currentImageIndex 
+                      ? 'bg-noidea-yellow scale-125' 
+                      : 'bg-white/50 hover:bg-white/70'
+                  }`}
+                />
+              ))}
+            </div>
+
+            {/* NEW 배지 - 첫 번째 이미지일 때만 표시 */}
+            {currentImageIndex === 0 && (
+              <motion.div 
+                className="absolute -top-4 -right-4 bg-noidea-yellow text-noidea-dark px-4 py-2 rounded-full font-bold"
+                animate={{ y: [-5, 5, -5] }}
+                transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+              >
+                NEW!
+              </motion.div>
+            )}
+
+            {/* 네비게이션 화살표 */}
+            <button
+              onClick={() => setCurrentImageIndex(
+                currentImageIndex === 0 ? images.length - 1 : currentImageIndex - 1
+              )}
+              className="absolute left-4 top-1/2 transform -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110"
             >
-              NEW!
-            </motion.div>
+              <span className="text-noidea-dark text-xl">‹</span>
+            </button>
+            
+            <button
+              onClick={() => setCurrentImageIndex(
+                currentImageIndex === images.length - 1 ? 0 : currentImageIndex + 1
+              )}
+              className="absolute right-4 top-1/2 transform -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110"
+            >
+              <span className="text-noidea-dark text-xl">›</span>
+            </button>
           </div>
         </motion.div>
       </div>

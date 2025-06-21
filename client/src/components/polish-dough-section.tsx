@@ -22,34 +22,12 @@ export default function PolishDoughSection() {
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          {/* 이미지 */}
+          {/* 정보 */}
           <motion.div 
-            className="order-2 lg:order-1"
+            className="order-1 lg:order-1"
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            viewport={{ once: true }}
-          >
-            <div className="glass-effect rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300">
-              <img 
-                src={polishDoughImage}
-                alt="폴리쉬 도우 - 전통 발효 방식"
-                className="w-full h-80 object-cover rounded-2xl shadow-lg"
-              />
-              <div className="mt-4 text-center">
-                <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-4 py-2 rounded-full text-sm font-bold">
-                  🍞 Traditional Polish Dough
-                </span>
-              </div>
-            </div>
-          </motion.div>
-
-          {/* 정보 */}
-          <motion.div 
-            className="order-1 lg:order-2"
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
             viewport={{ once: true }}
           >
             <div className="glass-effect rounded-3xl p-8 shadow-xl">
@@ -72,7 +50,7 @@ export default function PolishDoughSection() {
                   transition={{ duration: 0.5, delay: 0.6 }}
                   viewport={{ once: true }}
                 >
-                  <span className="text-noidea-yellow text-xl">✨</span>
+                  <span className="text-noidea-blue text-xl font-bold">✓</span>
                   <div>
                     <h4 className="font-bold text-noidea-dark mb-1">독특한 식감</h4>
                     <p className="text-sm text-noidea-light-gray">겉은 바삭하고 속은 쫄깃한 차별화된 도우 식감을 제공합니다</p>
@@ -86,7 +64,7 @@ export default function PolishDoughSection() {
                   transition={{ duration: 0.5, delay: 0.7 }}
                   viewport={{ once: true }}
                 >
-                  <span className="text-noidea-blue text-xl">🎯</span>
+                  <span className="text-noidea-yellow text-xl font-bold">✓</span>
                   <div>
                     <h4 className="font-bold text-noidea-dark mb-1">깊은 맛</h4>
                     <p className="text-sm text-noidea-light-gray">장시간 발효를 통해 깊고 풍부한 맛을 구현합니다</p>
@@ -100,7 +78,7 @@ export default function PolishDoughSection() {
                   transition={{ duration: 0.5, delay: 0.8 }}
                   viewport={{ once: true }}
                 >
-                  <span className="text-green-500 text-xl">🌱</span>
+                  <span className="text-green-500 text-xl font-bold">✓</span>
                   <div>
                     <h4 className="font-bold text-noidea-dark mb-1">건강한 이미지</h4>
                     <p className="text-sm text-noidea-light-gray">전통적인 방식의 느린 발효는 더 건강한 제품이라는 인식을 줍니다</p>
@@ -114,7 +92,7 @@ export default function PolishDoughSection() {
                   transition={{ duration: 0.5, delay: 0.9 }}
                   viewport={{ once: true }}
                 >
-                  <span className="text-purple-500 text-xl">🏆</span>
+                  <span className="text-purple-500 text-xl font-bold">✓</span>
                   <div>
                     <h4 className="font-bold text-noidea-dark mb-1">브랜드 차별화</h4>
                     <p className="text-sm text-noidea-light-gray">대부분의 프랜차이즈 피자가 사용하지 않는 방식으로 독자적인 포지셔닝을 구축했습니다</p>
@@ -128,12 +106,34 @@ export default function PolishDoughSection() {
                   transition={{ duration: 0.5, delay: 1.0 }}
                   viewport={{ once: true }}
                 >
-                  <span className="text-rose-500 text-xl">👑</span>
+                  <span className="text-rose-500 text-xl font-bold">✓</span>
                   <div>
                     <h4 className="font-bold text-noidea-dark mb-1">프리미엄 이미지</h4>
                     <p className="text-sm text-noidea-light-gray">수제 제작 과정을 통해 프리미엄 이미지를 강화합니다</p>
                   </div>
                 </motion.div>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* 이미지 */}
+          <motion.div 
+            className="order-2 lg:order-2"
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            viewport={{ once: true }}
+          >
+            <div className="glass-effect rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300">
+              <img 
+                src={polishDoughImage}
+                alt="폴리쉬 도우 - 전통 발효 방식"
+                className="w-full h-80 object-cover rounded-2xl shadow-lg"
+              />
+              <div className="mt-4 text-center">
+                <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-4 py-2 rounded-full text-sm font-bold">
+                  Traditional Polish Dough
+                </span>
               </div>
             </div>
           </motion.div>

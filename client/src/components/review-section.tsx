@@ -21,7 +21,7 @@ export default function ReviewSection() {
             "72번 시켜 먹은 피자, <br className="md:hidden" />말 다 했죠?"
           </h2>
           
-          <div className="max-w-4xl mx-auto glass-effect rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+          <div className="max-w-4xl mx-auto glass-effect rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 bg-[#5942ce]">
             <div className="flex flex-col md:flex-row items-center gap-8">
               <div className="flex-1 text-left">
                 <div className="mb-4">

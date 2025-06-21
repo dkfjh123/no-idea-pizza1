@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 import pizzaImage from "@assets/menu_noidea_1750470796335.png";
-import drinkImage from "@assets/ex_1750426908584.jpg";
+
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
@@ -65,13 +65,7 @@ export default function HeroSection() {
               className="rounded-2xl shadow-2xl w-full max-w-lg h-80 object-cover" 
               alt="Signature No Idea Pizza with natural lighting" 
             />
-            <div className="absolute -bottom-8 -left-8">
-              <img 
-                src={drinkImage} 
-                className="rounded-xl shadow-lg w-24 h-32 object-cover" 
-                alt="Iced green tea drink with natural lighting" 
-              />
-            </div>
+
             <motion.div 
               className="absolute -top-4 -right-4 bg-noidea-yellow text-noidea-dark px-4 py-2 rounded-full font-bold"
               animate={{ y: [-5, 5, -5] }}

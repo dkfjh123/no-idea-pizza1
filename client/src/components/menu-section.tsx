@@ -1,58 +1,9 @@
 import { motion } from "framer-motion";
-import pizza1Image from "@assets/youtue_nip_1750470653764.png";
-import pizza2Image from "@assets/menu_noidea_1750470796335.png";
-import pizza3Image from "@assets/pizza_1750470796335.png";
-import drinkImage from "@assets/ex_1750426908584.jpg";
 
 export default function MenuSection() {
-  const pizzaItems = [
-    {
-      id: 1,
-      name: "시그니처 피자",
-      description: "노아이디어피자만의 특별한 레시피",
-      price: "₩19,900",
-      image: pizza1Image
-    },
-    {
-      id: 2,
-      name: "클래식 피자",
-      description: "정통 이탈리안 스타일의 맛",
-      price: "₩17,900",
-      image: pizza2Image
-    },
-    {
-      id: 3,
-      name: "프리미엄 피자",
-      description: "최고급 재료로 만든 특선 피자",
-      price: "₩22,900",
-      image: pizza3Image
-    }
-  ];
-
-  const beverages = [
-    {
-      name: "아이스 그린티",
-      description: "시원하고 깔끔한 맛",
-      price: "₩3,900",
-      image: drinkImage
-    },
-    {
-      name: "아이스 밀크티",
-      description: "부드럽고 진한 풍미",
-      price: "₩4,500",
-      image: drinkImage
-    },
-    {
-      name: "아이스 초콜릿",
-      description: "달콤하고 진한 초콜릿",
-      price: "₩4,900",  
-      image: drinkImage
-    }
-  ];
-
   return (
-    <section id="menu" className="py-20 bg-noidea-cream">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="menu" className="brand-story-bg py-20 relative overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div 
           className="text-center mb-16"
           initial={{ opacity: 0, y: 30 }}
@@ -60,72 +11,88 @@ export default function MenuSection() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">
-            진짜 맛있는 피자
-          </h2>
-          <p className="text-xl text-noidea-light-gray">
-            생각보다 훨씬 맛있어서 놀라게 될 거예요
-          </p>
+          <motion.h2 
+            className="text-5xl md:text-7xl font-bold text-noidea-blue mb-8 font-bebas"
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+          >
+            I want Simple Life !
+          </motion.h2>
+          
+          <motion.div 
+            className="glass-effect rounded-3xl p-12 max-w-5xl mx-auto"
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            viewport={{ once: true }}
+          >
+            <blockquote className="text-2xl md:text-3xl text-noidea-dark font-medium leading-relaxed mb-8">
+              "바쁜 현대사회에서 맛있는 피자로 식사 한끼 정도는 <br className="hidden md:block" />
+              소중한 사람들과 아무 생각없이 즐기자. <br className="hidden md:block" />
+              심플하게 생각하면서 인생을 즐기자"
+            </blockquote>
+            
+            <div className="w-24 h-1 bg-noidea-yellow mx-auto mb-8"></div>
+            
+            <p className="text-lg md:text-xl text-noidea-light-gray leading-relaxed">
+              라는 브랜드 슬로건으로 시작되어, 독특한 브랜드 컨셉과 높은 품질의 피자로 
+              짧은 시간 내에 <span className="font-bold text-noidea-blue">MZ세대를 중심으로 인기</span>를 얻어 
+              빠르게 성장하고 있는 브랜드입니다.
+            </p>
+          </motion.div>
         </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {pizzaItems.map((item, index) => (
-            <motion.div 
-              key={item.id}
-              className="glass-effect rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 hover:scale-105"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
-              viewport={{ once: true }}
-            >
-              <img 
-                src={item.image} 
-                className="w-full h-72 object-cover" 
-                alt={item.name}
-              />
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-noidea-dark mb-2">{item.name}</h3>
-                <p className="text-noidea-light-gray mb-4">{item.description}</p>
-                <div className="flex justify-between items-center">
-                  <span className="text-2xl font-bold text-noidea-blue">{item.price}</span>
-                  <button className="bg-noidea-yellow text-noidea-dark px-4 py-2 rounded-lg font-medium hover:bg-yellow-400 transition-colors">
-                    주문하기
-                  </button>
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </div>
-
-        {/* Beverage Section */}
         <motion.div 
-          className="mt-16"
+          className="text-center"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
+          transition={{ duration: 0.6, delay: 0.4 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-3xl font-bold text-noidea-dark text-center mb-8">완벽한 조합의 음료</h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {beverages.map((beverage, index) => (
-              <motion.div 
-                key={index}
-                className="glass-effect rounded-xl p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                viewport={{ once: true }}
-              >
-                <img 
-                  src={beverage.image} 
-                  className="w-20 h-24 mx-auto mb-4 rounded-lg object-cover" 
-                  alt={beverage.name}
-                />
-                <h4 className="font-bold text-noidea-dark mb-2">{beverage.name}</h4>
-                <p className="text-noidea-light-gray text-sm mb-3">{beverage.description}</p>
-                <span className="text-lg font-bold text-noidea-blue">{beverage.price}</span>
-              </motion.div>
-            ))}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            <motion.div 
+              className="glass-effect rounded-2xl p-8 text-center"
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, delay: 0.6 }}
+              viewport={{ once: true }}
+            >
+              <div className="w-16 h-16 bg-noidea-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-white text-2xl">🍕</span>
+              </div>
+              <h3 className="text-xl font-bold text-noidea-dark mb-3">진짜 맛</h3>
+              <p className="text-noidea-light-gray">광고보다 맛을 연구한 진정성</p>
+            </motion.div>
+            
+            <motion.div 
+              className="glass-effect rounded-2xl p-8 text-center"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.8 }}
+              viewport={{ once: true }}
+            >
+              <div className="w-16 h-16 bg-noidea-yellow rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-noidea-dark text-2xl">❤️</span>
+              </div>
+              <h3 className="text-xl font-bold text-noidea-dark mb-3">심플 라이프</h3>
+              <p className="text-noidea-light-gray">복잡함을 버리고 소중한 순간에 집중</p>
+            </motion.div>
+            
+            <motion.div 
+              className="glass-effect rounded-2xl p-8 text-center"
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, delay: 1.0 }}
+              viewport={{ once: true }}
+            >
+              <div className="w-16 h-16 bg-noidea-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-white text-2xl">🚀</span>
+              </div>
+              <h3 className="text-xl font-bold text-noidea-dark mb-3">MZ 트렌드</h3>
+              <p className="text-noidea-light-gray">젊은 세대가 선택한 새로운 피자 문화</p>
+            </motion.div>
           </div>
         </motion.div>
       </div>

@@ -336,13 +336,8 @@ export default function ReviewSection() {
               <img 
                 src={reviewImage1}
                 alt="노아이디어 피자 고객 후기 1"
-                className="w-full h-48 object-cover rounded-xl shadow-md mb-3"
+                className="w-full h-48 object-cover rounded-xl shadow-md"
               />
-              <div className="text-center">
-                <span className="inline-block bg-noidea-yellow px-3 py-1 rounded-full text-xs font-medium text-noidea-dark">
-                  💬 실제 후기
-                </span>
-              </div>
             </motion.div>
 
             <motion.div 
@@ -355,13 +350,8 @@ export default function ReviewSection() {
               <img 
                 src={reviewImage2}
                 alt="노아이디어 피자 고객 후기 2"
-                className="w-full h-48 object-cover rounded-xl shadow-md mb-3"
+                className="w-full h-48 object-cover rounded-xl shadow-md"
               />
-              <div className="text-center">
-                <span className="inline-block bg-noidea-blue text-white px-3 py-1 rounded-full text-xs font-medium">
-                  📸 고객 인증
-                </span>
-              </div>
             </motion.div>
 
             <motion.div 
@@ -374,13 +364,8 @@ export default function ReviewSection() {
               <img 
                 src={reviewImage3}
                 alt="노아이디어 피자 고객 후기 3"
-                className="w-full h-48 object-cover rounded-xl shadow-md mb-3"
+                className="w-full h-48 object-cover rounded-xl shadow-md"
               />
-              <div className="text-center">
-                <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow bg-clip-text text-transparent px-3 py-1 rounded-full text-xs font-bold">
-                  ⭐ 만족도 100%
-                </span>
-              </div>
             </motion.div>
           </div>
         </motion.div>

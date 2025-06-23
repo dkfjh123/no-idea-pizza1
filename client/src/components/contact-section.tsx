@@ -8,12 +8,16 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Button } from "@/components/ui/button";
+import { Checkbox } from "@/components/ui/checkbox";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
+import { useState } from "react";
 
 export default function ContactSection() {
   const { toast } = useToast();
   const queryClient = useQueryClient();
+  const [privacyDialogOpen, setPrivacyDialogOpen] = useState(false);
 
   const form = useForm<InsertConsultation>({
     resolver: zodResolver(insertConsultationSchema),
@@ -21,13 +25,16 @@ export default function ContactSection() {
       name: "",
       phone: "",
       interest: "",
-      message: ""
+      message: "",
+      privacyConsent: false,
+      marketingConsent: false
     }
   });
 
   const createConsultationMutation = useMutation({
     mutationFn: async (data: InsertConsultation) => {
-      const response = await apiRequest("POST", "/api/consultations", data);
+      const { privacyConsent, marketingConsent, ...consultationData } = data;
+      const response = await apiRequest("POST", "/api/consultations", consultationData);
       return response.json();
     },
     onSuccess: () => {
@@ -167,6 +174,93 @@ export default function ContactSection() {
                   </FormItem>
                 )}
               />
+              
+              {/* Privacy Consent */}
+              <div className="space-y-4 border-t pt-6">
+                <FormField
+                  control={form.control}
+                  name="privacyConsent"
+                  render={({ field }) => (
+                    <FormItem className="flex flex-row items-start space-x-3 space-y-0">
+                      <FormControl>
+                        <Checkbox
+                          checked={field.value}
+                          onCheckedChange={field.onChange}
+                          className="mt-1"
+                        />
+                      </FormControl>
+                      <div className="space-y-1 leading-none">
+                        <FormLabel className="text-sm font-medium">
+                          [필수] 개인정보 수집·이용 동의{" "}
+                          <Dialog open={privacyDialogOpen} onOpenChange={setPrivacyDialogOpen}>
+                            <DialogTrigger asChild>
+                              <button
+                                type="button"
+                                className="text-noidea-blue underline hover:text-blue-700"
+                                onClick={() => setPrivacyDialogOpen(true)}
+                              >
+                                자세히 보기
+                              </button>
+                            </DialogTrigger>
+                            <DialogContent className="max-w-2xl max-h-[80vh] overflow-y-auto">
+                              <DialogHeader>
+                                <DialogTitle>개인정보 수집·이용 동의서</DialogTitle>
+                              </DialogHeader>
+                              <div className="space-y-4 text-sm">
+                                <div>
+                                  <h4 className="font-semibold mb-2">1. 개인정보 수집·이용 목적</h4>
+                                  <p className="text-gray-600">상담 신청 접수, 상담 서비스 제공, 문의사항 답변</p>
+                                </div>
+                                <div>
+                                  <h4 className="font-semibold mb-2">2. 수집하는 개인정보 항목</h4>
+                                  <p className="text-gray-600">필수항목: 이름, 연락처, 관심분야, 문의내용</p>
+                                </div>
+                                <div>
+                                  <h4 className="font-semibold mb-2">3. 개인정보 보유 및 이용기간</h4>
+                                  <p className="text-gray-600">상담 완료 후 3년간 보관 (관련 법령에 따라 보관)</p>
+                                </div>
+                                <div>
+                                  <h4 className="font-semibold mb-2">4. 동의 거부 권리</h4>
+                                  <p className="text-gray-600">
+                                    개인정보 수집·이용에 대한 동의를 거부할 수 있으나, 동의하지 않을 경우 상담 서비스 이용이 제한될 수 있습니다.
+                                  </p>
+                                </div>
+                                <div className="pt-4 border-t">
+                                  <p className="text-xs text-gray-500">
+                                    개인정보보호법에 따라 위와 같이 개인정보를 수집·이용하는데 동의하십니까?
+                                  </p>
+                                </div>
+                              </div>
+                            </DialogContent>
+                          </Dialog>
+                        </FormLabel>
+                        <FormMessage />
+                      </div>
+                    </FormItem>
+                  )}
+                />
+                
+                <FormField
+                  control={form.control}
+                  name="marketingConsent"
+                  render={({ field }) => (
+                    <FormItem className="flex flex-row items-start space-x-3 space-y-0">
+                      <FormControl>
+                        <Checkbox
+                          checked={field.value}
+                          onCheckedChange={field.onChange}
+                          className="mt-1"
+                        />
+                      </FormControl>
+                      <div className="space-y-1 leading-none">
+                        <FormLabel className="text-sm">
+                          [선택] 마케팅 정보 수신 동의 (이벤트, 프로모션 정보 제공)
+                        </FormLabel>
+                      </div>
+                    </FormItem>
+                  )}
+                />
+              </div>
               
               <Button 
                 type="submit" 

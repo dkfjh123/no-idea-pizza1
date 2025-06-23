@@ -25,6 +25,11 @@ export const insertUserSchema = createInsertSchema(users).pick({
 export const insertConsultationSchema = createInsertSchema(consultations).omit({
   id: true,
   createdAt: true,
+}).extend({
+  privacyConsent: z.boolean().refine(val => val === true, {
+    message: "개인정보 수집·이용에 동의해주세요"
+  }),
+  marketingConsent: z.boolean().optional()
 });
 
 export type InsertUser = z.infer<typeof insertUserSchema>;

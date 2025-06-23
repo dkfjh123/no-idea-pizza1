@@ -1,10 +1,90 @@
 import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
 import polishDoughImage from "@assets/yunjihwan_94747_A_close-up_artistic_illustration_of_a_polishe_78bb2d71-7ee0-4478-a3f3-f17ea9b28794_0_1750482635557.png";
 import logoImage from "@assets/전통적인 폴리쉬 방식으로 만든 도우를 사용해 쫄깃하고 바삭한 식감을 제공합니다._1750501810612.png";
 import backgroundDoughImage from "@assets/image_1750648498751.png";
 import fruitDoughImage from "@assets/image_1750648765845.png";
+import newDoughImage from "@assets/image_1750649313712.png";
 
 import yunjihwan_94747_photo_realistic_sketch_hands_kneading_pizza_d_2c302874_5358_466c_b281_05fc7099262c_3 from "@assets/yunjihwan_94747_photo-realistic_sketch_hands_kneading_pizza_d_2c302874-5358-466c-b281-05fc7099262c_3.png";
+
+// 도우 제작 과정 이미지 슬라이더
+function DoughProcessSlider() {
+  const [currentIndex, setCurrentIndex] = useState(0);
+  
+  const doughImages = [
+    {
+      src: fruitDoughImage,
+      alt: "과일액종 폴리쉬 도우 - 과일과 도우",
+      caption: "과일에서 도우까지 - 72시간 발효"
+    },
+    {
+      src: newDoughImage,
+      alt: "노아이디어만의 도우 - 수제 반죽 과정",
+      caption: "장인의 손길 - 수제 반죽"
+    }
+  ];
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentIndex((prevIndex) => 
+        prevIndex === doughImages.length - 1 ? 0 : prevIndex + 1
+      );
+    }, 4000); // 4초마다 슬라이드
+
+    return () => clearInterval(timer);
+  }, [doughImages.length]);
+
+  return (
+    <motion.div 
+      className="flex justify-center mb-16"
+      initial={{ opacity: 0, scale: 0.8 }}
+      whileInView={{ opacity: 1, scale: 1 }}
+      transition={{ duration: 0.8, delay: 0.3 }}
+      viewport={{ once: true }}
+    >
+      <div className="glass-effect rounded-3xl p-6 shadow-xl hover:shadow-2xl transition-all duration-300 max-w-lg">
+        <div className="relative overflow-hidden rounded-2xl">
+          <div 
+            className="flex transition-transform duration-1000 ease-in-out"
+            style={{ transform: `translateX(-${currentIndex * 100}%)` }}
+          >
+            {doughImages.map((image, index) => (
+              <div key={index} className="w-full flex-shrink-0">
+                <img 
+                  src={image.src}
+                  alt={image.alt}
+                  className="w-full h-72 object-cover shadow-lg"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+        
+        <div className="mt-4 text-center">
+          <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-4 py-2 rounded-full text-sm font-bold">
+            {doughImages[currentIndex].caption}
+          </span>
+        </div>
+        
+        {/* 인디케이터 */}
+        <div className="flex justify-center mt-3 space-x-2">
+          {doughImages.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrentIndex(index)}
+              className={`w-2 h-2 rounded-full transition-all duration-300 ${
+                index === currentIndex 
+                  ? 'bg-noidea-blue scale-125' 
+                  : 'bg-noidea-light-gray hover:bg-noidea-blue/60'
+              }`}
+            />
+          ))}
+        </div>
+      </div>
+    </motion.div>
+  );
+}
 
 export default function PolishDoughSection() {
   return (
@@ -33,27 +113,8 @@ export default function PolishDoughSection() {
           <div className="w-32 h-1 bg-noidea-yellow mx-auto rounded-full mt-6"></div>
         </motion.div>
 
-        {/* 과일 도우 이미지 - 중앙 배치 */}
-        <motion.div 
-          className="flex justify-center mb-16"
-          initial={{ opacity: 0, scale: 0.8 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          viewport={{ once: true }}
-        >
-          <div className="glass-effect rounded-3xl p-6 shadow-xl hover:shadow-2xl transition-all duration-300 max-w-md">
-            <img 
-              src={yunjihwan_94747_photo_realistic_sketch_hands_kneading_pizza_d_2c302874_5358_466c_b281_05fc7099262c_3}
-              alt="과일액종 폴리쉬 도우 - 천연 발효 과정"
-              className="w-full h-64 object-cover rounded-2xl shadow-lg"
-            />
-            <div className="mt-4 text-center">
-              <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-4 py-2 rounded-full text-sm font-bold">
-                과일에서 도우까지 - 72시간 발효
-              </span>
-            </div>
-          </div>
-        </motion.div>
+        {/* 도우 제작 과정 슬라이더 */}
+        <DoughProcessSlider />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* 정보 */}

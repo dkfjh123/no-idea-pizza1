@@ -102,8 +102,8 @@ export default function ReviewSection() {
             transition={{ duration: 0.8, delay: 0.3, type: "spring", bounce: 0.4 }}
             viewport={{ once: true }}
           >
-            <div className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-8 py-4 rounded-2xl shadow-2xl transform hover:scale-105 transition-all duration-300">
-              <p className="text-xl md:text-2xl font-bold text-center">
+            <div className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow px-8 py-4 rounded-2xl shadow-2xl transform hover:scale-105 transition-all duration-300">
+              <p className="text-xl md:text-2xl font-bold text-center text-white">
                 단골고객님의 주문은 계속될겁니다! 🍕
               </p>
             </div>

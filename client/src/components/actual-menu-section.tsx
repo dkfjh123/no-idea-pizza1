@@ -53,12 +53,32 @@ export default function ActualMenuSection() {
     <section id="actual-menu" className="py-20 bg-gradient-to-br from-blue-50 via-white to-yellow-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
+        {/* 캐치테이블 링크 */}
+        <motion.div 
+          className="text-center mb-8"
+          initial={{ opacity: 0, y: -20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
+          <a 
+            href="https://app.catchtable.co.kr/ct/shop/noideapizza?from=share&type=WAITING"
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-8 py-4 rounded-2xl font-bold text-lg hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl"
+          >
+            <span className="text-2xl">📱</span>
+            캐치테이블 메뉴보러가기
+            <span className="text-sm opacity-80">(실시간 예약)</span>
+          </a>
+        </motion.div>
+
         {/* 섹션 타이틀 */}
         <motion.div 
           className="text-center mb-12"
           initial={{ opacity: 0, y: -30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: true }}
         >
           <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">

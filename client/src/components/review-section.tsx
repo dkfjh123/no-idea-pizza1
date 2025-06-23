@@ -82,8 +82,16 @@ const reviewSlides = [
 
 export default function ReviewSection() {
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-20 bg-gradient-to-br from-[#F9F9F9] via-[#1446A0]/5 to-[#FFE867]/10 relative overflow-hidden">
+      {/* 배경 장식 요소들 */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute top-10 left-10 w-32 h-32 bg-[#1446A0]/10 rounded-full blur-3xl"></div>
+        <div className="absolute top-1/3 right-20 w-48 h-48 bg-[#FFE867]/15 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 left-1/4 w-40 h-40 bg-[#1446A0]/8 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-10 right-10 w-28 h-28 bg-[#FFE867]/12 rounded-full blur-3xl"></div>
+      </div>
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div 
           className="text-center mb-16"
           initial={{ opacity: 0, y: 30 }}
@@ -107,39 +115,43 @@ export default function ReviewSection() {
             </div>
           </motion.div>
           
-          <div className="max-w-4xl mx-auto glass-effect rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 bg-[#5942ce]">
-            <div className="flex flex-col md:flex-row items-center gap-8">
-              <div className="flex-1 text-left">
-                <div className="mb-4">
-                  <span className="bg-noidea-yellow px-4 py-2 rounded-full text-sm font-medium text-noidea-dark">
-                    고객 1UFLSL – 총 주문 횟수 72회
-                  </span>
-                </div>
-                
-                <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-noidea-blue">
-                  <img 
-                    src={orderHistoryImage}
-                    alt="실제 고객 주문내역 - 1UFLSL 고객 72회 주문"
-                    className="w-full max-w-sm mx-auto rounded-lg shadow-sm"
-                  />
-                </div>
-                
-                <div className="flex items-center mt-4">
-                  <div className="flex text-noidea-yellow text-2xl">
-                    ★★★★★
+          <div className="max-w-4xl mx-auto relative">
+            {/* 메인 카드 배경 그라데이션 */}
+            <div className="absolute inset-0 bg-gradient-to-br from-[#1446A0] via-[#1446A0]/90 to-[#FFE867]/20 rounded-2xl shadow-2xl"></div>
+            <div className="relative bg-white/10 backdrop-blur-lg rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-white/20">
+              <div className="flex flex-col md:flex-row items-center gap-8">
+                <div className="flex-1 text-left">
+                  <div className="mb-4">
+                    <span className="bg-gradient-to-r from-[#FFE867] to-[#FFE867]/90 px-4 py-2 rounded-full text-sm font-medium text-[#1446A0] shadow-lg">
+                      고객 1UFLSL – 총 주문 횟수 72회
+                    </span>
                   </div>
-                  <span className="ml-3 text-noidea-light-gray">5.0/5.0</span>
+                
+                  <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-[#1446A0]">
+                    <img 
+                      src={orderHistoryImage}
+                      alt="실제 고객 주문내역 - 1UFLSL 고객 72회 주문"
+                      className="w-full max-w-sm mx-auto rounded-lg shadow-sm"
+                    />
+                  </div>
+                
+                  <div className="flex items-center mt-4">
+                    <div className="flex text-[#FFE867] text-2xl">
+                      ★★★★★
+                    </div>
+                    <span className="ml-3 text-white/80">5.0/5.0</span>
+                  </div>
                 </div>
-              </div>
               
-              <div className="flex-shrink-0">
-                <div className="glass-effect rounded-lg p-6 shadow-md text-center">
-                  <div className="text-xs text-noidea-light-gray mb-2">배달앱 주문내역</div>
-                  <div className="text-5xl font-bold text-noidea-blue mb-2">72</div>
-                  <div className="text-lg font-semibold text-noidea-dark mb-1">회 주문</div>
-                  <div className="text-xs text-noidea-light-gray">2023년 4월부터 2025년 6월 현재</div>
-                  <div className="mt-3 px-3 py-1 bg-noidea-yellow rounded-full text-xs font-medium text-noidea-dark">
-                    진짜 고객
+                <div className="flex-shrink-0">
+                  <div className="bg-white/20 backdrop-blur-md rounded-lg p-6 shadow-md text-center border border-white/30">
+                    <div className="text-xs text-white/70 mb-2">배달앱 주문내역</div>
+                    <div className="text-5xl font-bold text-[#FFE867] mb-2 drop-shadow-lg">72</div>
+                    <div className="text-lg font-semibold text-white mb-1">회 주문</div>
+                    <div className="text-xs text-white/70">2023년 4월부터 2025년 6월 현재</div>
+                    <div className="mt-3 px-3 py-1 bg-gradient-to-r from-[#FFE867] to-[#FFE867]/90 rounded-full text-xs font-medium text-[#1446A0] shadow-lg">
+                      진짜 고객
+                    </div>
                   </div>
                 </div>
               </div>
@@ -296,7 +308,7 @@ export default function ReviewSection() {
           transition={{ duration: 0.6, delay: 1.0 }}
           viewport={{ once: true }}
         >
-          <div className="inline-flex items-center gap-4 bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 px-8 py-4 rounded-2xl border border-noidea-blue/20">
+          <div className="inline-flex items-center gap-4 bg-gradient-to-r from-[#1446A0]/10 to-[#FFE867]/15 px-8 py-4 rounded-2xl border border-[#1446A0]/20 backdrop-blur-sm shadow-lg">
             <div className="text-2xl">✓</div>
             <div className="text-left">
               <div className="font-bold text-noidea-dark">모든 증거는 실제입니다</div>

@@ -180,6 +180,10 @@ Preferred communication style: Simple, everyday language.
 ✓ Created auto-sliding image carousel showcasing complete dough process from fruit ingredients to artisan craftsmanship
 ✓ Enhanced visual storytelling with smooth 4-second auto-transitions and interactive navigation controls
 ✓ Removed trustworthiness emphasis section ("모든 증거는 실제입니다") for simplified section layout
+✓ Removed bottom emphasis section from Polish dough component for cleaner design
+✓ Removed three-card feature grid from menu section to focus on core messaging
+✓ Added impactful gradient text message "도우는 다르니까, 토핑은 더 특별하고, 가게는 더 힙해진다." with animated accent bars
+✓ Enhanced crown badge title with larger text size and centered positioning in Polish dough section
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
 - Removed "후기가 넘쳐나는 그 브랜드" section including heading, description, and three review image cards with animations
 - Removed trustworthiness emphasis section to streamline review section design

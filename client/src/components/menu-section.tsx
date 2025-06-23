@@ -44,57 +44,42 @@ export default function MenuSection() {
           </motion.div>
         </motion.div>
         
+        {/* 임팩트 메시지 */}
         <motion.div 
-          className="text-center"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
+          className="mt-20 text-center"
+          initial={{ opacity: 0, scale: 0.9 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.4 }}
           viewport={{ once: true }}
         >
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-            <motion.div 
-              className="glass-effect rounded-2xl p-8 text-center"
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.6 }}
+          <div className="glass-effect rounded-3xl p-12 max-w-6xl mx-auto shadow-2xl">
+            <motion.h3 
+              className="text-3xl md:text-5xl lg:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-noidea-blue via-noidea-yellow to-noidea-blue leading-tight"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.6 }}
               viewport={{ once: true }}
             >
-              <div className="w-16 h-16 bg-noidea-blue rounded-full flex items-center justify-center mx-auto mb-4">
-                <span className="text-white text-2xl">🍕</span>
-              </div>
-              <h3 className="text-xl font-bold text-noidea-dark mb-3">진짜 맛</h3>
-              <p className="text-noidea-light-gray">광고보다 맛을 연구한 진정성</p>
-            </motion.div>
+              도우는 다르니까,<br />
+              토핑은 더 특별하고,<br />
+              가게는 더 힙해진다.
+            </motion.h3>
             
+            {/* 강조 효과 */}
             <motion.div 
-              className="glass-effect rounded-2xl p-8 text-center"
-              initial={{ opacity: 0, y: 30 }}
+              className="mt-8 flex justify-center space-x-4"
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.8 }}
               viewport={{ once: true }}
             >
-              <div className="w-16 h-16 bg-noidea-yellow rounded-full flex items-center justify-center mx-auto mb-4">
-                <span className="text-noidea-dark text-2xl">❤️</span>
-              </div>
-              <h3 className="text-xl font-bold text-noidea-dark mb-3">심플 라이프</h3>
-              <p className="text-noidea-light-gray">복잡함을 버리고 소중한 순간에 집중</p>
-            </motion.div>
-            
-            <motion.div 
-              className="glass-effect rounded-2xl p-8 text-center"
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 1.0 }}
-              viewport={{ once: true }}
-            >
-              <div className="w-16 h-16 bg-noidea-blue rounded-full flex items-center justify-center mx-auto mb-4">
-                <span className="text-white text-2xl">🚀</span>
-              </div>
-              <h3 className="text-xl font-bold text-noidea-dark mb-3">MZ 트렌드</h3>
-              <p className="text-noidea-light-gray">젊은 세대가 선택한 새로운 피자 문화</p>
+              <div className="w-8 h-2 bg-noidea-blue rounded-full animate-pulse"></div>
+              <div className="w-8 h-2 bg-noidea-yellow rounded-full animate-pulse delay-75"></div>
+              <div className="w-8 h-2 bg-noidea-blue rounded-full animate-pulse delay-150"></div>
             </motion.div>
           </div>
         </motion.div>
+        
       </div>
     </section>
   );

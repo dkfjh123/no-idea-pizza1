@@ -223,25 +223,7 @@ export default function PolishDoughSection() {
           </motion.div>
         </div>
 
-        {/* 하단 강조 */}
-        <motion.div 
-          className="mt-16 text-center"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 1.2 }}
-          viewport={{ once: true }}
-        >
-          <div className="glass-effect rounded-2xl p-8 max-w-4xl mx-auto shadow-lg">
-            <h3 className="text-2xl md:text-3xl font-bold text-noidea-dark mb-4">
-              <span className="text-noidea-blue">절대 따라할 수 없는</span> 노아이디어만의 독점 기술
-            </h3>
-            <p className="text-noidea-light-gray text-lg leading-relaxed">
-              단순한 이스트가 아닌 <span className="font-bold text-noidea-blue">과일액종으로 만든 폴리쉬 도우</span>는 
-              72시간 이상의 천연 발효를 통해 <span className="font-bold text-noidea-yellow">타 브랜드가 절대 모방할 수 없는 
-              초격차 맛과 식감</span>을 구현합니다. 이것이 바로 노아이디어 피자가 웨이팅 맛집이 된 핵심 비밀입니다.
-            </p>
-          </div>
-        </motion.div>
+        
       </div>
     </section>
   );

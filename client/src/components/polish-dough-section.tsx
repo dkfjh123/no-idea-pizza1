@@ -4,6 +4,8 @@ import logoImage from "@assets/전통적인 폴리쉬 방식으로 만든 도우
 import backgroundDoughImage from "@assets/image_1750648498751.png";
 import fruitDoughImage from "@assets/image_1750648765845.png";
 
+import yunjihwan_94747_photo_realistic_sketch_hands_kneading_pizza_d_2c302874_5358_466c_b281_05fc7099262c_3 from "@assets/yunjihwan_94747_photo-realistic_sketch_hands_kneading_pizza_d_2c302874-5358-466c-b281-05fc7099262c_3.png";
+
 export default function PolishDoughSection() {
   return (
     <section id="polish-dough" className="py-20 bg-gradient-to-br from-noidea-blue/5 via-white to-noidea-yellow/5 relative overflow-hidden">
@@ -41,7 +43,7 @@ export default function PolishDoughSection() {
         >
           <div className="glass-effect rounded-3xl p-6 shadow-xl hover:shadow-2xl transition-all duration-300 max-w-md">
             <img 
-              src={fruitDoughImage}
+              src={yunjihwan_94747_photo_realistic_sketch_hands_kneading_pizza_d_2c302874_5358_466c_b281_05fc7099262c_3}
               alt="과일액종 폴리쉬 도우 - 천연 발효 과정"
               className="w-full h-64 object-cover rounded-2xl shadow-lg"
             />
@@ -118,33 +120,11 @@ export default function PolishDoughSection() {
                   </div>
                 </motion.div>
 
-                {/* 노아이디어만의 도우 이미지 - 중간 배치 */}
-                <motion.div 
-                  className="my-6"
-                  initial={{ opacity: 0, scale: 0.8 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.8, delay: 0.9 }}
-                  viewport={{ once: true }}
-                >
-                  <div className="glass-effect rounded-2xl p-4 shadow-lg hover:shadow-xl transition-all duration-300">
-                    <img 
-                      src={fruitDoughImage}
-                      alt="노아이디어만의 도우 - 과일액종 발효"
-                      className="w-full h-48 object-cover rounded-xl shadow-md"
-                    />
-                    <div className="mt-3 text-center">
-                      <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-3 py-1 rounded-full text-xs font-bold">
-                        노아이디어만의 도우
-                      </span>
-                    </div>
-                  </div>
-                </motion.div>
-
                 <motion.div 
                   className="flex items-start gap-3 p-4 bg-white/50 rounded-xl border-l-4 border-rose-500"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: 1.0 }}
+                  transition={{ duration: 0.5, delay: 0.9 }}
                   viewport={{ once: true }}
                 >
                   <span className="text-rose-500 text-xl font-bold">✓</span>

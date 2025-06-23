@@ -91,9 +91,23 @@ export default function ReviewSection() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">
             "72번 시켜 먹은 피자, <br className="md:hidden" />말 다 했죠?"
           </h2>
+          
+          <motion.div 
+            className="mb-6"
+            initial={{ opacity: 0, scale: 0.8 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, delay: 0.3, type: "spring", bounce: 0.4 }}
+            viewport={{ once: true }}
+          >
+            <div className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-8 py-4 rounded-2xl shadow-2xl transform hover:scale-105 transition-all duration-300">
+              <p className="text-xl md:text-2xl font-bold text-center">
+                단골고객님의 주문은 계속될겁니다! 🍕
+              </p>
+            </div>
+          </motion.div>
           
           <div className="max-w-4xl mx-auto glass-effect rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 bg-[#5942ce]">
             <div className="flex flex-col md:flex-row items-center gap-8">

@@ -28,7 +28,10 @@ export async function sendConsultationEmail(data: ConsultationData): Promise<boo
 
   const msg = {
     to: 'noideacompany2024@gmail.com',
-    from: 'noideacompany2024@gmail.com',
+    from: {
+      email: 'noideacompany2024@gmail.com',
+      name: '노아이디어피자'
+    },
     subject: `[노아이디어피자] 새로운 상담 신청 - ${data.name}님`,
     html: `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">

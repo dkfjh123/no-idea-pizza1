@@ -252,9 +252,6 @@ export default function ActualMenuSection() {
               </div>
               
               <div className="text-center">
-                <p className="text-lg text-noidea-light-gray mb-4">
-                  매장별 운영시간 및 연락처는 네이버 지도에서 확인하세요
-                </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <button className="bg-noidea-yellow text-noidea-dark px-10 py-4 rounded-2xl font-bold text-lg hover:bg-yellow-400 transition-all duration-300 hover:scale-105 shadow-lg">
                     전화 주문하기
@@ -263,6 +260,7 @@ export default function ActualMenuSection() {
                     배달 주문하기
                   </button>
                 </div>
+              </div>
               </div>
             </div>
           </motion.div>

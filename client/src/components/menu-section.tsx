@@ -54,7 +54,7 @@ export default function MenuSection() {
         >
           <div className="glass-effect rounded-3xl p-12 max-w-6xl mx-auto shadow-2xl">
             <motion.h3 
-              className="text-3xl md:text-5xl lg:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-noidea-blue via-noidea-yellow to-noidea-blue leading-tight"
+              className="text-3xl md:text-5xl lg:text-6xl font-black bg-clip-text bg-gradient-to-r from-noidea-blue via-noidea-yellow to-noidea-blue leading-tight text-[#383b42]"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.6 }}

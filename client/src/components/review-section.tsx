@@ -213,9 +213,9 @@ export default function ReviewSection() {
                   transition={{ duration: 0.6, delay: 0.7 }}
                   viewport={{ once: true }}
                 >
-                  <div className="relative bg-gradient-to-r from-[#1446A0]/10 via-[#FFE867]/20 to-[#1446A0]/10 rounded-3xl p-8 shadow-2xl border border-[#1446A0]/20 backdrop-blur-sm">
+                  <div className="relative bg-gradient-to-r from-[#1446A0]/8 via-[#1446A0]/5 to-[#1446A0]/8 rounded-3xl p-8 shadow-2xl border border-[#1446A0]/20 backdrop-blur-sm">
                     {/* 배경 데코레이션 */}
-                    <div className="absolute inset-0 bg-gradient-to-r from-[#1446A0]/5 to-[#FFE867]/5 rounded-3xl blur-xl"></div>
+                    <div className="absolute inset-0 bg-gradient-to-r from-[#1446A0]/3 to-[#1446A0]/3 rounded-3xl blur-xl"></div>
                     
                     {/* 메인 텍스트 */}
                     <div className="relative text-center">
@@ -226,28 +226,17 @@ export default function ReviewSection() {
                         <span className="text-[#1446A0] mx-3">,</span>
                         <span className="text-[#1446A0]">그리고</span>
                         <br className="md:hidden" />
-                        <span className="inline-block bg-gradient-to-r from-[#FFE867] via-[#FFE867]/90 to-[#1446A0] bg-clip-text text-transparent px-2 py-1 rounded-lg border-b-4 border-[#1446A0] shadow-lg transform hover:scale-105 transition-transform duration-300 md:ml-3">
+                        <span className="inline-block bg-gradient-to-r from-[#1446A0] to-[#1446A0]/70 bg-clip-text text-transparent px-2 py-1 rounded-lg border-b-4 border-[#FFE867] shadow-lg transform hover:scale-105 transition-transform duration-300 md:ml-3">
                           우리만의 메뉴
                         </span>
                         <span className="text-[#1446A0]">에</span>
                         <br />
-                        <span className="text-2xl md:text-4xl lg:text-5xl font-black bg-gradient-to-r from-[#1446A0] via-[#FFE867] to-[#1446A0] bg-clip-text text-transparent animate-pulse">
+                        <span className="text-2xl md:text-4xl lg:text-5xl font-black text-[#1446A0] animate-pulse">
                           집중했습니다.
                         </span>
                       </p>
                       
-                      {/* 강조 아이콘들 */}
-                      <div className="flex justify-center items-center gap-4 mt-6">
-                        <div className="bg-gradient-to-r from-[#1446A0] to-[#1446A0]/80 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110">
-                          🍕 프리미엄 도우
-                        </div>
-                        <div className="bg-gradient-to-r from-[#FFE867] to-[#FFE867]/80 text-[#1446A0] px-4 py-2 rounded-full text-sm font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110">
-                          🥘 특별한 토핑
-                        </div>
-                        <div className="bg-gradient-to-r from-[#1446A0] via-[#FFE867] to-[#1446A0] text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110">
-                          ⭐ 독창적 메뉴
-                        </div>
-                      </div>
+
                     </div>
                   </div>
                 </motion.div>

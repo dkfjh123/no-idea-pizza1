@@ -46,9 +46,8 @@ export default function VideoSection() {
           viewport={{ once: true }}
         >
           <div className="glass-effect rounded-2xl p-6 max-w-2xl mx-auto">
-            <h3 className="text-2xl font-bold text-noidea-dark mb-3">
-              "아무 생각없이 맛만 연구했습니다"
-            </h3>
+            <h3 className="text-2xl font-bold text-noidea-dark mb-3">"아무 생각없이 
+            맛만 연구했습니다"</h3>
             <p className="text-noidea-light-gray leading-relaxed">
               화려한 마케팅 대신 진짜 맛있는 피자를 만드는데 집중한 노아이디어피자의 
               진솔한 이야기와 맛의 비밀을 영상에서 확인해보세요.

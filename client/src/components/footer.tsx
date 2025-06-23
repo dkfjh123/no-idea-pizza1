@@ -1,4 +1,4 @@
-import logoPath from "@assets/Logo_noidea_1750470298243.png";
+
 
 export default function Footer() {
 
@@ -8,8 +8,7 @@ export default function Footer() {
         
         {/* Brand Section */}
         <div className="mb-6 sm:mb-8">
-          <div className="flex items-center justify-center mb-4">
-            <img src={logoPath} className="h-12 w-12 sm:h-16 sm:w-16 mr-2 sm:mr-3" alt="No Idea Pizza Logo" />
+          <div className="mb-4">
             <span className="text-lg sm:text-xl font-bold">노아이디어피자</span>
           </div>
           <p className="text-gray-400 mb-2 sm:mb-4 text-sm sm:text-base">No Idea. Just real pizza.</p>

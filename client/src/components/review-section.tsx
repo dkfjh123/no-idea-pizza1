@@ -21,6 +21,10 @@ import reviewSlide9 from "@assets/스크린샷 2025-06-21 201701_1750505470942.p
 import reviewSlide10 from "@assets/스크린샷 2025-06-21 202758_1750505470942.png";
 import reviewSlide11 from "@assets/스크린샷 2025-06-21 202956_1750505470941.png";
 
+// 이수본점 실제 사진들
+import issuStoreImage1 from "@assets/image_1750645674932.png";
+import issuStoreImage2 from "@assets/image_1750645700189.png";
+
 // 리뷰 슬라이더 데이터
 const reviewSlides = [
   {
@@ -268,7 +272,7 @@ export default function ReviewSection() {
             transition={{ duration: 0.6, delay: 0.6 }}
             viewport={{ once: true }}
           >
-            {/* 첫 번째 이미지 */}
+            {/* 첫 번째 이미지 - 이수본점 실제 모습 */}
             <motion.div 
               className="glass-effect rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               initial={{ opacity: 0, x: -30 }}
@@ -277,18 +281,14 @@ export default function ReviewSection() {
               viewport={{ once: true }}
             >
               <img 
-                src={pizzaShowcaseImage}
-                alt="노아이디어 피자 이수본점의 시작"
+                src={issuStoreImage1}
+                alt="노아이디어 피자 이수본점 - 웨이팅 줄을 서는 고객들"
                 className="w-full h-64 object-cover"
               />
-              <div className="p-4 text-center">
-                <span className="inline-block bg-gradient-to-r from-[#FFE867] to-[#FFE867]/90 px-4 py-2 rounded-full text-sm font-medium text-[#1446A0] shadow-lg">
-                  🏪 이수본점의 시작
-                </span>
-              </div>
+
             </motion.div>
 
-            {/* 두 번째 이미지 */}
+            {/* 두 번째 이미지 - 이수본점 매장 내부 */}
             <motion.div 
               className="glass-effect rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               initial={{ opacity: 0, x: 30 }}
@@ -297,14 +297,14 @@ export default function ReviewSection() {
               viewport={{ once: true }}
             >
               <img 
-                src={appMockupImage}
-                alt="노아이디어 피자 웨이팅 맛집으로의 성장"
-                className="w-full h-64 object-contain bg-gradient-to-br from-[#F9F9F9] to-[#1446A0]/5"
+                src={issuStoreImage2}
+                alt="노아이디어 피자 이수본점 매장 내부와 브랜드 캐릭터"
+                className="w-full h-64 object-cover"
               />
               <div className="p-4 text-center">
-                <span className="inline-block bg-gradient-to-r from-[#1446A0] to-[#1446A0]/90 px-4 py-2 rounded-full text-sm font-medium text-white shadow-lg">
-                  👥 웨이팅 맛집의 탄생
-                </span>
+                <div className="text-xs text-noidea-light-gray">
+                  출처: "똑쨍과 뽈뽈의 빠빠빠 블로그"
+                </div>
               </div>
             </motion.div>
           </motion.div>

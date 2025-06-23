@@ -170,6 +170,9 @@ Preferred communication style: Simple, everyday language.
 ✓ Updated core message to focus on "도우와 토핑, 그리고 우리만의 메뉴에 집중했습니다" for clearer brand positioning
 ✓ Enhanced core message with premium visual design including gradients, animations, and interactive elements for maximum impact
 ✓ Removed icon badges and reduced yellow gradient intensity for improved text readability
+✓ Updated brand story section with authentic Isu main store photos showing actual customer waiting lines and store interior
+✓ Added proper attribution to "똑쨍과 뽈뽈의 빠빠빠 블로그" for store interior photo source
+✓ Removed decorative badge buttons from brand story images for cleaner, minimalist design
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
 
 ## Changelog

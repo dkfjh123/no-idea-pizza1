@@ -125,7 +125,7 @@ export default function ReviewSection() {
                   <div className="text-xs text-noidea-light-gray mb-2">배달앱 주문내역</div>
                   <div className="text-5xl font-bold text-noidea-blue mb-2">72</div>
                   <div className="text-lg font-semibold text-noidea-dark mb-1">회 주문</div>
-                  <div className="text-xs text-noidea-light-gray">2023.03 ~ 현재</div>
+                  <div className="text-xs text-noidea-light-gray">2023년 4월부터 2025년 6월 현재</div>
                   <div className="mt-3 px-3 py-1 bg-noidea-yellow rounded-full text-xs font-medium text-noidea-dark">
                     진짜 고객
                   </div>

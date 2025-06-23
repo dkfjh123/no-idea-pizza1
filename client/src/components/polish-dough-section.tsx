@@ -9,16 +9,10 @@ export default function PolishDoughSection() {
     <section id="polish-dough" className="py-20 bg-gradient-to-br from-noidea-blue/5 via-white to-noidea-yellow/5 relative overflow-hidden">
       {/* 배경 이미지 - 은은하게 */}
       <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-10"
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-5"
         style={{ backgroundImage: `url(${backgroundDoughImage})` }}
       ></div>
-      <div className="absolute inset-0 bg-gradient-to-br from-white/70 via-white/50 to-white/70"></div>
-      
-      {/* 과일 도우 이미지 - 더 진하게 */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-70"
-        style={{ backgroundImage: `url(${fruitDoughImage})` }}
-      ></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-white/90 via-white/80 to-white/90"></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div 
@@ -36,6 +30,28 @@ export default function PolishDoughSection() {
             도우 자체에서 압도적인 차이를 만들어냅니다. <span className="font-bold text-[#1c1c10] bg-[#ffe564]">그 차이가 곧 경쟁력</span>입니다.
           </p>
           <div className="w-32 h-1 bg-noidea-yellow mx-auto rounded-full mt-6"></div>
+        </motion.div>
+
+        {/* 과일 도우 이미지 - 중앙 배치 */}
+        <motion.div 
+          className="flex justify-center mb-16"
+          initial={{ opacity: 0, scale: 0.8 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          viewport={{ once: true }}
+        >
+          <div className="glass-effect rounded-3xl p-6 shadow-xl hover:shadow-2xl transition-all duration-300 max-w-md">
+            <img 
+              src={fruitDoughImage}
+              alt="과일액종 폴리쉬 도우 - 천연 발효 과정"
+              className="w-full h-64 object-cover rounded-2xl shadow-lg"
+            />
+            <div className="mt-4 text-center">
+              <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-4 py-2 rounded-full text-sm font-bold">
+                과일에서 도우까지 - 72시간 발효
+              </span>
+            </div>
+          </div>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">

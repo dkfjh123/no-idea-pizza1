@@ -208,10 +208,7 @@ export default function ReviewSection() {
                 
                 <div className="space-y-4 pt-4">
                   <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">
-                    우리는 피자에 <span className="line-through text-noidea-light-gray">'생각'</span>을 덜어내고,
-                  </p>
-                  <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">
-                    도우에 <span className="font-bold text-[#FFE867] bg-[#1446A0] px-2 py-1 rounded">'진심'</span>을 더했습니다.
+                    <span className="font-bold text-[#1446A0]">도우와 토핑</span>, 그리고 <span className="font-bold text-[#1446A0]">우리만의 메뉴</span>에 집중했습니다.
                   </p>
                 </div>
                 

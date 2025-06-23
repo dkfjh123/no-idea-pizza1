@@ -167,62 +167,121 @@ export default function ReviewSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-3xl font-bold text-noidea-dark text-center mb-4">
-            노아이디어 피자 이야기
+          <h3 className="text-3xl md:text-4xl font-bold text-noidea-dark text-center mb-6">
+            "모두가 생각하는 피자가 될 필요는 없었어요."
           </h3>
-          <p className="text-xl text-noidea-light-gray text-center mb-10">
-            아무 생각 없이 시작했지만, 진심만큼은 확실한 우리의 이야기
-          </p>
+          <div className="text-center mb-10 max-w-4xl mx-auto">
+            <p className="text-lg md:text-xl text-noidea-light-gray leading-relaxed mb-6">
+              서울 이수의 작은 골목에서<br />
+              아무 생각 없이 시작한 한 평짜리 피자 가게.<br />
+              하지만 우리 피자는 그렇게 가볍게 만들어지지 않았습니다.
+            </p>
+          </div>
           
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
-            {/* 브랜드 스토리 */}
+          {/* 스토리 본문 */}
+          <motion.div 
+            className="max-w-4xl mx-auto"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.4 }}
+            viewport={{ once: true }}
+          >
+            <div className="bg-gradient-to-br from-[#1446A0]/5 to-[#FFE867]/10 rounded-3xl p-8 md:p-12 shadow-lg backdrop-blur-sm border border-white/20">
+              <div className="text-center space-y-6">
+                <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">
+                  처음엔 간판 이름조차 <span className="font-bold text-[#1446A0]">'노 아이디어'</span>였어요.
+                </p>
+                
+                <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">
+                  광고도 하지 않았고, SNS도 늦게 시작했어요.
+                </p>
+                
+                <motion.p 
+                  className="text-xl md:text-2xl font-bold text-[#1446A0] leading-relaxed"
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.6, delay: 0.6 }}
+                  viewport={{ once: true }}
+                >
+                  그런데도, 손님들이 줄을 섰어요.
+                </motion.p>
+                
+                <div className="space-y-4 pt-4">
+                  <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">
+                    우리는 피자에 <span className="line-through text-noidea-light-gray">'생각'</span>을 덜어내고,
+                  </p>
+                  <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">
+                    도우에 <span className="font-bold text-[#FFE867] bg-[#1446A0] px-2 py-1 rounded">'진심'</span>을 더했습니다.
+                  </p>
+                </div>
+                
+                <motion.div 
+                  className="pt-6"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.6, delay: 0.8 }}
+                  viewport={{ once: true }}
+                >
+                  <div className="inline-block bg-gradient-to-r from-[#1446A0] to-[#FFE867] p-0.5 rounded-2xl">
+                    <div className="bg-white rounded-2xl px-6 py-3">
+                      <p className="text-lg font-bold text-[#1446A0]">
+                        이수본점, 웨이팅 맛집. 그 시작이었습니다.
+                      </p>
+                    </div>
+                  </div>
+                </motion.div>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* 시각적 요소 */}
+          <motion.div 
+            className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto mt-12"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.6 }}
+            viewport={{ once: true }}
+          >
+            {/* 첫 번째 이미지 */}
             <motion.div 
-              className="glass-effect rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+              className="glass-effect rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
+              transition={{ duration: 0.6, delay: 0.8 }}
               viewport={{ once: true }}
             >
-              <div className="mb-4">
-                <h4 className="text-lg font-bold text-noidea-dark mb-2">아무 생각 없이 시작했는데...</h4>
-                <p className="text-noidea-light-gray text-sm">화려한 마케팅 대신 오직 맛에만 집중한 진정성 있는 브랜드</p>
-              </div>
               <img 
                 src={pizzaShowcaseImage}
-                alt="노아이디어 피자 브랜드 스토리"
-                className="w-full h-64 object-cover rounded-xl shadow-md"
+                alt="노아이디어 피자 이수본점의 시작"
+                className="w-full h-64 object-cover"
               />
-              <div className="mt-3 text-center">
-                <span className="inline-block bg-noidea-yellow px-3 py-1 rounded-full text-xs font-medium text-noidea-dark">
-                  🍕 진짜 맛 추구
+              <div className="p-4 text-center">
+                <span className="inline-block bg-gradient-to-r from-[#FFE867] to-[#FFE867]/90 px-4 py-2 rounded-full text-sm font-medium text-[#1446A0] shadow-lg">
+                  🏪 이수본점의 시작
                 </span>
               </div>
             </motion.div>
 
-            {/* 고객들의 사랑 */}
+            {/* 두 번째 이미지 */}
             <motion.div 
-              className="glass-effect rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+              className="glass-effect rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.6 }}
+              transition={{ duration: 0.6, delay: 1.0 }}
               viewport={{ once: true }}
             >
-              <div className="mb-4">
-                <h4 className="text-lg font-bold text-noidea-dark mb-2">고객들이 먼저 알아봐 주셨어요</h4>
-                <p className="text-noidea-light-gray text-sm">SNS와 입소문으로 퍼진 진짜 맛의 이야기</p>
-              </div>
               <img 
                 src={appMockupImage}
-                alt="노아이디어 피자 고객 사랑"
-                className="w-full h-64 object-contain rounded-xl"
+                alt="노아이디어 피자 웨이팅 맛집으로의 성장"
+                className="w-full h-64 object-contain bg-gradient-to-br from-[#F9F9F9] to-[#1446A0]/5"
               />
-              <div className="mt-3 text-center">
-                <span className="inline-block bg-noidea-blue text-white px-3 py-1 rounded-full text-xs font-medium">
-                  💝 고객이 만든 브랜드
+              <div className="p-4 text-center">
+                <span className="inline-block bg-gradient-to-r from-[#1446A0] to-[#1446A0]/90 px-4 py-2 rounded-full text-sm font-medium text-white shadow-lg">
+                  👥 웨이팅 맛집의 탄생
                 </span>
               </div>
             </motion.div>
-          </div>
+          </motion.div>
         </motion.div>
 
         {/* 후기가 넘쳐나는 브랜드 */}

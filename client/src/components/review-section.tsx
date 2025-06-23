@@ -206,11 +206,51 @@ export default function ReviewSection() {
                   그런데도, 손님들이 줄을 섰어요.
                 </motion.p>
                 
-                <div className="space-y-4 pt-4">
-                  <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">
-                    <span className="font-bold text-[#1446A0]">도우와 토핑</span>, 그리고 <span className="font-bold text-[#1446A0]">우리만의 메뉴</span>에 집중했습니다.
-                  </p>
-                </div>
+                <motion.div 
+                  className="pt-8 pb-6"
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.6, delay: 0.7 }}
+                  viewport={{ once: true }}
+                >
+                  <div className="relative bg-gradient-to-r from-[#1446A0]/10 via-[#FFE867]/20 to-[#1446A0]/10 rounded-3xl p-8 shadow-2xl border border-[#1446A0]/20 backdrop-blur-sm">
+                    {/* 배경 데코레이션 */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-[#1446A0]/5 to-[#FFE867]/5 rounded-3xl blur-xl"></div>
+                    
+                    {/* 메인 텍스트 */}
+                    <div className="relative text-center">
+                      <p className="text-xl md:text-3xl lg:text-4xl font-bold leading-relaxed">
+                        <span className="inline-block bg-gradient-to-r from-[#1446A0] to-[#1446A0]/80 bg-clip-text text-transparent px-2 py-1 rounded-lg border-b-4 border-[#FFE867] shadow-lg transform hover:scale-105 transition-transform duration-300">
+                          도우와 토핑
+                        </span>
+                        <span className="text-[#1446A0] mx-3">,</span>
+                        <span className="text-[#1446A0]">그리고</span>
+                        <br className="md:hidden" />
+                        <span className="inline-block bg-gradient-to-r from-[#FFE867] via-[#FFE867]/90 to-[#1446A0] bg-clip-text text-transparent px-2 py-1 rounded-lg border-b-4 border-[#1446A0] shadow-lg transform hover:scale-105 transition-transform duration-300 md:ml-3">
+                          우리만의 메뉴
+                        </span>
+                        <span className="text-[#1446A0]">에</span>
+                        <br />
+                        <span className="text-2xl md:text-4xl lg:text-5xl font-black bg-gradient-to-r from-[#1446A0] via-[#FFE867] to-[#1446A0] bg-clip-text text-transparent animate-pulse">
+                          집중했습니다.
+                        </span>
+                      </p>
+                      
+                      {/* 강조 아이콘들 */}
+                      <div className="flex justify-center items-center gap-4 mt-6">
+                        <div className="bg-gradient-to-r from-[#1446A0] to-[#1446A0]/80 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110">
+                          🍕 프리미엄 도우
+                        </div>
+                        <div className="bg-gradient-to-r from-[#FFE867] to-[#FFE867]/80 text-[#1446A0] px-4 py-2 rounded-full text-sm font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110">
+                          🥘 특별한 토핑
+                        </div>
+                        <div className="bg-gradient-to-r from-[#1446A0] via-[#FFE867] to-[#1446A0] text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110">
+                          ⭐ 독창적 메뉴
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </motion.div>
                 
                 <motion.div 
                   className="pt-6"

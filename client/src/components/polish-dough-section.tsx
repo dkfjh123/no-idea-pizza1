@@ -8,10 +8,10 @@ export default function PolishDoughSection() {
     <section id="polish-dough" className="py-20 bg-gradient-to-br from-noidea-blue/5 via-white to-noidea-yellow/5 relative overflow-hidden">
       {/* 배경 이미지 - 은은하게 */}
       <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.03]"
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-10"
         style={{ backgroundImage: `url(${backgroundDoughImage})` }}
       ></div>
-      <div className="absolute inset-0 bg-gradient-to-br from-white/80 via-white/60 to-white/80"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-white/70 via-white/50 to-white/70"></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div 

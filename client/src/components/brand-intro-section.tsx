@@ -68,7 +68,7 @@ export default function BrandIntroSection() {
                   element.scrollIntoView({ behavior: 'smooth' });
                 }
               }}
-              className="bg-gradient-to-r from-yellow-400 to-yellow-500 text-blue-900 px-10 py-4 rounded-full text-lg font-bold hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl hover:from-yellow-300 hover:to-yellow-400"
+              className="bg-gradient-to-r from-yellow-400 to-yellow-500 text-blue-900 px-8 sm:px-10 py-3 sm:py-4 rounded-full text-base sm:text-lg font-bold hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl hover:from-yellow-300 hover:to-yellow-400"
             >
               문의신청하기
             </button>

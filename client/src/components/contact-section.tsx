@@ -9,7 +9,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
-import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { useState } from "react";
@@ -66,25 +66,25 @@ export default function ContactSection() {
   ];
 
   return (
-    <section id="contact" className="py-20 bg-white">
+    <section id="contact" className="py-12 sm:py-16 lg:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
-          className="text-center mb-16"
+          className="text-center mb-12 sm:mb-16"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-noidea-dark mb-4 px-4">
             상담 신청
           </h2>
-          <p className="text-xl text-noidea-light-gray">
+          <p className="text-lg sm:text-xl text-noidea-light-gray px-4">
             궁금한 점이 있으시면 언제든 연락주세요
           </p>
         </motion.div>
         
         <motion.div 
-          className="max-w-2xl mx-auto glass-effect rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300"
+          className="max-w-2xl mx-auto glass-effect rounded-2xl p-6 sm:p-8 shadow-lg hover:shadow-xl transition-all duration-300"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
@@ -92,7 +92,7 @@ export default function ContactSection() {
         >
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                 <FormField
                   control={form.control}
                   name="name"
@@ -205,6 +205,9 @@ export default function ContactSection() {
                             <DialogContent className="max-w-2xl max-h-[80vh] overflow-y-auto">
                               <DialogHeader>
                                 <DialogTitle>개인정보 수집·이용 동의서</DialogTitle>
+                                <DialogDescription>
+                                  노아이디어피자의 개인정보 수집 및 이용에 대한 상세 안내입니다.
+                                </DialogDescription>
                               </DialogHeader>
                               <div className="space-y-4 text-sm">
                                 <div>
@@ -265,7 +268,7 @@ export default function ContactSection() {
               <Button 
                 type="submit" 
                 disabled={createConsultationMutation.isPending}
-                className="w-full bg-noidea-blue text-white py-4 rounded-lg font-medium text-lg hover:bg-blue-700 transition-colors"
+                className="w-full bg-noidea-blue text-white py-3 sm:py-4 rounded-lg font-medium text-base sm:text-lg hover:bg-blue-700 transition-colors"
               >
                 {createConsultationMutation.isPending ? "접수 중..." : "상담 신청하기"}
               </Button>

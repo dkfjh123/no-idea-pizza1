@@ -66,7 +66,7 @@ export default function PolishDoughSection() {
               <div className="mb-6">
                 <div className="inline-flex items-center gap-3 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 px-4 py-2 rounded-full mb-4">
                   <span className="text-2xl">👑</span>
-                  <span className="font-bold text-noidea-dark">노아이디어만의 독점 기술</span>
+                  <span className="font-bold text-noidea-dark">노아이디어만의 도우</span>
                 </div>
                 <p className="text-noidea-light-gray leading-relaxed">
                   <span className="font-bold text-noidea-blue">과일액종 폴리쉬 도우</span>는 일반적인 이스트 발효와는 완전히 다른 차원의 기술입니다. 
@@ -118,17 +118,25 @@ export default function PolishDoughSection() {
                   </div>
                 </motion.div>
 
+                {/* 노아이디어만의 도우 이미지 - 중간 배치 */}
                 <motion.div 
-                  className="flex items-start gap-3 p-4 bg-white/50 rounded-xl border-l-4 border-purple-500"
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: 0.9 }}
+                  className="my-6"
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.8, delay: 0.9 }}
                   viewport={{ once: true }}
                 >
-                  <span className="text-purple-500 text-xl font-bold">✓</span>
-                  <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">독점 기술력</h4>
-                    <p className="text-sm text-noidea-light-gray">국내 유일 과일액종 폴리쉬 도우 기술로 절대적 경쟁우위 확보</p>
+                  <div className="glass-effect rounded-2xl p-4 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <img 
+                      src={fruitDoughImage}
+                      alt="노아이디어만의 도우 - 과일액종 발효"
+                      className="w-full h-48 object-cover rounded-xl shadow-md"
+                    />
+                    <div className="mt-3 text-center">
+                      <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-3 py-1 rounded-full text-xs font-bold">
+                        노아이디어만의 도우
+                      </span>
+                    </div>
                   </div>
                 </motion.div>
 

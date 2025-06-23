@@ -103,7 +103,7 @@ export default function ReviewSection() {
             viewport={{ once: true }}
           >
             <div className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow px-8 py-4 rounded-2xl shadow-2xl transform hover:scale-105 transition-all duration-300">
-              <p className="text-xl md:text-2xl font-bold text-center text-white">
+              <p className="text-xl md:text-2xl font-bold text-center text-[#0d0d0d]">
                 단골고객님의 주문은 계속될겁니다! 🍕
               </p>
             </div>

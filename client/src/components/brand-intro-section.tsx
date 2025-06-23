@@ -63,14 +63,14 @@ export default function BrandIntroSection() {
           >
             <button 
               onClick={() => {
-                const element = document.getElementById('reviews');
+                const element = document.getElementById('contact');
                 if (element) {
                   element.scrollIntoView({ behavior: 'smooth' });
                 }
               }}
               className="bg-gradient-to-r from-yellow-400 to-yellow-500 text-blue-900 px-10 py-4 rounded-full text-lg font-bold hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl hover:from-yellow-300 hover:to-yellow-400"
             >
-              진짜 후기 확인하기
+              문의신청하기
             </button>
           </motion.div>
         </motion.div>

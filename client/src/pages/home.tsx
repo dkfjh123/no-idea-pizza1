@@ -7,7 +7,7 @@ import PolishDoughSection from "@/components/polish-dough-section";
 import MenuSection from "@/components/menu-section";
 import ActualMenuSection from "@/components/actual-menu-section";
 import AboutSection from "@/components/about-section";
-import FranchiseSection from "@/components/franchise-section";
+
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 
@@ -24,7 +24,7 @@ export default function Home() {
         <MenuSection />
         <ActualMenuSection />
         <AboutSection />
-        <FranchiseSection />
+        
         <ContactSection />
       </div>
       <Footer />

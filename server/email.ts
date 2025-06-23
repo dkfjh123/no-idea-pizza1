@@ -41,7 +41,21 @@ export async function sendConsultationEmail(data: ConsultationData): Promise<boo
       email: 'noideacompany2024@gmail.com',
       name: 'NOIDEA HQ'
     },
-    subject: `[노아이디어피자] 새로운 상담 신청 - ${data.name}님`,
+    replyTo: 'noideacompany2024@gmail.com',
+    subject: `Test Email - ${data.name} consultation request`,
+    text: `
+새로운 상담 신청이 접수되었습니다.
+
+고객 정보:
+- 이름: ${data.name}
+- 연락처: ${data.phone}  
+- 관심 분야: ${interestLabels[data.interest] || data.interest}
+
+문의 내용:
+${data.message}
+
+접수 시간: ${new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' })}
+    `,
     html: `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
         <h2 style="color: #1446A0; border-bottom: 2px solid #FFE867; padding-bottom: 10px;">
@@ -71,12 +85,18 @@ export async function sendConsultationEmail(data: ConsultationData): Promise<boo
   };
 
   try {
-    await sgMail.send(msg);
-    console.log('SendGrid 이메일 발송 성공 - ' + data.name + '님 상담 신청');
+    const result = await sgMail.send(msg);
+    console.log('✅ SendGrid 이메일 발송 성공!');
+    console.log(`📧 수신자: noideacompany2024@gmail.com`);
+    console.log(`👤 고객: ${data.name}님`);
+    console.log(`📞 연락처: ${data.phone}`);
+    console.log(`📋 관심분야: ${interestLabels[data.interest]}`);
+    console.log(`⏰ 발송시간: ${new Date().toLocaleString('ko-KR')}`);
+    console.log('💡 Gmail 스팸함도 확인해보세요!');
     return true;
   } catch (error: any) {
-    console.error('SendGrid 이메일 발송 실패:', error?.response?.body || error.message);
-    console.log('이메일 발송 실패 - 상담 신청은 정상 접수됨');
-    return true;
+    console.error('❌ SendGrid 이메일 발송 실패:', error?.response?.body || error.message);
+    console.log('📝 상담 신청은 정상 접수되어 콘솔에 기록됨');
+    return false;
   }
 }

@@ -20,17 +20,17 @@ export default function AboutSection() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-6">
-              광고보다 맛을<br />연구했습니다
+            <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-6 text-center">
+              이 도우, 이 토핑, 이 감성.<br />내 동네에서 시작하세요.
             </h2>
             
-            <p className="text-lg text-noidea-light-gray mb-8 leading-relaxed">
+            <p className="text-lg text-noidea-light-gray mb-8 leading-relaxed text-center">
               화려한 마케팅 대신 진짜 맛있는 피자를 만드는데 집중했습니다. 
               좋은 재료, 정직한 가격, 그리고 변하지 않는 맛. 
               그것이 노아이디어피자가 추구하는 가치입니다.
             </p>
             
-            <div className="space-y-4">
+            <div className="space-y-4 flex flex-col items-center">
               {features.map((feature, index) => (
                 <motion.div 
                   key={index}

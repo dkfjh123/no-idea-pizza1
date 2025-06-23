@@ -250,17 +250,6 @@ export default function ActualMenuSection() {
                   </div>
                 </div>
               </div>
-              
-              <div className="text-center">
-                <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <button className="bg-noidea-yellow text-noidea-dark px-10 py-4 rounded-2xl font-bold text-lg hover:bg-yellow-400 transition-all duration-300 hover:scale-105 shadow-lg">
-                    전화 주문하기
-                  </button>
-                  <button className="border-3 border-noidea-blue bg-noidea-blue/20 text-noidea-dark px-10 py-4 rounded-2xl font-bold text-lg hover:bg-noidea-blue/30 transition-all duration-300 hover:scale-105 shadow-lg">
-                    배달 주문하기
-                  </button>
-                </div>
-              </div>
             </div>
           </motion.div>
         </div>

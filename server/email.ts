@@ -26,14 +26,14 @@ export async function sendConsultationEmail(data: ConsultationData): Promise<boo
     other: "기타 문의"
   };
 
-  // Create a simple text-based email that will be logged for now
-  console.log('--- CONSULTATION REQUEST ---');
-  console.log(`Name: ${data.name}`);
-  console.log(`Phone: ${data.phone}`);
-  console.log(`Interest: ${interestLabels[data.interest] || data.interest}`);
-  console.log(`Message: ${data.message}`);
-  console.log(`Time: ${new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' })}`);
-  console.log('--- END REQUEST ---');
+  // Log consultation details
+  console.log('=== 새로운 상담 신청 ===');
+  console.log(`고객명: ${data.name}`);
+  console.log(`연락처: ${data.phone}`);
+  console.log(`관심분야: ${interestLabels[data.interest] || data.interest}`);
+  console.log(`문의내용: ${data.message}`);
+  console.log(`접수시간: ${new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' })}`);
+  console.log('========================');
 
   const msg = {
     to: 'noideacompany2024@gmail.com',

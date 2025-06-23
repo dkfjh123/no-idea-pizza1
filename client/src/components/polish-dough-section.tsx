@@ -35,11 +35,7 @@ export default function PolishDoughSection() {
             <div className="glass-effect rounded-3xl p-8 shadow-xl">
               <div className="mb-6">
                 <div className="inline-flex items-center gap-3 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 px-4 py-2 rounded-full mb-4">
-                  <img 
-                    src={logoImage} 
-                    alt="노아이디어 피자 로고"
-                    className="w-8 h-8 object-contain"
-                  />
+                  <span className="text-2xl">👑</span>
                   <span className="font-bold text-noidea-dark">노아이디어만의 독점 기술</span>
                 </div>
                 <p className="text-noidea-light-gray leading-relaxed">

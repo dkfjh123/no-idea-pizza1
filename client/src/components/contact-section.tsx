@@ -32,8 +32,8 @@ export default function ContactSection() {
     },
     onSuccess: () => {
       toast({
-        title: "상담 신청 완료",
-        description: "상담 신청이 접수되었습니다. 빠른 시일 내에 연락드리겠습니다.",
+        title: "문의가 정상적으로 접수되었습니다",
+        description: "빠른 시일 내에 연락드리겠습니다.",
       });
       form.reset();
       queryClient.invalidateQueries({ queryKey: ['/api/consultations'] });

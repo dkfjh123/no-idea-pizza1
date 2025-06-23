@@ -2,6 +2,7 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertConsultationSchema } from "@shared/schema";
+import { sendConsultationEmail } from "./email";
 import { z } from "zod";
 
 export async function registerRoutes(app: Express): Promise<Server> {
@@ -11,6 +12,15 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const consultationData = insertConsultationSchema.parse(req.body);
       const consultation = await storage.createConsultation(consultationData);
+      
+      // Send email notification
+      await sendConsultationEmail({
+        name: consultationData.name,
+        phone: consultationData.phone,
+        interest: consultationData.interest,
+        message: consultationData.message
+      });
+      
       res.json(consultation);
     } catch (error) {
       if (error instanceof z.ZodError) {

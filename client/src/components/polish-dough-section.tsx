@@ -13,7 +13,6 @@ export default function PolishDoughSection() {
         style={{ backgroundImage: `url(${backgroundDoughImage})` }}
       ></div>
       <div className="absolute inset-0 bg-gradient-to-br from-white/90 via-white/80 to-white/90"></div>
-      
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div 
           className="text-center mb-16"
@@ -115,7 +114,7 @@ export default function PolishDoughSection() {
                   <span className="text-green-500 text-xl font-bold">✓</span>
                   <div>
                     <h4 className="font-bold text-noidea-dark mb-1">천연 발효</h4>
-                    <p className="text-sm text-noidea-light-gray">인공 첨가물 없는 100% 천연 과일액종 발효 시스템</p>
+                    <p className="text-sm text-noidea-light-gray">천연 과일액종 발효 시스템</p>
                   </div>
                 </motion.div>
 

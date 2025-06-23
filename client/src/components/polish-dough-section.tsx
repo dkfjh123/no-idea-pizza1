@@ -127,9 +127,11 @@ export default function PolishDoughSection() {
           >
             <div className="glass-effect rounded-3xl p-8 shadow-xl">
               <div className="mb-6">
-                <div className="inline-flex items-center gap-3 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 px-4 py-2 rounded-full mb-4">
-                  <span className="text-2xl">👑</span>
-                  <span className="font-bold text-noidea-dark">노아이디어만의 도우</span>
+                <div className="flex justify-center mb-6">
+                  <div className="inline-flex items-center gap-4 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 px-6 py-3 rounded-full">
+                    <span className="text-3xl">👑</span>
+                    <span className="font-bold text-noidea-dark text-xl">노아이디어만의 도우</span>
+                  </div>
                 </div>
                 <p className="text-noidea-light-gray leading-relaxed">
                   <span className="font-bold text-noidea-blue">과일액종 폴리쉬 도우</span>는 일반적인 이스트 발효와는 완전히 다른 차원의 기술입니다. 

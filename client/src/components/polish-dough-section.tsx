@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import polishDoughImage from "@assets/yunjihwan_94747_A_close-up_artistic_illustration_of_a_polishe_78bb2d71-7ee0-4478-a3f3-f17ea9b28794_0_1750482635557.png";
+import logoImage from "@assets/전통적인 폴리쉬 방식으로 만든 도우를 사용해 쫄깃하고 바삭한 식감을 제공합니다._1750501810612.png";
 
 export default function PolishDoughSection() {
   return (
@@ -33,8 +34,12 @@ export default function PolishDoughSection() {
           >
             <div className="glass-effect rounded-3xl p-8 shadow-xl">
               <div className="mb-6">
-                <div className="inline-flex items-center gap-2 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 px-4 py-2 rounded-full mb-4">
-                  <span className="text-2xl">🚀</span>
+                <div className="inline-flex items-center gap-3 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 px-4 py-2 rounded-full mb-4">
+                  <img 
+                    src={logoImage} 
+                    alt="노아이디어 피자 로고"
+                    className="w-8 h-8 object-contain"
+                  />
                   <span className="font-bold text-noidea-dark">노아이디어만의 독점 기술</span>
                 </div>
                 <p className="text-noidea-light-gray leading-relaxed">

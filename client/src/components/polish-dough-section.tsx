@@ -17,7 +17,7 @@ export default function PolishDoughSection() {
           </h2>
           <p className="text-xl text-noidea-light-gray max-w-3xl mx-auto">
             단순한 이스트로 만든 폴리쉬가 아닌 <span className="font-bold text-noidea-blue">과일액종으로 만든 폴리쉬 방식</span>으로 
-            도우 자체에서 압도적인 차이를 만들어냅니다. <span className="font-bold text-noidea-yellow">절대 따라할 수 없는 기술력</span>입니다.
+            도우 자체에서 압도적인 차이를 만들어냅니다. <span className="font-bold text-[#1c1c10] bg-[#ffe564]">그 차이가 곧 경쟁력</span>입니다.
           </p>
           <div className="w-32 h-1 bg-noidea-yellow mx-auto rounded-full mt-6"></div>
         </motion.div>

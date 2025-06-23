@@ -65,7 +65,7 @@ export default function ActualMenuSection() {
               href="https://app.catchtable.co.kr/ct/shop/noideapizza?from=share&type=WAITING"
               target="_blank" 
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 from-noidea-blue to-noidea-yellow px-8 py-4 rounded-2xl font-bold text-lg hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl bg-[#26348b] text-[#26348b]"
+              className="inline-flex items-center gap-3 from-noidea-blue to-noidea-yellow px-8 py-4 rounded-2xl font-bold text-lg hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl bg-[#26348b] text-[#ebebd5]"
             >
               <span className="text-2xl">📱</span>
               캐치테이블 메뉴보러가기

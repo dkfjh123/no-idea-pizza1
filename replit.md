@@ -173,7 +173,12 @@ Preferred communication style: Simple, everyday language.
 ✓ Updated brand story section with authentic Isu main store photos showing actual customer waiting lines and store interior
 ✓ Added proper attribution to "똑쨍과 뽈뽈의 빠빠빠 블로그" for store interior photo source
 ✓ Removed decorative badge buttons from brand story images for cleaner, minimalist design
+✓ Enhanced Polish Dough section with "초격차" positioning and fruit sourdough starter technology emphasis
+✓ Strengthened competitive differentiation messaging with "따라할 수 없는" (impossible to imitate) theme
+✓ Removed trustworthiness emphasis section ("모든 증거는 실제입니다") for simplified section layout
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
+- Removed "후기가 넘쳐나는 그 브랜드" section including heading, description, and three review image cards with animations
+- Removed trustworthiness emphasis section to streamline review section design
 
 ## Changelog
 

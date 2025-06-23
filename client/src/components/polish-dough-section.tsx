@@ -12,9 +12,13 @@ export default function PolishDoughSection() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">따라올 수 없는 폴리쉬 도우 사용</h2>
-          <p className="text-xl text-noidea-light-gray max-w-3xl mx-auto">쉽게 따라 올 수 전통적인 폴리쉬 방식으로 만든 도우로 
-          도우자체에서 앞서갑니다.</p>
+          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">
+            <span className="text-noidea-blue">초격차</span> 폴리쉬 도우 기술
+          </h2>
+          <p className="text-xl text-noidea-light-gray max-w-3xl mx-auto">
+            단순한 이스트로 만든 폴리쉬가 아닌 <span className="font-bold text-noidea-blue">과일액종으로 만든 폴리쉬 방식</span>으로 
+            도우 자체에서 압도적인 차이를 만들어냅니다. <span className="font-bold text-noidea-yellow">절대 따라할 수 없는 기술력</span>입니다.
+          </p>
           <div className="w-32 h-1 bg-noidea-yellow mx-auto rounded-full mt-6"></div>
         </motion.div>
 
@@ -29,13 +33,14 @@ export default function PolishDoughSection() {
           >
             <div className="glass-effect rounded-3xl p-8 shadow-xl">
               <div className="mb-6">
-                <div className="inline-flex items-center gap-2 bg-noidea-yellow/20 px-4 py-2 rounded-full mb-4">
-                  <span className="text-2xl">💡</span>
-                  <span className="font-bold text-noidea-dark">폴리쉬 도우란?</span>
+                <div className="inline-flex items-center gap-2 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 px-4 py-2 rounded-full mb-4">
+                  <span className="text-2xl">🚀</span>
+                  <span className="font-bold text-noidea-dark">노아이디어만의 독점 기술</span>
                 </div>
                 <p className="text-noidea-light-gray leading-relaxed">
-                  폴리쉬 도우(Polish Dough)는 사전 발효종(Pre-ferment)을 사용하는 빵 제조 방식의 한 종류로 
-                  빵 반죽의 일부를 미리 발효시킨 후, 나중에 주 반죽과 혼합하는 간접 발효 방식을 사용합니다.
+                  <span className="font-bold text-noidea-blue">과일액종 폴리쉬 도우</span>는 일반적인 이스트 발효와는 완전히 다른 차원의 기술입니다. 
+                  과일에서 추출한 천연 발효균을 활용해 72시간 이상 숙성시킨 도우는 
+                  <span className="font-bold text-noidea-yellow">타 브랜드가 절대 모방할 수 없는 독창적 제조법</span>으로 만들어집니다.
                 </p>
               </div>
 
@@ -49,8 +54,8 @@ export default function PolishDoughSection() {
                 >
                   <span className="text-noidea-blue text-xl font-bold">✓</span>
                   <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">독특한 식감</h4>
-                    <p className="text-sm text-noidea-light-gray">겉은 바삭하고 속은 쫄깃한 차별화된 도우 식감을 제공합니다</p>
+                    <h4 className="font-bold text-noidea-dark mb-1">따라할 수 없는 식감</h4>
+                    <p className="text-sm text-noidea-light-gray">과일액종만이 만들어내는 독특한 탄성과 바삭함의 조화</p>
                   </div>
                 </motion.div>
 
@@ -63,8 +68,8 @@ export default function PolishDoughSection() {
                 >
                   <span className="text-noidea-yellow text-xl font-bold">✓</span>
                   <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">깊은 맛</h4>
-                    <p className="text-sm text-noidea-light-gray">장시간 발효를 통해 깊고 풍부한 맛을 구현합니다</p>
+                    <h4 className="font-bold text-noidea-dark mb-1">초격차 풍미</h4>
+                    <p className="text-sm text-noidea-light-gray">과일액종 72시간 발효가 만드는 절대 모방 불가능한 깊은 맛</p>
                   </div>
                 </motion.div>
 
@@ -77,8 +82,8 @@ export default function PolishDoughSection() {
                 >
                   <span className="text-green-500 text-xl font-bold">✓</span>
                   <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">건강한 이미지</h4>
-                    <p className="text-sm text-noidea-light-gray">전통적인 방식의 느린 발효는 더 건강한 제품이라는 인식을 줍니다</p>
+                    <h4 className="font-bold text-noidea-dark mb-1">천연 발효</h4>
+                    <p className="text-sm text-noidea-light-gray">인공 첨가물 없는 100% 천연 과일액종 발효 시스템</p>
                   </div>
                 </motion.div>
 
@@ -91,8 +96,8 @@ export default function PolishDoughSection() {
                 >
                   <span className="text-purple-500 text-xl font-bold">✓</span>
                   <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">브랜드 차별화</h4>
-                    <p className="text-sm text-noidea-light-gray">대부분의 프랜차이즈 피자가 사용하지 않는 방식으로 독자적인 포지셔닝을 구축했습니다</p>
+                    <h4 className="font-bold text-noidea-dark mb-1">독점 기술력</h4>
+                    <p className="text-sm text-noidea-light-gray">국내 유일 과일액종 폴리쉬 도우 기술로 절대적 경쟁우위 확보</p>
                   </div>
                 </motion.div>
 
@@ -105,8 +110,8 @@ export default function PolishDoughSection() {
                 >
                   <span className="text-rose-500 text-xl font-bold">✓</span>
                   <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">프리미엄 이미지</h4>
-                    <p className="text-sm text-noidea-light-gray">수제 제작 과정을 통해 프리미엄 이미지를 강화합니다</p>
+                    <h4 className="font-bold text-noidea-dark mb-1">압도적 품질</h4>
+                    <p className="text-sm text-noidea-light-gray">타 브랜드가 절대 따라올 수 없는 프리미엄 도우 품질</p>
                   </div>
                 </motion.div>
               </div>
@@ -129,7 +134,7 @@ export default function PolishDoughSection() {
               />
               <div className="mt-4 text-center">
                 <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-4 py-2 rounded-full text-sm font-bold">
-                  Traditional Polish Dough
+                  과일액종 폴리쉬 도우 - 독점기술
                 </span>
               </div>
             </div>
@@ -145,13 +150,13 @@ export default function PolishDoughSection() {
           viewport={{ once: true }}
         >
           <div className="glass-effect rounded-2xl p-8 max-w-4xl mx-auto shadow-lg">
-            <h3 className="text-2xl font-bold text-noidea-dark mb-4">
-              이것이 노아이디어 피자만의 차별점입니다
+            <h3 className="text-2xl md:text-3xl font-bold text-noidea-dark mb-4">
+              <span className="text-noidea-blue">절대 따라할 수 없는</span> 노아이디어만의 독점 기술
             </h3>
             <p className="text-noidea-light-gray text-lg leading-relaxed">
-              일반 피자와는 다른 <span className="font-bold text-noidea-blue">폴리쉬 도우</span>의 깊은 풍미와 
-              <span className="font-bold text-noidea-yellow"> 독특한 식감</span>을 경험해보세요. 
-              시간과 정성을 들인 전통 발효 방식이 만들어내는 특별한 맛을 느끼실 수 있습니다.
+              단순한 이스트가 아닌 <span className="font-bold text-noidea-blue">과일액종으로 만든 폴리쉬 도우</span>는 
+              72시간 이상의 천연 발효를 통해 <span className="font-bold text-noidea-yellow">타 브랜드가 절대 모방할 수 없는 
+              초격차 맛과 식감</span>을 구현합니다. 이것이 바로 노아이디어 피자가 웨이팅 맛집이 된 핵심 비밀입니다.
             </p>
           </div>
         </motion.div>

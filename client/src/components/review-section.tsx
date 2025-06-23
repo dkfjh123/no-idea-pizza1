@@ -147,7 +147,7 @@ export default function ReviewSection() {
           </div>
         </motion.div>
 
-        {/* 추가 증거 이미지들 */}
+        {/* 노아이디어 피자 이야기 */}
         <motion.div 
           className="mt-16"
           initial={{ opacity: 0, y: 30 }}
@@ -155,12 +155,15 @@ export default function ReviewSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-2xl font-bold text-noidea-dark text-center mb-8">
-            실제 모습이 더 궁금하다면?
+          <h3 className="text-3xl font-bold text-noidea-dark text-center mb-4">
+            노아이디어 피자 이야기
           </h3>
+          <p className="text-xl text-noidea-light-gray text-center mb-10">
+            아무 생각 없이 시작했지만, 진심만큼은 확실한 우리의 이야기
+          </p>
           
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
-            {/* 피자 쇼케이스 */}
+            {/* 브랜드 스토리 */}
             <motion.div 
               className="glass-effect rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               initial={{ opacity: 0, x: -30 }}
@@ -169,22 +172,22 @@ export default function ReviewSection() {
               viewport={{ once: true }}
             >
               <div className="mb-4">
-                <h4 className="text-lg font-bold text-noidea-dark mb-2">진짜 이만큼 만들어요</h4>
-                <p className="text-noidea-light-gray text-sm">매일 새벽부터 준비하는 노아이디어 피자의 실제 모습</p>
+                <h4 className="text-lg font-bold text-noidea-dark mb-2">아무 생각 없이 시작했는데...</h4>
+                <p className="text-noidea-light-gray text-sm">화려한 마케팅 대신 오직 맛에만 집중한 진정성 있는 브랜드</p>
               </div>
               <img 
                 src={pizzaShowcaseImage}
-                alt="노아이디어 피자 실제 제조 현장"
+                alt="노아이디어 피자 브랜드 스토리"
                 className="w-full h-64 object-cover rounded-xl shadow-md"
               />
               <div className="mt-3 text-center">
                 <span className="inline-block bg-noidea-yellow px-3 py-1 rounded-full text-xs font-medium text-noidea-dark">
-                  📺 실제 제작 영상
+                  🍕 진짜 맛 추구
                 </span>
               </div>
             </motion.div>
 
-            {/* 앱 화면 */}
+            {/* 고객들의 사랑 */}
             <motion.div 
               className="glass-effect rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               initial={{ opacity: 0, x: 30 }}
@@ -193,17 +196,17 @@ export default function ReviewSection() {
               viewport={{ once: true }}
             >
               <div className="mb-4">
-                <h4 className="text-lg font-bold text-noidea-dark mb-2">이미 SNS에서 화제</h4>
-                <p className="text-noidea-light-gray text-sm">인스타그램, 네이버 지도에서 확인하는 실제 후기들</p>
+                <h4 className="text-lg font-bold text-noidea-dark mb-2">고객들이 먼저 알아봐 주셨어요</h4>
+                <p className="text-noidea-light-gray text-sm">SNS와 입소문으로 퍼진 진짜 맛의 이야기</p>
               </div>
               <img 
                 src={appMockupImage}
-                alt="노아이디어 피자 SNS 및 앱 화면"
+                alt="노아이디어 피자 고객 사랑"
                 className="w-full h-64 object-contain rounded-xl"
               />
               <div className="mt-3 text-center">
                 <span className="inline-block bg-noidea-blue text-white px-3 py-1 rounded-full text-xs font-medium">
-                  📱 실제 고객 후기
+                  💝 고객이 만든 브랜드
                 </span>
               </div>
             </motion.div>

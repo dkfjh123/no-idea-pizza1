@@ -161,6 +161,7 @@ Preferred communication style: Simple, everyday language.
 ✓ Implemented interactive review slider with authentic customer feedback screenshots and titles
 ✓ Updated video section title to align with brand "No Idea" concept messaging
 ✓ Updated customer order period from "2023.03 ~ 현재" to "2023년 4월부터 2025년 6월 현재" for clarity
+✓ Transformed evidence section into "노아이디어 피자 이야기" brand story section with authentic narrative
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
 
 ## Changelog

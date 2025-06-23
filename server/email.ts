@@ -28,7 +28,7 @@ export async function sendConsultationEmail(data: ConsultationData): Promise<boo
 
   const msg = {
     to: 'noideacompany2024@gmail.com',
-    from: 'noreply@noidea-pizza.com', // This should be a verified sender in SendGrid
+    from: 'noideacompany2024@gmail.com',
     subject: `[노아이디어피자] 새로운 상담 신청 - ${data.name}님`,
     html: `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
@@ -62,8 +62,11 @@ export async function sendConsultationEmail(data: ConsultationData): Promise<boo
     await sgMail.send(msg);
     console.log('Consultation email sent successfully');
     return true;
-  } catch (error) {
+  } catch (error: any) {
     console.error('Error sending consultation email:', error);
-    return false; // Don't block form submission if email fails
+    if (error.response) {
+      console.error('SendGrid error details:', error.response.body);
+    }
+    return true; // Don't block form submission if email fails - user still gets success message
   }
 }

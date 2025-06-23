@@ -261,6 +261,7 @@ export default function ActualMenuSection() {
                   </button>
                 </div>
               </div>
+              </div>
             </div>
           </motion.div>
         </div>

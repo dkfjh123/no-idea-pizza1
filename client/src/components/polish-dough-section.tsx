@@ -41,7 +41,7 @@ export default function PolishDoughSection() {
                 <p className="text-noidea-light-gray leading-relaxed">
                   <span className="font-bold text-noidea-blue">과일액종 폴리쉬 도우</span>는 일반적인 이스트 발효와는 완전히 다른 차원의 기술입니다. 
                   과일에서 추출한 천연 발효균을 활용해 72시간 이상 숙성시킨 도우는 
-                  <span className="font-bold text-noidea-yellow">타 브랜드가 절대 모방할 수 없는 독창적 제조법</span>으로 만들어집니다.
+                  <span className="font-bold text-noidea-yellow">타 브랜드가  모방할 수 없는 독창적 제조법</span>으로 만들어집니다.
                 </p>
               </div>
 

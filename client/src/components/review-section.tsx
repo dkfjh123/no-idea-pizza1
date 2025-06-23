@@ -189,7 +189,7 @@ export default function ReviewSection() {
             <div className="bg-gradient-to-br from-[#1446A0]/5 to-[#FFE867]/10 rounded-3xl p-8 md:p-12 shadow-lg backdrop-blur-sm border border-white/20">
               <div className="text-center space-y-6">
                 <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">
-                  처음엔 간판 이름조차 <span className="font-bold text-[#1446A0]">'노 아이디어'</span>였어요.
+                  처음엔 간판 이름조차 생각하지 않았습니다.
                 </p>
                 
                 <p className="text-lg md:text-xl text-noidea-dark leading-relaxed">

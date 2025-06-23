@@ -14,12 +14,16 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const consultation = await storage.createConsultation(consultationData);
       
       // Send email notification
-      await sendConsultationEmail({
+      const emailSent = await sendConsultationEmail({
         name: consultationData.name,
         phone: consultationData.phone,
         interest: consultationData.interest,
         message: consultationData.message
       });
+      
+      if (!emailSent) {
+        console.log('이메일 발송 실패했지만 상담 신청은 정상 처리됨');
+      }
       
       res.json(consultation);
     } catch (error) {

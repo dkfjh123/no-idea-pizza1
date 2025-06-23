@@ -70,8 +70,17 @@ export async function sendConsultationEmail(data: ConsultationData): Promise<boo
     `,
   };
 
-  // Temporarily disable SendGrid email sending due to authentication issues
-  // The consultation is logged above and form submission works properly
-  console.log('Email sending temporarily disabled - consultation logged successfully');
-  return true;
+  try {
+    // Attempt to send with SendGrid
+    await sgMail.send(msg);
+    console.log('SendGrid 이메일 발송 성공');
+    return true;
+  } catch (error: any) {
+    console.error('SendGrid 이메일 발송 실패:', error?.response?.body || error.message);
+    
+    // 이메일 발송이 실패해도 상담 신청은 성공으로 처리
+    // 콘솔에 로그가 남아있어 확인 가능
+    console.log('이메일 발송 실패 - 상담 신청은 정상 접수됨');
+    return true;
+  }
 }

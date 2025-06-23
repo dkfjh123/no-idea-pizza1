@@ -50,7 +50,7 @@ export default function ActualMenuSection() {
           </motion.div>
         )}
       </AnimatePresence>
-    <section id="actual-menu" className="py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
+    <section id="actual-menu" className="py-20 bg-gradient-to-br from-blue-50 via-white to-yellow-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* 캐치테이블 링크 */}
@@ -67,6 +67,7 @@ export default function ActualMenuSection() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-8 py-4 rounded-2xl font-bold text-lg hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl"
           >
+            <span className="text-2xl">📱</span>
             캐치테이블 메뉴보러가기
             <span className="text-sm opacity-80">(실시간 예약)</span>
           </a>
@@ -80,7 +81,7 @@ export default function ActualMenuSection() {
           transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">
             노아이디어피자 메뉴
           </h2>
           <div className="w-32 h-1 bg-noidea-yellow mx-auto rounded-full"></div>
@@ -160,10 +161,10 @@ export default function ActualMenuSection() {
           viewport={{ once: true }}
         >
           <div className="glass-effect rounded-3xl p-12 max-w-6xl mx-auto bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 border border-noidea-blue/20">
-            <h3 className="text-3xl md:text-4xl font-bold text-white mb-6 font-bebas text-center">
+            <h3 className="text-3xl md:text-4xl font-bold text-noidea-dark mb-6 font-bebas text-center">
               매장 안내 🏪
             </h3>
-            <p className="text-xl text-gray-300 mb-8 leading-relaxed text-center">
+            <p className="text-xl text-noidea-light-gray mb-8 leading-relaxed text-center">
               노아이디어 피자 매장에서 갓 구운 피자를 만나보세요!<br />
               가장 가까운 매장을 찾아 방문해주세요.
             </p>
@@ -176,8 +177,8 @@ export default function ActualMenuSection() {
                   className="w-full h-48 object-cover"
                 />
                 <div className="p-6">
-                  <h4 className="text-2xl font-bold text-gray-800 mb-2">이수본점</h4>
-                  <p className="text-gray-600 mb-4">메인 본점으로 모든 메뉴 이용 가능</p>
+                  <h4 className="text-2xl font-bold text-noidea-dark mb-2">이수본점</h4>
+                  <p className="text-noidea-light-gray mb-4">메인 본점으로 모든 메뉴 이용 가능</p>
                   <a 
                     href="https://naver.me/5D8t7hEG" 
                     target="_blank" 
@@ -196,8 +197,8 @@ export default function ActualMenuSection() {
                   className="w-full h-48 object-cover"
                 />
                 <div className="p-6">
-                  <h4 className="text-2xl font-bold text-gray-800 mb-2">안녕인사동점</h4>
-                  <p className="text-gray-600 mb-4">인사동 핫플레이스의 노아이디어</p>
+                  <h4 className="text-2xl font-bold text-noidea-dark mb-2">안녕인사동점</h4>
+                  <p className="text-noidea-light-gray mb-4">인사동 핫플레이스의 노아이디어</p>
                   <a 
                     href="https://naver.me/xX75Ih73" 
                     target="_blank" 
@@ -216,8 +217,8 @@ export default function ActualMenuSection() {
                   className="w-full h-48 object-cover"
                 />
                 <div className="p-6">
-                  <h4 className="text-2xl font-bold text-gray-800 mb-2">목동직영점</h4>
-                  <p className="text-gray-600 mb-4">목동 지역 최고의 피자 맛집</p>
+                  <h4 className="text-2xl font-bold text-noidea-dark mb-2">목동직영점</h4>
+                  <p className="text-noidea-light-gray mb-4">목동 지역 최고의 피자 맛집</p>
                   <a 
                     href="https://naver.me/GV2tGHiB" 
                     target="_blank" 
@@ -236,8 +237,8 @@ export default function ActualMenuSection() {
                   className="w-full h-48 object-cover"
                 />
                 <div className="p-6">
-                  <h4 className="text-2xl font-bold text-gray-800 mb-2">노원점</h4>
-                  <p className="text-gray-600 mb-4">노원구 대표 피자 브랜드</p>
+                  <h4 className="text-2xl font-bold text-noidea-dark mb-2">노원점</h4>
+                  <p className="text-noidea-light-gray mb-4">노원구 대표 피자 브랜드</p>
                   <a 
                     href="https://naver.me/FTXemVPN" 
                     target="_blank" 

@@ -202,6 +202,8 @@ Preferred communication style: Simple, everyday language.
 ✓ Added impactful gradient text message "도우는 다르니까, 토핑은 더 특별하고, 가게는 더 힙해진다." with animated accent bars
 ✓ Enhanced crown badge title with larger text size and centered positioning in Polish dough section
 ✓ Added CatchTable reservation button "캐치테이블 메뉴보러가기" above menu section with gradient design and external link integration
+✓ Added impactful brand message "그때 떠오르는 피자 브랜드. 노아이디어피자." with gradient background and glow effects
+✓ Optimized text box padding to fit content precisely without excessive margins (px-6 py-4)
 - June 21, 2025: Background redesign, image slider, video section enhancement, review optimization, image improvements, brand background integration, menu-to-brand-story conversion, menu addition, slider manual control, dimension optimization, authentic menu image integration, consistent title styling, review evidence expansion, overwhelming review showcase, and Polish Dough premium positioning completed
 - Removed "후기가 넘쳐나는 그 브랜드" section including heading, description, and three review image cards with animations
 - Removed trustworthiness emphasis section to streamline review section design

@@ -27,7 +27,7 @@ export default function AboutSection() {
             <div className="text-lg text-noidea-light-gray mb-8 leading-relaxed text-center space-y-4">
               <div className="flex items-start justify-center">
                 <span className="text-noidea-blue mr-3">✔️</span>
-                <div>
+                <div className="text-[16px]">
                   <span className="font-bold text-noidea-dark">도우는 다르게.</span><br />
                   과일에서 발효한 천연 폴리쉬 도우, 부드럽고 소화도 편합니다.
                 </div>

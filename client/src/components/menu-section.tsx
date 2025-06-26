@@ -87,7 +87,7 @@ export default function MenuSection() {
               transition={{ duration: 1.0, delay: 0.6 }}
               viewport={{ once: true }}
             >
-              도우는 다르니까,<br />
+              도우가 다르니까,<br />
               토핑은 더 특별하고,<br />
               가게는 더 힙해진다.
             </motion.h3>

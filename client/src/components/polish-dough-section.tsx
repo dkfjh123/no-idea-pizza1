@@ -6,6 +6,12 @@ import backgroundDoughImage from "@assets/image_1750648498751.png";
 import fruitDoughImage from "@assets/image_1750648765845.png";
 import newDoughImage from "@assets/image_1750649313712.png";
 
+// 새로운 피자 이미지들
+import pizzaGreenPink from "@assets/피자_그린핑크_누끼_1750908312345.png";
+import pizzaBulgogi from "@assets/피자_꽈리불고기_누끼_1750908312348.png";
+import pizzaCombination from "@assets/피자_콤비네이션_누끼_1750908312350.png";
+import polishDoughPizza from "@assets/polish_dough_pizza_1750908312353.png";
+
 import yunjihwan_94747_photo_realistic_sketch_hands_kneading_pizza_d_2c302874_5358_466c_b281_05fc7099262c_3 from "@assets/yunjihwan_94747_photo-realistic_sketch_hands_kneading_pizza_d_2c302874-5358-466c-b281-05fc7099262c_3.png";
 
 // 도우 제작 과정 이미지 슬라이더
@@ -14,14 +20,24 @@ function DoughProcessSlider() {
   
   const doughImages = [
     {
-      src: fruitDoughImage,
-      alt: "과일액종 폴리쉬 도우 - 과일과 도우",
-      caption: "과일에서 도우까지 - 72시간 발효"
+      src: pizzaGreenPink,
+      alt: "그린핑크 피자 - 노아이디어 시그니처",
+      caption: "그린핑크 피자 - 시그니처 메뉴"
     },
     {
-      src: newDoughImage,
-      alt: "노아이디어만의 도우 - 수제 반죽 과정",
-      caption: "장인의 손길 - 수제 반죽"
+      src: pizzaBulgogi,
+      alt: "꽈리불고기 피자 - 한국식 맛의 조화",
+      caption: "꽈리불고기 피자 - 한국식 특제"
+    },
+    {
+      src: pizzaCombination,
+      alt: "콤비네이션 피자 - 풍부한 토핑",
+      caption: "콤비네이션 피자 - 완벽한 조합"
+    },
+    {
+      src: polishDoughPizza,
+      alt: "폴리쉬 도우 피자 - 프리미엄 크러스트",
+      caption: "폴리쉬 도우 피자 - 프리미엄 크러스트"
     }
   ];
 
@@ -30,7 +46,7 @@ function DoughProcessSlider() {
       setCurrentIndex((prevIndex) => 
         prevIndex === doughImages.length - 1 ? 0 : prevIndex + 1
       );
-    }, 4000); // 4초마다 슬라이드
+    }, 3000); // 3초마다 슬라이드
 
     return () => clearInterval(timer);
   }, [doughImages.length]);
@@ -43,7 +59,7 @@ function DoughProcessSlider() {
       transition={{ duration: 0.8, delay: 0.3 }}
       viewport={{ once: true }}
     >
-      <div className="glass-effect rounded-3xl p-6 shadow-xl hover:shadow-2xl transition-all duration-300 max-w-lg">
+      <div className="glass-effect rounded-3xl p-6 shadow-xl hover:shadow-2xl transition-all duration-300 max-w-2xl">
         <div className="relative overflow-hidden rounded-2xl">
           <div 
             className="flex transition-transform duration-1000 ease-in-out"
@@ -54,29 +70,48 @@ function DoughProcessSlider() {
                 <img 
                   src={image.src}
                   alt={image.alt}
-                  className="w-full h-72 object-cover shadow-lg"
+                  className="w-full h-80 object-contain bg-white rounded-xl shadow-lg"
                 />
               </div>
             ))}
           </div>
+          
+          {/* 네비게이션 화살표 */}
+          <button
+            onClick={() => setCurrentIndex(currentIndex === 0 ? doughImages.length - 1 : currentIndex - 1)}
+            className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-noidea-blue rounded-full p-2 shadow-lg transition-all duration-300 hover:scale-110"
+          >
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          
+          <button
+            onClick={() => setCurrentIndex(currentIndex === doughImages.length - 1 ? 0 : currentIndex + 1)}
+            className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-noidea-blue rounded-full p-2 shadow-lg transition-all duration-300 hover:scale-110"
+          >
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
         </div>
         
         <div className="mt-4 text-center">
-          <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-4 py-2 rounded-full text-sm font-bold">
+          <span className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow text-white px-6 py-3 rounded-full text-base font-bold shadow-lg">
             {doughImages[currentIndex].caption}
           </span>
         </div>
         
         {/* 인디케이터 */}
-        <div className="flex justify-center mt-3 space-x-2">
+        <div className="flex justify-center mt-4 space-x-3">
           {doughImages.map((_, index) => (
             <button
               key={index}
               onClick={() => setCurrentIndex(index)}
-              className={`w-2 h-2 rounded-full transition-all duration-300 ${
+              className={`w-3 h-3 rounded-full transition-all duration-300 ${
                 index === currentIndex 
-                  ? 'bg-noidea-blue scale-125' 
-                  : 'bg-noidea-light-gray hover:bg-noidea-blue/60'
+                  ? 'bg-noidea-blue scale-125 shadow-lg' 
+                  : 'bg-noidea-light-gray hover:bg-noidea-blue/60 hover:scale-110'
               }`}
             />
           ))}

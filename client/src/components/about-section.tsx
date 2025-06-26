@@ -20,7 +20,7 @@ export default function AboutSection() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-6 text-center">
+            <h2 className="md:text-5xl font-bold text-noidea-dark mb-6 text-center text-[30px]">
               이 도우, 이 토핑, 이 감성.<br />내 동네에서 시작하세요.
             </h2>
             

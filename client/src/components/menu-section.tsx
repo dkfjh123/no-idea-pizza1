@@ -41,20 +41,13 @@ export default function MenuSection() {
               transition={{ duration: 0.8, delay: 0.4 }}
               viewport={{ once: true }}
             >
-              <div className="relative">
-                {/* 배경 글로우 효과 */}
-                <div className="absolute inset-0 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 rounded-2xl blur-lg"></div>
-                
-                <div className="relative bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 rounded-2xl px-6 py-4 border-2 border-noidea-yellow/30 shadow-xl pt-[0px] pb-[0px]">
-                  <p className="text-2xl md:text-4xl font-bold text-center leading-tight">
-                    <span className="text-noidea-dark text-[14px]">그때 떠오르는 피자 브랜드.</span>
-                    <br className="md:hidden" />
-                    <span className="text-3xl md:text-5xl font-black bg-gradient-to-r from-noidea-blue to-noidea-yellow text-transparent bg-clip-text ml-2 drop-shadow-lg">
-                      노아이디어피자
-                    </span>
-                  </p>
-                </div>
-              </div>
+              <p className="text-2xl md:text-4xl font-bold text-center leading-tight">
+                <span className="text-noidea-dark text-[18px] md:text-[24px]">그때 떠오르는 피자 브랜드.</span>
+                <br />
+                <span className="text-3xl md:text-5xl font-black bg-gradient-to-r from-noidea-blue to-noidea-yellow text-transparent bg-clip-text">
+                  노아이디어피자
+                </span>
+              </p>
             </motion.div>
             
             <div className="w-24 h-1 bg-noidea-yellow mx-auto mb-8"></div>

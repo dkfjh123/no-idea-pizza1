@@ -348,11 +348,10 @@ function ReviewSlider() {
         <h3 className="text-3xl md:text-4xl font-bold text-noidea-dark mb-4">
           실제 고객들의 생생한 후기
         </h3>
-        <p className="text-xl text-noidea-light-gray">
+        <p className="text-noidea-light-gray text-[15px]">
           직접 경험한 고객들의 솔직한 리뷰를 확인해보세요
         </p>
       </div>
-
       <div className="relative max-w-4xl mx-auto">
         {/* 슬라이더 컨테이너 */}
         <div className="relative overflow-hidden rounded-2xl shadow-2xl">

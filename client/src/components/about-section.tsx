@@ -27,7 +27,7 @@ export default function AboutSection() {
             <div className="text-lg text-noidea-light-gray mb-8 leading-relaxed text-center space-y-4">
               <div className="flex items-start justify-center">
                 <span className="text-noidea-blue mr-3">✔️</span>
-                <div className="text-[16px]">
+                <div className="text-[14px]">
                   <span className="font-bold text-noidea-dark">도우는 다르게.</span><br />
                   과일에서 발효한 천연 폴리쉬 도우, 부드럽고 소화도 편합니다.
                 </div>
@@ -35,7 +35,7 @@ export default function AboutSection() {
               
               <div className="flex items-start justify-center">
                 <span className="text-noidea-blue mr-3">✔️</span>
-                <div>
+                <div className="text-[14px]">
                   <span className="font-bold text-noidea-dark">토핑은 푸짐하게.</span><br />
                   한 조각이 묵직한 노아이디어의 시그니처. 아낌없이 올렸습니다.
                 </div>
@@ -43,7 +43,7 @@ export default function AboutSection() {
               
               <div className="flex items-start justify-center">
                 <span className="text-noidea-blue mr-3">✔️</span>
-                <div>
+                <div className="text-[14px]">
                   <span className="font-bold text-noidea-dark">감성은 힙하게.</span><br />
                   단골이 찍어 올리는 그 매장, 그 비주얼, 그 브랜드.
                 </div>

@@ -45,7 +45,7 @@ export default function MenuSection() {
                 {/* 배경 글로우 효과 */}
                 <div className="absolute inset-0 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 rounded-2xl blur-lg"></div>
                 
-                <div className="relative bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 rounded-2xl px-6 py-4 border-2 border-noidea-yellow/30 shadow-xl">
+                <div className="relative bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 rounded-2xl px-6 py-4 border-2 border-noidea-yellow/30 shadow-xl pt-[0px] pb-[0px]">
                   <p className="text-2xl md:text-4xl font-bold text-center leading-tight">
                     <span className="text-noidea-dark text-[14px]">그때 떠오르는 피자 브랜드.</span>
                     <br className="md:hidden" />

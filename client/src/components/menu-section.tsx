@@ -74,7 +74,7 @@ export default function MenuSection() {
           <div className="relative glass-effect rounded-3xl p-16 max-w-7xl mx-auto shadow-2xl border border-noidea-yellow/20">
             {/* 메인 텍스트 */}
             <motion.h3 
-              className="text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-8"
+              className="md:text-6xl lg:text-7xl font-black mb-8 text-[32px]"
               style={{
                 background: 'linear-gradient(135deg, #1446A0 0%, #FFE867 50%, #1446A0 100%)',
                 WebkitBackgroundClip: 'text',

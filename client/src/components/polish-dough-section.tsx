@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
-import polishDoughImage from "@assets/yunjihwan_94747_A_close-up_artistic_illustration_of_a_polishe_78bb2d71-7ee0-4478-a3f3-f17ea9b28794_0_1750482635557.png";
+import polishDoughImage from "@assets/1750907899383-cinematic_artisan_pizza_dough_showcase_index_0@1024x1024_1750909900092.png";
 import logoImage from "@assets/전통적인 폴리쉬 방식으로 만든 도우를 사용해 쫄깃하고 바삭한 식감을 제공합니다._1750501810612.png";
 import backgroundDoughImage from "@assets/image_1750648498751.png";
 import fruitDoughImage from "@assets/image_1750648765845.png";
@@ -152,88 +152,7 @@ export default function PolishDoughSection() {
         <DoughProcessSlider />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          {/* 정보 */}
-          <motion.div 
-            className="order-1 lg:order-1"
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            viewport={{ once: true }}
-          >
-            <div className="glass-effect rounded-3xl p-8 shadow-xl">
-              <div className="mb-6">
-                <div className="flex justify-center mb-6">
-                  <div className="inline-flex items-center gap-4 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 px-6 py-3 rounded-full">
-                    <span className="text-3xl">👑</span>
-                    <span className="font-bold text-noidea-dark text-xl">노아이디어만의 도우</span>
-                  </div>
-                </div>
-                <p className="text-noidea-light-gray leading-relaxed">
-                  <span className="font-bold text-noidea-blue">과일액종 폴리쉬 도우</span>는 일반적인 이스트 발효와는 완전히 다른 차원의 기술입니다. 
-                  과일에서 추출한 천연 발효균을 활용해 72시간 이상 숙성시킨 도우는 
-                  <span className="font-bold text-noidea-yellow">타 브랜드가  모방할 수 없는 독창적 제조법</span>으로 만들어집니다.
-                </p>
-              </div>
-
-              <div className="space-y-4">
-                <motion.div 
-                  className="flex items-start gap-3 p-4 bg-white/50 rounded-xl border-l-4 border-noidea-blue"
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: 0.6 }}
-                  viewport={{ once: true }}
-                >
-                  <span className="text-noidea-blue text-xl font-bold">✓</span>
-                  <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">따라할 수 없는 식감</h4>
-                    <p className="text-sm text-noidea-light-gray">과일액종만이 만들어내는 독특한 탄성과 바삭함의 조화</p>
-                  </div>
-                </motion.div>
-
-                <motion.div 
-                  className="flex items-start gap-3 p-4 bg-white/50 rounded-xl border-l-4 border-noidea-yellow"
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: 0.7 }}
-                  viewport={{ once: true }}
-                >
-                  <span className="text-noidea-yellow text-xl font-bold">✓</span>
-                  <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">초격차 풍미</h4>
-                    <p className="text-sm text-noidea-light-gray">과일액종 72시간 발효가 만드는 절대 모방 불가능한 깊은 맛</p>
-                  </div>
-                </motion.div>
-
-                <motion.div 
-                  className="flex items-start gap-3 p-4 bg-white/50 rounded-xl border-l-4 border-green-500"
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: 0.8 }}
-                  viewport={{ once: true }}
-                >
-                  <span className="text-green-500 text-xl font-bold">✓</span>
-                  <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">천연 발효</h4>
-                    <p className="text-sm text-noidea-light-gray">천연 과일액종 발효 시스템</p>
-                  </div>
-                </motion.div>
-
-                <motion.div 
-                  className="flex items-start gap-3 p-4 bg-white/50 rounded-xl border-l-4 border-rose-500"
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: 0.9 }}
-                  viewport={{ once: true }}
-                >
-                  <span className="text-rose-500 text-xl font-bold">✓</span>
-                  <div>
-                    <h4 className="font-bold text-noidea-dark mb-1">압도적 품질</h4>
-                    <p className="text-sm text-noidea-light-gray">타 브랜드가 절대 따라올 수 없는 프리미엄 도우 품질</p>
-                  </div>
-                </motion.div>
-              </div>
-            </div>
-          </motion.div>
+          
 
           {/* 이미지 */}
           <motion.div 

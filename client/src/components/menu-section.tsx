@@ -28,7 +28,7 @@ export default function MenuSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <blockquote className="text-2xl md:text-3xl text-noidea-dark font-medium leading-relaxed mb-8">
+            <blockquote className="md:text-3xl text-noidea-dark font-medium mb-8 text-[20px]">
               "바쁜 현대사회에서 맛있는 피자로 식사 한끼 정도는 <br className="hidden md:block" />
               소중한 사람들과 아무 생각없이 즐기자. <br className="hidden md:block" />
               <br className="hidden md:block" />

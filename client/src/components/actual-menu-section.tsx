@@ -243,7 +243,7 @@ export default function ActualMenuSection() {
                       href="https://naver.me/FTXemVPN" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="inline-block bg-green-500 text-white px-6 py-3 rounded-xl font-bold hover:bg-green-600 transition-all duration-300 hover:scale-105"
+                      className="inline-block bg-green-500 text-white px-6 py-3 rounded-xl font-bold hover:bg-green-600 transition-all duration-300 hover:scale-105 text-[14px]"
                     >
                       📍 네이버 지도로 보기
                     </a>

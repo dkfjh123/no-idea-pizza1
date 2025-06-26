@@ -253,7 +253,7 @@ export default function ReviewSection() {
                 >
                   <div className="inline-block bg-gradient-to-r from-[#1446A0] to-[#FFE867] p-0.5 rounded-2xl">
                     <div className="bg-white rounded-2xl px-6 py-3">
-                      <p className="text-lg font-bold text-[#1446A0]">
+                      <p className="font-bold text-[#1446A0] text-[20px]">
                         이수본점, 웨이팅 맛집. 그 시작이었습니다.
                       </p>
                     </div>

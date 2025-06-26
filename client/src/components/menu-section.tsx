@@ -28,11 +28,9 @@ export default function MenuSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <blockquote className="md:text-3xl text-noidea-dark font-medium mb-8 text-[20px]">
+            <blockquote className="md:text-3xl text-noidea-dark font-medium mb-8 text-[18px]">
               "바쁜 현대사회에서 맛있는 피자로 식사 한끼 정도는 <br className="hidden md:block" />
-              소중한 사람들과 아무 생각없이 즐기자. <br className="hidden md:block" />
-              <br className="hidden md:block" />
-              그때 떠오르는 피자 브랜드. 노아이디어피자."
+              소중한 사람들과 아무 생각없이 즐기자."
             </blockquote>
             
             <div className="w-24 h-1 bg-noidea-yellow mx-auto mb-8"></div>
@@ -45,20 +43,31 @@ export default function MenuSection() {
           </motion.div>
         </motion.div>
         
-        {/* 임팩트 메시지 */}
+        {/* 임팩트 메시지 - 강화된 강조 */}
         <motion.div 
-          className="mt-20 text-center"
-          initial={{ opacity: 0, scale: 0.9 }}
+          className="mt-24 text-center relative"
+          initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
+          transition={{ duration: 1.0, delay: 0.4 }}
           viewport={{ once: true }}
         >
-          <div className="glass-effect rounded-3xl p-12 max-w-6xl mx-auto shadow-2xl">
+          {/* 배경 그라디언트 효과 */}
+          <div className="absolute inset-0 bg-gradient-to-r from-noidea-blue/10 via-noidea-yellow/10 to-noidea-blue/10 rounded-3xl blur-xl"></div>
+          
+          <div className="relative glass-effect rounded-3xl p-16 max-w-7xl mx-auto shadow-2xl border border-noidea-yellow/20">
+            {/* 메인 텍스트 */}
             <motion.h3 
-              className="text-3xl md:text-5xl lg:text-6xl font-black bg-clip-text bg-gradient-to-r from-noidea-blue via-noidea-yellow to-noidea-blue leading-tight text-[#383b42]"
-              initial={{ opacity: 0, y: 30 }}
+              className="text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-8"
+              style={{
+                background: 'linear-gradient(135deg, #1446A0 0%, #FFE867 50%, #1446A0 100%)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundSize: '200% 200%',
+                animation: 'gradientShift 3s ease-in-out infinite'
+              }}
+              initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.6 }}
+              transition={{ duration: 1.0, delay: 0.6 }}
               viewport={{ once: true }}
             >
               도우는 다르니까,<br />
@@ -66,17 +75,30 @@ export default function MenuSection() {
               가게는 더 힙해진다.
             </motion.h3>
             
-            {/* 강조 효과 */}
+            {/* 브랜드명 강조 */}
             <motion.div 
-              className="mt-8 flex justify-center space-x-4"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.8 }}
+              className="mt-12 mb-8"
+              initial={{ opacity: 0, scale: 0.8 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.8 }}
               viewport={{ once: true }}
             >
-              <div className="w-8 h-2 bg-noidea-blue rounded-full animate-pulse"></div>
-              <div className="w-8 h-2 bg-noidea-yellow rounded-full animate-pulse delay-75"></div>
-              <div className="w-8 h-2 bg-noidea-blue rounded-full animate-pulse delay-150"></div>
+              <span className="inline-block text-2xl md:text-4xl font-bold bg-gradient-to-r from-noidea-blue to-noidea-yellow text-transparent bg-clip-text px-8 py-4 border-2 border-noidea-yellow/30 rounded-full shadow-lg">
+                노아이디어피자
+              </span>
+            </motion.div>
+            
+            {/* 강조 효과 */}
+            <motion.div 
+              className="mt-10 flex justify-center space-x-6"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 1.0 }}
+              viewport={{ once: true }}
+            >
+              <div className="w-12 h-3 bg-noidea-blue rounded-full animate-pulse shadow-lg"></div>
+              <div className="w-12 h-3 bg-noidea-yellow rounded-full animate-pulse delay-75 shadow-lg"></div>
+              <div className="w-12 h-3 bg-noidea-blue rounded-full animate-pulse delay-150 shadow-lg"></div>
             </motion.div>
           </div>
         </motion.div>

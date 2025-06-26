@@ -195,7 +195,7 @@ export default function ReviewSection() {
                   처음엔 간판 이름조차 생각하지 않았습니다.
                 </p>
                 
-                <p className="md:text-xl text-noidea-dark text-[15px]">
+                <p className="md:text-xl text-noidea-dark text-[14px]">
                   광고도 하지 않았고, SNS도 늦게 시작했어요.
                 </p>
                 

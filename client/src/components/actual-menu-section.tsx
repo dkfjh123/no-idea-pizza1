@@ -164,7 +164,7 @@ export default function ActualMenuSection() {
               <h3 className="text-3xl md:text-4xl font-bold text-noidea-dark mb-6 font-bebas text-center">
                 매장 안내 🏪
               </h3>
-              <p className="text-noidea-light-gray mb-8 text-center text-[16px]">
+              <p className="text-noidea-light-gray mb-8 text-center text-[14px]">
                 노아이디어 피자 매장에서 갓 구운 피자를 만나보세요!<br />
                 가장 가까운 매장을 찾아 방문해주세요.
               </p>

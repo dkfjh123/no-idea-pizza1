@@ -47,7 +47,7 @@ export default function MenuSection() {
                 
                 <div className="relative bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 rounded-2xl p-8 border-2 border-noidea-yellow/30 shadow-xl">
                   <p className="text-2xl md:text-4xl font-bold text-center leading-relaxed">
-                    <span className="text-noidea-dark">그때 떠오르는 피자 브랜드.</span>
+                    <span className="text-noidea-dark text-[18px]">그때 떠오르는 피자.</span>
                     <br className="md:hidden" />
                     <span className="text-3xl md:text-5xl font-black bg-gradient-to-r from-noidea-blue to-noidea-yellow text-transparent bg-clip-text ml-2 drop-shadow-lg">
                       노아이디어피자

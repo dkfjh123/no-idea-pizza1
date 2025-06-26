@@ -31,7 +31,8 @@ export default function MenuSection() {
             <blockquote className="text-2xl md:text-3xl text-noidea-dark font-medium leading-relaxed mb-8">
               "바쁜 현대사회에서 맛있는 피자로 식사 한끼 정도는 <br className="hidden md:block" />
               소중한 사람들과 아무 생각없이 즐기자. <br className="hidden md:block" />
-              심플하게 생각하면서 인생을 즐기자"
+              <br className="hidden md:block" />
+              그때 떠오르는 피자 브랜드. 노아이디어피자."
             </blockquote>
             
             <div className="w-24 h-1 bg-noidea-yellow mx-auto mb-8"></div>

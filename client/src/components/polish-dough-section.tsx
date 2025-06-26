@@ -138,7 +138,7 @@ export default function PolishDoughSection() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-noidea-dark mb-4">
+          <h2 className="md:text-5xl font-bold text-noidea-dark mb-4 text-[34px]">
             <span className="text-noidea-blue">초격차</span> 폴리쉬 도우 기술
           </h2>
           <p className="text-xl text-noidea-light-gray max-w-3xl mx-auto">

@@ -7,9 +7,9 @@ import fruitDoughImage from "@assets/image_1750648765845.png";
 import newDoughImage from "@assets/image_1750649313712.png";
 
 // 새로운 피자 이미지들
-import pizzaGreenPink from "@assets/피자_그린핑크_누끼_1750908312345.png";
-import pizzaBulgogi from "@assets/피자_꽈리불고기_누끼_1750908312348.png";
-import pizzaCombination from "@assets/피자_콤비네이션_누끼_1750908312350.png";
+import pizzaImage1 from "@assets/pizza1_1750426908586.png";
+import pizzaImage2 from "@assets/pizza2_1750426908587.png";
+import pizzaImage3 from "@assets/pizza3_1750426908586.png";
 import polishDoughPizza from "@assets/polish_dough_pizza_1750908312353.png";
 
 import yunjihwan_94747_photo_realistic_sketch_hands_kneading_pizza_d_2c302874_5358_466c_b281_05fc7099262c_3 from "@assets/yunjihwan_94747_photo-realistic_sketch_hands_kneading_pizza_d_2c302874-5358-466c-b281-05fc7099262c_3.png";
@@ -20,19 +20,19 @@ function DoughProcessSlider() {
   
   const doughImages = [
     {
-      src: pizzaGreenPink,
-      alt: "그린핑크 피자 - 노아이디어 시그니처",
-      caption: "그린핑크 피자 - 시그니처 메뉴"
+      src: pizzaImage1,
+      alt: "노아이디어 시그니처 피자 - 프리미엄 메뉴",
+      caption: "시그니처 피자 - 프리미엄 메뉴"
     },
     {
-      src: pizzaBulgogi,
-      alt: "꽈리불고기 피자 - 한국식 맛의 조화",
-      caption: "꽈리불고기 피자 - 한국식 특제"
+      src: pizzaImage2,
+      alt: "노아이디어 스페셜 피자 - 특제 레시피",
+      caption: "스페셜 피자 - 특제 레시피"
     },
     {
-      src: pizzaCombination,
-      alt: "콤비네이션 피자 - 풍부한 토핑",
-      caption: "콤비네이션 피자 - 완벽한 조합"
+      src: pizzaImage3,
+      alt: "노아이디어 클래식 피자 - 완벽한 조합",
+      caption: "클래식 피자 - 완벽한 조합"
     },
     {
       src: polishDoughPizza,

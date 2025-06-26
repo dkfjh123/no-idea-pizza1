@@ -94,7 +94,6 @@ export default function ReviewSection() {
         <div className="absolute bottom-20 left-1/4 w-40 h-40 bg-[#1446A0]/8 rounded-full blur-3xl"></div>
         <div className="absolute bottom-10 right-10 w-28 h-28 bg-[#FFE867]/12 rounded-full blur-3xl"></div>
       </div>
-      
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div 
           className="text-center mb-16"
@@ -115,7 +114,7 @@ export default function ReviewSection() {
             viewport={{ once: true }}
           >
             <div className="inline-block bg-gradient-to-r from-noidea-blue to-noidea-yellow px-8 py-4 rounded-2xl shadow-2xl transform hover:scale-105 transition-all duration-300">
-              <p className="text-xl md:text-2xl font-bold text-center text-[#0d0d0d]">단골고객님들의 주문은 계속됩니다. 🍕</p>
+              <p className="md:text-2xl font-bold text-center text-[#0d0d0d] text-[18px]">단골고객님들의 주문은 계속됩니다. 🍕</p>
             </div>
           </motion.div>
           

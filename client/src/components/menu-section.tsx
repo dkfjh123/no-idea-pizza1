@@ -92,18 +92,7 @@ export default function MenuSection() {
               가게는 더 힙해진다.
             </motion.h3>
             
-            {/* 브랜드명 강조 */}
-            <motion.div 
-              className="mt-12 mb-8"
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, delay: 0.8 }}
-              viewport={{ once: true }}
-            >
-              <span className="inline-block text-2xl md:text-4xl font-bold bg-gradient-to-r from-noidea-blue to-noidea-yellow text-transparent bg-clip-text px-8 py-4 border-2 border-noidea-yellow/30 rounded-full shadow-lg">
-                노아이디어피자
-              </span>
-            </motion.div>
+            
             
             {/* 강조 효과 */}
             <motion.div 

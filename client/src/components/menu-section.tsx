@@ -33,6 +33,30 @@ export default function MenuSection() {
               소중한 사람들과 아무 생각없이 즐기자."
             </blockquote>
             
+            {/* 임팩트 브랜드 메시지 */}
+            <motion.div 
+              className="mt-12 mb-12"
+              initial={{ opacity: 0, scale: 0.8 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              viewport={{ once: true }}
+            >
+              <div className="relative">
+                {/* 배경 글로우 효과 */}
+                <div className="absolute inset-0 bg-gradient-to-r from-noidea-blue/20 to-noidea-yellow/20 rounded-2xl blur-lg"></div>
+                
+                <div className="relative bg-gradient-to-r from-noidea-blue/10 to-noidea-yellow/10 rounded-2xl p-8 border-2 border-noidea-yellow/30 shadow-xl">
+                  <p className="text-2xl md:text-4xl font-bold text-center leading-relaxed">
+                    <span className="text-noidea-dark">그때 떠오르는 피자 브랜드.</span>
+                    <br className="md:hidden" />
+                    <span className="text-3xl md:text-5xl font-black bg-gradient-to-r from-noidea-blue to-noidea-yellow text-transparent bg-clip-text ml-2 drop-shadow-lg">
+                      노아이디어피자
+                    </span>
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+            
             <div className="w-24 h-1 bg-noidea-yellow mx-auto mb-8"></div>
             
             <p className="md:text-xl text-noidea-light-gray text-[14px]">

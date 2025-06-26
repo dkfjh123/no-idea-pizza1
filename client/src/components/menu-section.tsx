@@ -35,7 +35,7 @@ export default function MenuSection() {
             
             <div className="w-24 h-1 bg-noidea-yellow mx-auto mb-8"></div>
             
-            <p className="md:text-xl text-noidea-light-gray text-[16px]">
+            <p className="md:text-xl text-noidea-light-gray text-[14px]">
               라는 브랜드 슬로건으로 시작되어, 독특한 브랜드 컨셉과 높은 품질의 피자로 
               짧은 시간 내에 <span className="font-bold text-noidea-blue">MZ세대를 중심으로 인기</span>를 얻어 
               빠르게 성장하고 있는 브랜드입니다.

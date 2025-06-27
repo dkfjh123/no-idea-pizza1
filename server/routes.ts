@@ -10,14 +10,12 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Create consultation request
   app.post("/api/consultations", async (req, res) => {
     try {
-      // Create a schema that only validates the consultation data fields
-      const consultationOnlySchema = insertConsultationSchema.omit({
-        privacyConsent: true,
-        marketingConsent: true
-      });
+      console.log("Received consultation request:", req.body);
+      const consultationData = insertConsultationDbSchema.parse(req.body);
+      console.log("Validated consultation data:", consultationData);
       
-      const consultationData = consultationOnlySchema.parse(req.body);
       const consultation = await storage.createConsultation(consultationData);
+      console.log("Created consultation:", consultation);
       
       // Send email notification
       const emailSent = await sendConsultationEmail({
@@ -33,6 +31,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       
       res.json(consultation);
     } catch (error) {
+      console.error("Consultation creation error:", error);
       if (error instanceof z.ZodError) {
         res.status(400).json({ 
           message: "Validation failed", 
@@ -40,7 +39,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
         });
       } else {
         res.status(500).json({ 
-          message: "Failed to create consultation request" 
+          message: "Failed to create consultation request",
+          error: error instanceof Error ? error.message : "Unknown error"
         });
       }
     }

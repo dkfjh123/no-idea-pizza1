@@ -1,7 +1,7 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { insertConsultationSchema } from "@shared/schema";
+import { insertConsultationDbSchema } from "@shared/schema";
 import { sendConsultationEmail } from "./email";
 import { z } from "zod";
 
@@ -10,7 +10,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Create consultation request
   app.post("/api/consultations", async (req, res) => {
     try {
-      const consultationData = insertConsultationSchema.parse(req.body);
+      // Create a schema that only validates the consultation data fields
+      const consultationOnlySchema = insertConsultationSchema.omit({
+        privacyConsent: true,
+        marketingConsent: true
+      });
+      
+      const consultationData = consultationOnlySchema.parse(req.body);
       const consultation = await storage.createConsultation(consultationData);
       
       // Send email notification

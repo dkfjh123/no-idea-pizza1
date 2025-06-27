@@ -22,10 +22,14 @@ export const insertUserSchema = createInsertSchema(users).pick({
   password: true,
 });
 
-export const insertConsultationSchema = createInsertSchema(consultations).omit({
+// Schema for database storage (without consent fields)
+export const insertConsultationDbSchema = createInsertSchema(consultations).omit({
   id: true,
   createdAt: true,
-}).extend({
+});
+
+// Schema for form validation (with consent fields)
+export const insertConsultationSchema = insertConsultationDbSchema.extend({
   privacyConsent: z.boolean().refine(val => val === true, {
     message: "개인정보 수집·이용에 동의해주세요"
   }),
@@ -35,4 +39,5 @@ export const insertConsultationSchema = createInsertSchema(consultations).omit({
 export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof users.$inferSelect;
 export type InsertConsultation = z.infer<typeof insertConsultationSchema>;
+export type InsertConsultationDb = z.infer<typeof insertConsultationDbSchema>;
 export type Consultation = typeof consultations.$inferSelect;

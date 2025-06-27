@@ -1,10 +1,10 @@
-import { users, consultations, type User, type InsertUser, type Consultation, type InsertConsultation } from "@shared/schema";
+import { users, consultations, type User, type InsertUser, type Consultation, type InsertConsultationDb } from "@shared/schema";
 
 export interface IStorage {
   getUser(id: number): Promise<User | undefined>;
   getUserByUsername(username: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
-  createConsultation(consultation: InsertConsultation): Promise<Consultation>;
+  createConsultation(consultation: InsertConsultationDb): Promise<Consultation>;
   getConsultations(): Promise<Consultation[]>;
 }
 
@@ -38,7 +38,7 @@ export class MemStorage implements IStorage {
     return user;
   }
 
-  async createConsultation(insertConsultation: InsertConsultation): Promise<Consultation> {
+  async createConsultation(insertConsultation: InsertConsultationDb): Promise<Consultation> {
     const id = this.currentConsultationId++;
     const consultation: Consultation = { 
       ...insertConsultation, 

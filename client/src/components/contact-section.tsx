@@ -56,6 +56,17 @@ export default function ContactSection() {
   });
 
   const onSubmit = (data: InsertConsultation) => {
+    // Validate privacy consent on frontend before submission
+    if (!data.privacyConsent) {
+      toast({
+        title: "개인정보 동의 필요",
+        description: "개인정보 수집·이용에 동의해주세요.",
+        variant: "destructive",
+      });
+      return;
+    }
+    
+    console.log("Form submission data:", data);
     createConsultationMutation.mutate(data);
   };
 

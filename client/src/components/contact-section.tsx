@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { useToast } from "@/hooks/use-toast";
+import { apiRequest } from "@/lib/queryClient";
 import { useState } from "react";
 
 export default function ContactSection() {
@@ -32,25 +33,9 @@ export default function ContactSection() {
 
   const createConsultationMutation = useMutation({
     mutationFn: async (data: InsertConsultation) => {
-      // Google Sheets webhook URL - replace with your actual Google Apps Script webhook
-      const GOOGLE_SHEETS_WEBHOOK = "https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec";
-      
-      const formData = new FormData();
-      formData.append('name', data.name);
-      formData.append('phone', data.phone);
-      formData.append('interest', data.interest);
-      formData.append('message', data.message);
-      formData.append('privacyConsent', data.privacyConsent ? 'Y' : 'N');
-      formData.append('marketingConsent', data.marketingConsent ? 'Y' : 'N');
-      formData.append('timestamp', new Date().toISOString());
-      
-      const response = await fetch(GOOGLE_SHEETS_WEBHOOK, {
-        method: 'POST',
-        body: formData,
-        mode: 'no-cors' // Required for Google Apps Script
-      });
-      
-      return { success: true };
+      const { privacyConsent, marketingConsent, ...consultationData } = data;
+      const response = await apiRequest("POST", "/api/consultations", consultationData);
+      return response.json();
     },
     onSuccess: () => {
       toast({
@@ -58,6 +43,7 @@ export default function ContactSection() {
         description: "빠른 시일 내에 연락드리겠습니다.",
       });
       form.reset();
+      queryClient.invalidateQueries({ queryKey: ['/api/consultations'] });
     },
     onError: (error) => {
       toast({

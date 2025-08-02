@@ -1,4 +1,7 @@
 import { users, consultations, type User, type InsertUser, type Consultation, type InsertConsultationDb } from "@shared/schema";
+import { drizzle } from 'drizzle-orm/postgres-js';
+import postgres from 'postgres';
+import { eq, desc } from 'drizzle-orm';
 
 export interface IStorage {
   getUser(id: number): Promise<User | undefined>;
@@ -8,52 +11,41 @@ export interface IStorage {
   getConsultations(): Promise<Consultation[]>;
 }
 
-export class MemStorage implements IStorage {
-  private users: Map<number, User>;
-  private consultations: Map<number, Consultation>;
-  private currentUserId: number;
-  private currentConsultationId: number;
+export class PostgresStorage implements IStorage {
+  private db;
 
   constructor() {
-    this.users = new Map();
-    this.consultations = new Map();
-    this.currentUserId = 1;
-    this.currentConsultationId = 1;
+    if (!process.env.DATABASE_URL) {
+      throw new Error("DATABASE_URL environment variable is required");
+    }
+    const sql = postgres(process.env.DATABASE_URL);
+    this.db = drizzle(sql);
   }
 
   async getUser(id: number): Promise<User | undefined> {
-    return this.users.get(id);
+    const result = await this.db.select().from(users).where(eq(users.id, id)).limit(1);
+    return result[0];
   }
 
   async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
-    );
+    const result = await this.db.select().from(users).where(eq(users.username, username)).limit(1);
+    return result[0];
   }
 
   async createUser(insertUser: InsertUser): Promise<User> {
-    const id = this.currentUserId++;
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
-    return user;
+    const result = await this.db.insert(users).values(insertUser).returning();
+    return result[0];
   }
 
   async createConsultation(insertConsultation: InsertConsultationDb): Promise<Consultation> {
-    const id = this.currentConsultationId++;
-    const consultation: Consultation = { 
-      ...insertConsultation, 
-      id,
-      createdAt: new Date()
-    };
-    this.consultations.set(id, consultation);
-    return consultation;
+    const result = await this.db.insert(consultations).values(insertConsultation).returning();
+    return result[0];
   }
 
   async getConsultations(): Promise<Consultation[]> {
-    return Array.from(this.consultations.values()).sort(
-      (a, b) => b.createdAt.getTime() - a.createdAt.getTime()
-    );
+    const result = await this.db.select().from(consultations).orderBy(desc(consultations.createdAt));
+    return result;
   }
 }
 
-export const storage = new MemStorage();
+export const storage = new PostgresStorage();
